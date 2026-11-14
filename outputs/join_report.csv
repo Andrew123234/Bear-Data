@@ -1,0 +1,23 @@
+left,right,key,left_rows,matched,match_rate_%,note
+tempe_valley_metro_stops,stops,stop_id,907,907,100.0,subset verified
+stop_times[Tempe],trips,trip_id,133980,133980,100.0,
+stop_times[Tempe]+trips,routes,route_id,133980,133980,100.0,
+routes,agency,agency_id,112,112,100.0,
+stop_times[Tempe],tempe_stops,stop_id,133980,133980,100.0,
+stop_times (distinct stop_ids),stops,stop_id,8018,8018,100.0,
+tempe_stops,stop_times[Tempe],stop_id,907,907,100.0,stops with any scheduled service
+trips,calendar_dates,service_id,18577,18577,100.0,
+trips,shapes,shape_id,18577,18577,100.0,
+trips,directions,"(route_id, direction_id)",18577,18577,100.0,
+trips,stop_times,trip_id,18577,18577,100.0,
+stop_areas,stops,stop_id,1991,1991,100.0,
+stop_areas,areas,area_id,1991,1991,100.0,
+tempe_stops,stop_areas,stop_id,907,258,28.45,Tempe stops in a transit-center grouping
+mag_segments,tempe_stops (nearest),spatial nearest,909,909,100.0,
+mag_segments,tempe_stops (<=400 m),spatial buffer,909,394,43.34,
+mag_segments,all Valley Metro stops (<=400 m),spatial buffer,909,776,85.37,
+tempe_stops,mag_segments (nearest),spatial nearest,907,907,100.0,
+tempe_stops,mag_segments (<=50 m),spatial nearest,907,640,70.56,stop sits on a MAG-monitored road
+tempe_bus_ridership (records),tempe_stops,spatial nearest <= 30 m,1562,1418,90.78,
+tempe_stops,tempe_bus_ridership,spatial nearest <= 30 m,907,638,70.34,stops with recent weekday ridership
+traffic_counts,mag_segments,normalized street name,163,107,65.64,"road-level, no geometry"

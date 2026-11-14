@@ -1,0 +1,6 @@
+# Raw source data is not committed (see README). outputs/*.csv IS committed.
+/*.csv
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
