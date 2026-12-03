@@ -1,5 +1,7 @@
 # Raw source data is not committed (see README). outputs/*.csv IS committed.
 /*.csv
+/data/
+/.venv/
 
 # Python / Jupyter
 __pycache__/

@@ -1,0 +1,4 @@
+output,rows,matched,match_rate_pct,method
+tempe_area_block_groups_acs_2024,2806,2806,100.0,GEOID merge: 2024 TIGER/Line + 2024 ACS 5-year
+stop_master_demographics,907,907,100.0,GeoPandas point-in-polygon spatial join
+segment_master_demographics,909,906,99.67,GeoPandas representative-point-in-polygon spatial join

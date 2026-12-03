@@ -25,6 +25,8 @@ Full findings, join match rates and data limitations are in Part 3 of the notebo
 | `outputs/stop_master.csv` / `.parquet` | One row per Tempe stop (907 × 40): location, routes, weekday/Saturday/peak trips, ridership, boardings per trip, nearest MAG segment and its congestion. |
 | `outputs/segment_master.csv` / `.parquet` | One row per MAG road segment (909 × 39): congestion metrics, distance to the nearest stop (Tempe and any city), stops/trips/boardings within 400 m, traffic counts, inside-Tempe flag, and the "high congestion + poor access" flags. |
 | `outputs/join_report.csv` / `.parquet` | Every join in the notebook with row counts and match rates. |
+| `outputs/*_demographics.csv` / `.parquet` | `stop_master` and `segment_master` enriched with 2024 ACS block-group demographics. |
+| `scripts/build_demographic_join.py` | Downloads are separated from the repo; this script performs the GEOID merge and GeoPandas spatial joins. |
 | `scripts/build_notebook.py` | Generates the notebook from scratch. Edit this rather than the `.ipynb` if you're making structural changes. |
 
 **The raw data is not included.** The 23 source CSVs (~75 MB) are kept out of the repo by `.gitignore`.
@@ -50,5 +52,15 @@ Full findings, join match rates and data limitations are in Part 3 of the notebo
 * **Schedule vs. ridership dates.** The schedule is a planned 2026–27 GTFS feed, while the ridership data ends in 2024 Q1, so boardings per trip is indicative only.
 * **Ridership units.** The unit is undocumented; it is assumed to be average daily boardings. Quarters 2019 Q4–2020 Q3 contain anomalies and are not used.
 * **Traffic counts.** They have no coordinates and date from 2016–2022. They are matched to MAG by street name only.
-* **ACS.** The Census data is a single city-wide figure and cannot be joined to individual stops.
+* **ACS.** The original ACS inputs are city-wide and cannot be joined to individual stops. The demographic-build script instead uses the 2024 ACS 5-year block-group API data for Maricopa County, matched to 2024 TIGER/Line block-group geography using `GEOID`.
+
+## Block-group demographics and spatial joins
+
+The project now supports neighborhood-level population, median household income, zero-vehicle households, and transit commuters.
+
+1. Install the isolated geospatial environment: `python -m venv .venv && .venv/bin/pip install 'numpy<2' pandas geopandas 'pyarrow<20'`.
+2. Download [`tl_2024_04_bg.zip`](https://www2.census.gov/geo/tiger/TIGER2024/BG/tl_2024_04_bg.zip) (Arizona 2024 TIGER/Line block groups) to `data/census/`.
+3. Request a free [Census API key](https://api.census.gov/data/key_signup.html), then run `CENSUS_API_KEY='your-key' .venv/bin/python scripts/build_demographic_join.py`. The script downloads the ACS 2024 5-year block-group values itself and caches them locally.
+
+The script creates a block-group demographic dataset by merging ACS to TIGER/Line on the 12-character `GEOID`, then uses GeoPandas to assign each stop to its containing block group. Road segments use their representative point so each segment retains one row rather than being duplicated when it crosses a boundary. See `outputs/demographic_join_report.csv` for row counts and match rates.
 * **Amenities.** The `equipment` field carries no usable information, so stop amenities (shelters, benches) can't be assessed.
