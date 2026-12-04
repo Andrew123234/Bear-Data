@@ -28,7 +28,7 @@ TIGER_FILE = DATA / "tl_2024_04_bg.zip"
 CRS = "EPSG:4326"
 
 ACS_COLUMNS = [
-    "NAME", "B01003_001E", "B19013_001E", "B08201_001E", "B08201_002E",
+    "NAME", "B01003_001E", "B19013_001E", "B25044_001E", "B25044_003E", "B25044_010E",
     "B08301_001E", "B08301_010E", "state", "county", "tract", "block group",
 ]
 
@@ -42,7 +42,7 @@ def download_acs() -> None:
             "The Census API now requires a key for every query."
         )
     params = {
-        "get": ",".join(ACS_COLUMNS[:7]),
+        "get": ",".join(ACS_COLUMNS[:-4]),
         "for": "block group:*",
         "in": "state:04 county:013",
         "key": key,
@@ -66,13 +66,14 @@ def acs_block_groups() -> pd.DataFrame:
     raw = raw.rename(columns={
         "B01003_001E": "acs_population",
         "B19013_001E": "acs_median_household_income",
-        "B08201_001E": "acs_households",
-        "B08201_002E": "acs_zero_vehicle_households",
+        "B25044_001E": "acs_households",
         "B08301_001E": "acs_workers_16_plus",
         "B08301_010E": "acs_transit_commuters",
     })
+    raw["acs_zero_vehicle_households"] = (pd.to_numeric(raw.pop("B25044_003E"), errors="coerce") + pd.to_numeric(raw.pop("B25044_010E"), errors="coerce"))
     numeric = [c for c in raw if c.startswith("acs_")]
     raw[numeric] = raw[numeric].apply(pd.to_numeric, errors="coerce")
+    raw[numeric] = raw[numeric].mask(raw[numeric] < 0)
     raw["acs_zero_vehicle_household_pct"] = (
         100 * raw.acs_zero_vehicle_households / raw.acs_households.replace(0, pd.NA)
     )
@@ -127,7 +128,12 @@ def main() -> None:
     # Remove an older failed API download (an HTML 'Missing Key' response).
     if ACS_FILE.exists() and not ACS_FILE.read_text(encoding="utf-8", errors="ignore").lstrip().startswith("["):
         ACS_FILE.unlink()
-    if not ACS_FILE.exists():
+    if ACS_FILE.exists():
+        with ACS_FILE.open() as f:
+            cached_columns = json.load(f)[0]
+        if not set(ACS_COLUMNS).issubset(cached_columns):
+            download_acs()
+    else:
         download_acs()
     OUT.mkdir(exist_ok=True)
     acs = acs_block_groups()

@@ -63,4 +63,6 @@ The project now supports neighborhood-level population, median household income,
 3. Request a free [Census API key](https://api.census.gov/data/key_signup.html), then run `CENSUS_API_KEY='your-key' .venv/bin/python scripts/build_demographic_join.py`. The script downloads the ACS 2024 5-year block-group values itself and caches them locally.
 
 The script creates a block-group demographic dataset by merging ACS to TIGER/Line on the 12-character `GEOID`, then uses GeoPandas to assign each stop to its containing block group. Road segments use their representative point so each segment retains one row rather than being duplicated when it crosses a boundary. See `outputs/demographic_join_report.csv` for row counts and match rates.
+
+Zero-vehicle household counts use ACS table B25044: owner-occupied plus renter-occupied units with no vehicle available, divided by total occupied units. Percentages remain missing when estimates are unavailable or the denominator is zero. Negative Census special-value codes are treated as missing, including suppressed income estimates. A geographic match does not guarantee that every ACS estimate is available.
 * **Amenities.** The `equipment` field carries no usable information, so stop amenities (shelters, benches) can't be assessed.
