@@ -1,0 +1,44 @@
+{
+  "status": "final",
+  "feature_weights": {
+    "equity_access": {
+      "zero_vehicle": 0.24999999999991665,
+      "low_income": 0.2000000000001333,
+      "population": 0.12000000000001333,
+      "alternative_distance": 0.0999999999999,
+      "transit_commuters": 0.15000000000001665,
+      "low_alternative_density": 0.08000000000011999,
+      "weekday_trips": 0.03999999999989333,
+      "routes": 0.030000000000003333,
+      "saturday_trips": 0.030000000000003333
+    },
+    "congestion_reliability": {
+      "tti": 0.3500000000016875,
+      "lottr": 0.299999999996625,
+      "delay": 0.19999999999899998,
+      "exposure": 0.15000000000268748
+    },
+    "ridership_impact": {
+      "weekday_recent": 0.3999999999994,
+      "weekend_recent": 0.10000000000059998,
+      "boardings_per_trip": 0.25,
+      "weekday_trips": 0.1499999999994,
+      "weekday_2018": 0.10000000000059998
+    },
+    "placement_efficiency": {
+      "intersection": 0.250000000000625,
+      "low_redundancy": 0.250000000000625,
+      "low_boardings_per_trip": 0.19999999999899998,
+      "weekday_trips": 0.149999999999875,
+      "routes": 0.10000000000075,
+      "traffic_volume": 0.049999999999125
+    }
+  },
+  "objective_weights": {
+    "equity_access": 0.300000000001125,
+    "congestion_reliability": 0.300000000001125,
+    "ridership_impact": 0.24999999999718747,
+    "placement_efficiency": 0.1500000000005625
+  },
+  "rationale": "Selected from the documented, consistent AHP comparisons (all CR <= 0.10), approved policy bounds, and sensitivity workflow. High scores mean priority for improvement or potential new-stop-location review; top 20% is the high-priority review group. Low ridership triggers service/improvement-or-relocation review, never automatic removal."
+}
