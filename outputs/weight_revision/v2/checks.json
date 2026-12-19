@@ -1,0 +1,9 @@
+{
+  "original_max_errors": {
+    "bus_stop_scores": 5.551115123125783e-17,
+    "bus_stop_overall_scores": 1.1102230246251565e-16
+  },
+  "stops": 907,
+  "max_prior_delta": 5.551115123125783e-17,
+  "changed_ranks": 0
+}

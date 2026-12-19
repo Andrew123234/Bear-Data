@@ -1,0 +1,10 @@
+action,route,direction,kind,trip,template,added_min,shape,start,end
+frequency-56-AM,56,0,frequency,new,24428984,50.0,560054,08:05,08:55
+circulator-STRN-AM,STRN,0,circulator,new,24429799,30.0,STRN0011,06:45,07:15
+circulator-STRN-AM,STRN,0,circulator,new,24429800,30.0,STRN0011,07:15,07:45
+circulator-STRN-AM,STRN,0,circulator,new,24429797,30.0,STRN0011,07:45,08:15
+circulator-STRN-AM,STRN,0,circulator,new,24429801,30.0,STRN0011,08:15,08:45
+circulator-STRN-AM,STRN,1,circulator,new,24429964,34.0,STRN0014,06:58,07:32
+circulator-STRN-AM,STRN,1,circulator,new,24429965,34.0,STRN0014,07:28,08:02
+circulator-STRN-AM,STRN,1,circulator,new,24429968,34.0,STRN0014,07:58,08:32
+circulator-STRN-AM,STRN,1,circulator,new,24429969,34.0,STRN0014,08:28,09:02

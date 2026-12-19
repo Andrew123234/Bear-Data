@@ -1,0 +1,52 @@
+{
+  "date": "20261216",
+  "windows": {
+    "AM": [
+      420,
+      540
+    ],
+    "PM": [
+      960,
+      1080
+    ]
+  },
+  "circulators": [
+    "EART",
+    "FLSH",
+    "MARS",
+    "MERC",
+    "VENU",
+    "JUPI",
+    "STRN"
+  ],
+  "min_gap": 20,
+  "max_gap": 60,
+  "min_wait_gain": 2,
+  "min_walk_gain": 100,
+  "seconds_per_stop": 10,
+  "recovery_factor": 1.15,
+  "walk_half_distance": 400,
+  "wait_scale": 5,
+  "walk_scale": 200,
+  "minutes": [
+    0,
+    30,
+    120,
+    240,
+    480,
+    960
+  ],
+  "targets": [
+    1,
+    5,
+    10,
+    15,
+    20
+  ],
+  "primary_minutes": 480,
+  "preserve_access": [
+    "stops-01",
+    "stops-02",
+    "stops-03"
+  ]
+}

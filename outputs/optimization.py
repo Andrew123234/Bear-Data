@@ -1,219 +1,461 @@
-"""Tempe project selection. Run baseline, demo, init, or plan TAU ROUTE_CAP."""
+"""Select signed benefits. Plan inputs use raw changes, never post-priority scores."""
+
 import argparse
-import csv
 import math
-import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent
-FIELDS = ("score_equity_access", "score_congestion_reliability",
-          "score_ridership_impact", "score_placement_efficiency")
-WEIGHTS = (.30, .30, .25, .15)
+import gurobipy as gp
+import pandas as pd
+
+from intervention_effects import ROOT, actions, baseline, config
+
+OUTPUT = ROOT / "optimization"
 
 
-def read(path):
-    with path.open(encoding="utf-8-sig", newline="") as stream:
-        return [{k: v.strip() for k, v in row.items()} for row in csv.DictReader(stream)]
+def routes(row):
+    return {r.strip() for r in row.routes.split(",") if r.strip()}
 
 
-def write(path, header, rows):
-    with path.open("w", newline="", encoding="utf-8") as stream:
-        writer = csv.writer(stream)
-        writer.writerow(header.split())
-        writer.writerows(rows)
+def service(row):
+    return {(r, row.travel_dir) for r in routes(row)}
 
 
-def score(levels):
-    return sum(w * v for w, v in zip(WEIGHTS, levels))
-
-
-def levels(row):
-    values = tuple(float(row[k]) for k in ("ECRP" if "E" in row else FIELDS))
-    if not all(0 <= v <= 1 for v in values):
-        raise ValueError(f"Invalid component scores for {row['stop_id']}")
-    return values
-
-
-def unique(rows, field):
-    result = {}
-    for row in rows:
-        key = row[field]
-        if not key or key in result:
-            raise ValueError(f"Missing or duplicate {field} {key!r}")
-        result[key] = row
-    if not result:
-        raise ValueError(f"No records for {field}")
-    return result
-
-
-def templates(folder, stops):
-    routes = {r["stop_id"]: r["routes"] for r in read(ROOT / "Main_Stop.csv")}
+def templates(folder, d):
     folder.mkdir(parents=True, exist_ok=False)
-    write(folder / "stops.csv", "stop_id routes neighborhood rank_std low_ridership_review",
-          ((i, r.get("routes") or routes.get(i, ""), "", "",
-            {"true": 1, "false": 0}.get(r.get("low_ridership_review", "").lower(),
-                                       r.get("low_ridership_review", ""))) for i, r in stops.items()))
-    write(folder / "actions.csv", "stop_id action site_id merge_into E C R P",
-          ((i, a, "", "", "", "", "", "") for i in stops for a in range(1, 5)))
-    for name, header in [("limits", "neighborhood min max"), ("demand", "demand_id"),
-                         ("walk", "demand_id site_id distance_m"),
-                         ("conflicts", "stop_id_1 action_1 stop_id_2 action_2")]:
-        write(folder / f"{name}.csv", header, [])
+    d[["stop_id", "rank_std", "routes", "travel_dir", "protected"]].assign(
+        neighborhood=""
+    ).to_csv(folder / "stops.csv", index=False)
+    for file, fields in {
+        "actions": "stop_id action merge_into verified E C R P",
+        "limits": "neighborhood min max",
+        "demand": "demand_id route travel_dir",
+        "walk": "demand_id site_id distance_m",
+        "conflicts": "stop_id_1 action_1 stop_id_2 action_2",
+    }.items():
+        pd.DataFrame(columns=fields.split()).to_csv(
+            folder / (file + ".csv"), index=False
+        )
 
 
-def solve(args, base, out):
-    import gurobipy as gp
+def problem(d, cfg, folder=None):
+    a = actions(d, cfg)
+    keep = a[a.action == 0]
+    options = a[a.eligible & a.scenario.isin(["baseline", "nominal"])]
+    stops = {r.stop_id: r for r in keep.itertuples()}
+    limits, coverage, conflicts = {}, {}, []
+    if folder is not None:
 
-    folder = args.inputs
-    options = {(i, 0): v for i, v in base.items()}
-    openings = defaultdict(list)
-    receivers = {}
-    if args.mode == "demo":
-        # Synthetic placement improvements only. No residential coverage claim.
-        for i, (e, c, r, p) in base.items():
-            options[i, 4] = (e, c, r, p * .8)
+        def read(name, required=True):
+            frame = pd.read_csv(
+                folder / (name + ".csv"), dtype=str, keep_default_na=False
+            )
+            if required and (
+                frame.empty or frame.apply(lambda s: s.str.strip().eq("").any()).any()
+            ):
+                raise ValueError("Incomplete " + name)
+            return frame
+
+        meta = read("stops").set_index("stop_id")
+        if not meta.index.is_unique or set(meta.index) != set(stops):
+            raise ValueError("Mismatched stop universe")
+        for row in read("limits").itertuples(index=False, name=None):
+            name, low, high = row
+            if name in limits or not 0 <= int(low) <= int(high):
+                raise ValueError("Invalid neighborhood bounds")
+            limits[name] = (
+                set(meta.index[meta.neighborhood == name]),
+                int(low),
+                int(high),
+            )
+        if set(meta.neighborhood) != set(limits):
+            raise ValueError("Missing neighborhood bounds")
+        demand = read("demand").set_index("demand_id")
+        if not demand.index.is_unique:
+            raise ValueError("Duplicate demand ID")
+        coverage = {g: set() for g in demand.index}
+        for r in read("walk").itertuples():
+            dist = float(r.distance_m)
+            point = demand.loc[r.demand_id]
+            if not math.isfinite(dist) or dist < 0:
+                raise ValueError("Bad walking distance")
+            if (point.route, point.travel_dir) in service(
+                stops[r.site_id]
+            ) and dist <= cfg["walk_m"]:
+                coverage[r.demand_id].add(r.site_id)
+        changes = read("actions", False)
+        if changes.empty or not changes.verified.eq("1").all():
+            raise ValueError("Verified action estimates required")
+        changes["action"] = changes.action.astype(int)
+        if (
+            not changes.action.isin([3, 4]).all()
+            or not changes.stop_id.isin(d.loc[d.in_scope, "stop_id"]).all()
+        ):
+            raise ValueError("Only verified in-scope actions 3 and 4 supported")
+        for k in "ECRP":
+            changes[k] = changes[k].astype(float)
+            if not changes[k].map(math.isfinite).all():
+                raise ValueError("Non-finite benefit")
+        for r in changes.itertuples():
+            if r.action == 3:
+                if (
+                    r.merge_into not in set(d.loc[d.in_scope, "stop_id"])
+                    or r.merge_into == r.stop_id
+                    or not service(stops[r.stop_id]) <= service(stops[r.merge_into])
+                ):
+                    raise ValueError("Incompatible receiver")
+            elif r.merge_into:
+                raise ValueError("Unexpected receiver")
+        options = pd.concat([keep, changes], ignore_index=True)
+        for r in read("conflicts", False).itertuples():
+            conflicts.append(
+                ((r.stop_id_1, int(r.action_1)), (r.stop_id_2, int(r.action_2)))
+            )
+    keys = [(r.stop_id, r.action) for r in options.itertuples()]
+    if len(set(keys)) != len(keys) or any(
+        not service(r) or not math.isfinite(r.rank_std) or r.rank_std < 0
+        for r in stops.values()
+    ):
+        raise ValueError("Invalid actions, routes or stability")
+    return dict(
+        stops=stops,
+        options=dict(zip(keys, options.itertuples())),
+        limits=limits,
+        coverage=coverage,
+        conflicts=conflicts,
+        mode="plan" if folder is not None else "demo",
+    )
+
+
+def value(row, cfg):
+    return sum(getattr(row, k) * cfg["weights"][k] / cfg["scales"][k] for k in "ECRP")
+
+
+def audit(p, chosen, cfg):
+    """Reconstruct the operating network without using solver variables."""
+    stops = p["stops"]
+    if (
+        Counter(i for i, a in chosen) != Counter(stops.keys())
+        or not set(chosen) <= p["options"].keys()
+    ):
+        raise ValueError("Invalid decision set")
+    active = {i for i, a in chosen if a != 3}
+    projects = [i for i, a in chosen if a]
+    closed = [i for i, a in chosen if a == 3]
+    selected = [p["options"][key] for key in chosen]
+    counts = Counter(r for i in projects for r in routes(stops[i]))
+    segments = [stops[i].seg_xd_segment_id for i in projects]
+    checks = dict(
+        project_cap=len(projects) <= cfg["project_limit"],
+        route_cap=max(counts.values(), default=0) <= cfg["route_cap"],
+        stability=sum(stops[i].rank_std for i in projects)
+        <= cfg["tau"] * len(projects) + 1e-7,
+        protected=all(not stops[i].protected for i in closed),
+        receivers=all(
+            r.merge_into in active
+            and service(stops[r.stop_id]) <= service(stops[r.merge_into])
+            for r in selected
+            if r.action == 3
+        ),
+        service=set.union(*(service(r) for r in stops.values()))
+        == {pair for i in active for pair in service(stops[i])},
+        segments=len(set(segments)) == len(segments),
+        conflicts=all(not (a in chosen and b in chosen) for a, b in p["conflicts"]),
+        neighborhoods=all(
+            lo <= len(ids.intersection(projects)) <= hi
+            for ids, lo, hi in p["limits"].values()
+        ),
+        sites=all(a in (0, 3, 4) for i, a in chosen),
+    )
+    if p["coverage"]:
+        checks["coverage"] = all(bool(ids & active) for ids in p["coverage"].values())
+    for k in "ECRP":
+        checks[k] = (
+            sum(getattr(r, k) for r in selected) >= cfg["minimum_totals"][k] - 1e-7
+        )
+    return checks
+
+
+def solve(p, cfg, unchanged=False, iis=None):
+    stops, options = p["stops"], p["options"]
+    if any(
+        not math.isfinite(cfg[k]) or cfg[k] < 0
+        for k in ["tau", "route_cap", "project_limit", "walk_m"]
+    ):
+        raise ValueError("Invalid policy")
+    for k in "ECRP":
+        if not (0 < cfg["scales"][k] < math.inf and 0 <= cfg["weights"][k] < math.inf):
+            raise ValueError("Invalid normalization or weight")
+    if unchanged:
+        chosen = [(i, 0) for i in stops]
+        stats = dict(status="reference", gap=None, runtime_s=0)
     else:
-        seen = set()
-        for row in read(folder / "actions.csv"):
-            i, a = key = row["stop_id"], int(row["action"])
-            if i not in base or a not in range(1, 5) or key in seen:
-                raise ValueError(f"Invalid or duplicate action {key}")
-            seen.add(key)
-            if not any(row[k] for k in "ECRP"):
+        with gp.Env(params={"OutputFlag": 0}) as env, gp.Model("Tempe", env=env) as m:
+            m.Params.OutputFlag = 0
+            m.Params.MIPGap = m.Params.MIPGapAbs = 0
+            x = m.addVars(list(options), vtype=gp.GRB.BINARY, name="action")
+            z = {i: 1 - x[i, 0] for i in stops}
+            open_site = {i: 1 - x.get((i, 3), 0) for i in stops}
+            groups = defaultdict(list)
+            for i, r in stops.items():
+                m.addConstr(x.sum(i, "*") == 1)
+                if r.protected:
+                    m.addConstr(open_site[i] == 1)
+                if (i, 3) in x:
+                    m.addConstr(x[i, 3] <= open_site[options[i, 3].merge_into])
+                for route in routes(r):
+                    groups["route", route].append(z[i])
+                    groups["service", route, r.travel_dir].append(open_site[i])
+                groups["segment", r.seg_xd_segment_id].append(z[i])
+            for key, terms in groups.items():
+                total = gp.quicksum(terms)
+                if key[0] == "service":
+                    m.addConstr(total >= 1)
+                else:
+                    m.addConstr(total <= (cfg["route_cap"] if key[0] == "route" else 1))
+            for ids in p["coverage"].values():
+                m.addConstr(gp.quicksum(open_site[i] for i in ids) >= 1)
+            for ids, lo, hi in p["limits"].values():
+                total = gp.quicksum(z[i] for i in ids)
+                m.addConstr(total >= lo)
+                m.addConstr(total <= hi)
+            for a, b in p["conflicts"]:
+                m.addConstr(x[a] + x[b] <= 1)
+            count = gp.quicksum(z.values())
+            m.addConstr(count <= cfg["project_limit"])
+            m.addConstr(
+                gp.quicksum((r.rank_std - cfg["tau"]) * z[i] for i, r in stops.items())
+                <= 0
+            )
+            for k in "ECRP":
+                m.addConstr(
+                    gp.quicksum(getattr(r, k) * x[key] for key, r in options.items())
+                    >= cfg["minimum_totals"][k]
+                )
+            obj = gp.quicksum(value(r, cfg) * x[key] for key, r in options.items())
+            m.setObjectiveN(obj, 0, priority=2, abstol=0)
+            m.setObjectiveN(-count, 1, priority=1, abstol=0)
+            m.ModelSense = gp.GRB.MAXIMIZE
+            m.optimize()
+            if m.Status != gp.GRB.OPTIMAL:
+                if m.Status == gp.GRB.INFEASIBLE and iis:
+                    m.computeIIS()
+                    m.write(str(iis))
+                return (
+                    [],
+                    dict(
+                        status="infeasible" if m.Status == 3 else str(m.Status),
+                        feasible=False,
+                        runtime_s=m.Runtime,
+                        gap=None,
+                        benefit=None,
+                        projects=None,
+                    ),
+                    {},
+                )
+            chosen = [key for key, var in x.items() if var.X > 0.5]
+            stats = dict(status="optimal", gap=0.0, runtime_s=m.Runtime)
+            assert (
+                abs(obj.getValue() - sum(value(options[key], cfg) for key in chosen))
+                < 1e-6
+            )
+    checks = audit(p, chosen, cfg)
+    if not unchanged and not all(checks.values()):
+        raise RuntimeError(checks)
+    stats.update(
+        feasible=all(checks.values()),
+        projects=sum(a != 0 for i, a in chosen),
+        benefit=sum(value(options[key], cfg) for key in chosen),
+    )
+    stats.update({k: sum(getattr(options[key], k) for key in chosen) for k in "ECRP"})
+    return chosen, stats, checks
+
+
+def decision_table(d, p, chosen, cfg):
+    decisions = pd.DataFrame(
+        [
+            (i, a, p["options"][i, a].merge_into, value(p["options"][i, a], cfg))
+            for i, a in chosen
+        ],
+        columns=["stop_id", "action", "merge_into", "benefit"],
+    )
+    return decisions.merge(
+        d[
+            [
+                "stop_id",
+                "stop_name",
+                "routes",
+                "travel_dir",
+                "seg_xd_segment_id",
+                "rank_std",
+            ]
+        ],
+        on="stop_id",
+        validate="1:1",
+    )
+
+
+def solve_equity(p, cfg, cap=None, disparity=None):
+    """Maximize the minimum neighborhood share, then total access, then avoid churn."""
+    from equity_network import report, audit_equity
+
+    q = cfg["equity"]
+    cap = cfg["project_limit"] if cap is None else cap
+    disparity = q["max_disparity"] if disparity is None else disparity
+    if cap < 0 or (disparity is not None and not 0 <= disparity <= 1):
+        raise ValueError("Invalid cap or disparity")
+    g = p["g"]
+    old = p["old"]
+    with gp.Env(params={"OutputFlag": 0}) as env, gp.Model("equity", env=env) as m:
+        m.ModelSense = gp.GRB.MAXIMIZE
+        m.Params.MIPGap = m.Params.MIPGapAbs = 0
+        m.Params.FeasibilityTol = 1e-9
+        x = m.addVars(list(p["sites"].index), vtype=gp.GRB.BINARY, name="open")
+        y = m.addVars(list(g.index), vtype=gp.GRB.BINARY, name="covered")
+        floor = m.addVar(ub=1, name="minimum")
+        z = {i: 1 - x[i] if i in old else x[i] for i in x}
+        projects = gp.quicksum(z.values())
+        m.addConstr(projects <= cap)
+        route_terms = defaultdict(list)
+        for i in x:
+            if i not in p["changes"]:
+                m.addConstr(z[i] == 0)
+            elif i in old:
+                m.addConstr(z[i] <= gp.quicksum(x[j] for j in p["receivers"][i]))
+            for route in {s[0] for s in p["service"][i]}:
+                route_terms[route].append(z[i])
+        for terms in route_terms.values():
+            m.addConstr(gp.quicksum(terms) <= cfg["route_cap"])
+        m.addConstr(gp.quicksum((p["rank"][i] - cfg["tau"]) * z[i] for i in old) <= 0)
+        for i, j in p.get("paired", []):
+            m.addConstr(x[i] == x[j])
+        for i, j in p["conflicts"]:
+            m.addConstr(z[i] + z[j] <= 1)
+        for i, j in p["short"]:
+            m.addConstr(x[i] + x[j] <= 1)
+        for ids in p["windows"]:
+            m.addConstr(gp.quicksum(x[j] for j in ids) >= 1)
+        for k, limit in [
+            ("lost_boardings", "max_loss"),
+            ("added_seconds", "max_seconds"),
+        ]:
+            m.addConstr(
+                gp.quicksum(z[i] * p["effects"].loc[i, k] for i in p["changes"])
+                <= q[limit]
+            )
+        for j, ids in p["links"].items():
+            if j in p.get("external", set()):
+                m.addConstr(y[j] == 1)
                 continue
-            options[key] = levels(row)
-            if a in (1, 2):
-                site = row["site_id"]
-                if not site or site in base:
-                    raise ValueError(f"Expected new site for {key}")
-                openings[site].append(key)
-            elif a == 3:
-                target = row["merge_into"]
-                if target not in base or target == i:
-                    raise ValueError(f"Invalid receiving stop for {key}")
-                receivers[key] = target
+            m.addConstr(y[j] <= gp.quicksum(x[i] for i in ids))
+            for i in ids:
+                m.addConstr(y[j] >= x[i])
+            if p["before"][j] and g.loc[j, "need"] > g.loc[j, "population"]:
+                m.addConstr(y[j] == 1)
+        ceiling = m.addVar(ub=1)
+        for area, r in p["areas"].iterrows():
+            count = gp.quicksum(
+                z[i] for i in p["sites"].index[p["sites"].neighborhood == area]
+            )
+            m.addConstr(count >= r.minimum)
+            m.addConstr(count <= r.maximum)
+            sub = g[g.neighborhood == area]
+            for k in ["population", "need"]:
+                share = gp.quicksum(y[j] * w for j, w in sub[k].items()) / sub[k].sum()
+                m.addConstr(
+                    share
+                    >= sub.loc[p["before"].reindex(sub.index), k].sum() / sub[k].sum()
+                )
+                if k == "need":
+                    m.addConstr(share >= floor)
+                    m.addConstr(share <= ceiling)
+        if disparity is not None:
+            m.addConstr(ceiling - floor <= disparity)
+        total = gp.quicksum(y[j] * w for j, w in g.need.items()) / g.need.sum()
+        runtime = 0
+        for objective, tol in [(floor, q["tolerance"]), (total, 0), (-projects, None)]:
+            m.setObjective(objective, gp.GRB.MAXIMIZE)
+            m.optimize()
+            runtime += m.Runtime
+            if m.Status != gp.GRB.OPTIMAL:
+                return None, dict(
+                    status=(
+                        "infeasible" if m.Status == gp.GRB.INFEASIBLE else str(m.Status)
+                    ),
+                    runtime_s=runtime,
+                )
+            if tol is not None:
+                m.addConstr(objective >= m.ObjVal - tol)
+        opened = {i for i in x if x[i].X > 0.5}
+        checks = audit_equity(p, opened, cfg, cap, disparity)
+        if not all(checks.values()):
+            raise RuntimeError(checks)
+        tab = report(p, opened)
+        return opened, dict(
+            status="optimal",
+            runtime_s=runtime,
+            gap=m.MIPGap,
+            projects=len(old ^ opened),
+            minimum=tab.need_after.min(),
+            disparity=tab.need_after.max() - tab.need_after.min(),
+            weighted=total.getValue(),
+            population=(
+                tab.population_after * g.groupby("neighborhood").population.sum()
+            ).sum()
+            / g.population.sum(),
+        )
 
-    model = gp.Model("Tempe")
-    model.Params.MIPGap = 0
-    x = model.addVars(list(options), vtype=gp.GRB.BINARY, name="action")
-    projects = {i: 1 - x[i, 0] for i in base}
-    for i in base:
-        model.addConstr(x.sum(i, "*") == 1)
-    count = gp.quicksum(projects.values())
-    model.addConstr(count <= 50)
-    for k in (0, 1):
-        model.addConstr(gp.quicksum((v[k] - base[i][k]) * x[i, a]
-                                    for (i, a), v in options.items()) <= 0)
-    model.setObjectiveN(gp.quicksum(score(v) * x[key] for key, v in options.items()),
-                        0, priority=2, abstol=0)
-    model.setObjectiveN(count, 1, priority=1)
 
-    if args.mode == "plan":
-        y = model.addVars([*base, *openings], vtype=gp.GRB.BINARY, name="open")
-        for i in base:
-            model.addConstr(y[i] == 1 - x.get((i, 1), 0) - x.get((i, 3), 0))
-        for site, keys in openings.items():
-            model.addConstr(y[site] == gp.quicksum(x[key] for key in keys))
-        for key, target in receivers.items():
-            model.addConstr(x[key] <= y[target])
+def equity_run(d, cfg, folder, output):
+    from equity_network import prepare, read_inputs, report, decisions
 
-        coverage = {g: set() for g in unique(read(folder / "demand.csv"), "demand_id")}
-        for row in read(folder / "walk.csv"):
-            g, site, distance = row["demand_id"], row["site_id"], float(row["distance_m"])
-            if g not in coverage or site not in y or not math.isfinite(distance) or distance < 0:
-                raise ValueError(f"Invalid walk record {row}")
-            if distance <= 1609.344:
-                coverage[g].add(site)
-        for g, sites in coverage.items():
-            model.addConstr(gp.quicksum(y[s] for s in sites) >= 1, name=f"coverage[{g}]")
-
-        stops = unique(read(folder / "stops.csv"), "stop_id")
-        limits = unique(read(folder / "limits.csv"), "neighborhood")
-        if stops.keys() != base.keys():
-            raise ValueError("stops.csv must match the baseline IDs")
-        areas, routes = defaultdict(list), defaultdict(list)
-        stability = gp.LinExpr()
-        for i, row in stops.items():
-            sigma = float(row["rank_std"])
-            flag = row["low_ridership_review"]
-            served = {s.strip() for s in re.split("[,;|]", row["routes"]) if s.strip()}
-            if not served or flag not in ("0", "1") or not math.isfinite(sigma) or sigma < 0:
-                raise ValueError(f"Invalid stop data for {i}")
-            if flag == "1" and (i, 3) in x:
-                x[i, 3].UB = 0
-            stability += (sigma - args.tau) * projects[i]
-            areas[row["neighborhood"]].append(projects[i])
-            for route in served:
-                routes[route].append(projects[i])
-        model.addConstr(stability <= 0)
-        if areas.keys() != limits.keys():
-            raise ValueError("Neighborhoods and limits must match")
-        for area, row in limits.items():
-            lo, hi = int(row["min"]), int(row["max"])
-            if not 0 <= lo <= hi:
-                raise ValueError(f"Invalid bounds for {area}")
-            total = gp.quicksum(areas[area])
-            model.addConstr(total >= lo)
-            model.addConstr(total <= hi)
-        for terms in routes.values():
-            model.addConstr(gp.quicksum(terms) <= args.route_cap)
-        for row in read(folder / "conflicts.csv"):
-            pair = [(row[f"stop_id_{k}"], int(row[f"action_{k}"])) for k in (1, 2)]
-            model.addConstr(gp.quicksum(x[key] for key in pair) <= 1)
-
-    model.write(str(out / "model.lp"))
-    model.optimize()
-    if model.Status == gp.GRB.INFEASIBLE:
-        model.computeIIS()
-        model.write(str(out / "infeasible.ilp"))
-    if model.Status != gp.GRB.OPTIMAL:
-        raise SystemExit(f"No optimal plan (Gurobi status {model.Status}). See {out}")
-    model.write(str(out / "model.sol"))
-    return {i: (a, options[i, a]) for (i, a), var in x.items() if var.X > .5}
+    network = prepare(d, read_inputs(folder), cfg)
+    opened, stats = solve_equity(network, cfg)
+    if opened is None:
+        raise SystemExit(stats)
+    output.mkdir(parents=True, exist_ok=True)
+    report(network, opened).to_csv(output / "equity_areas.csv")
+    decisions(network, opened).to_csv(output / "equity_sites.csv", index=False)
+    print(stats)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("mode", choices=["baseline", "demo", "init", "plan"])
+    parser.add_argument(
+        "mode", choices=["mapped", "equity", "init", "plan", "baseline", "demo"]
+    )
     parser.add_argument("tau", nargs="?", type=float)
     parser.add_argument("route_cap", nargs="?", type=int)
-    parser.add_argument("--scores", type=Path, default=ROOT / "bus_stop_overall_scores_final.csv")
+    parser.add_argument("--project-limit", type=int)
     parser.add_argument("--inputs", type=Path, default=ROOT / "inputs")
-    parser.add_argument("--output", type=Path, default=ROOT / "optimization_results")
+    parser.add_argument("--output", type=Path, default=OUTPUT)
     args = parser.parse_args()
-    if args.mode == "plan" and (args.tau is None or not math.isfinite(args.tau)
-                                or args.tau < 0 or args.route_cap is None or args.route_cap < 0):
-        parser.error("plan requires nonnegative TAU and ROUTE_CAP")
-    stops = unique(read(args.scores), "stop_id")
-    base = {i: levels(row) for i, row in stops.items()}
+    d, _, _ = baseline()
+    cfg = config()
     if args.mode == "init":
-        templates(args.inputs, stops)
+        return templates(args.inputs, d)
+    if args.mode == "plan" and (args.tau is None or args.route_cap is None):
+        parser.error("plan requires TAU and ROUTE_CAP")
+    cfg.update({k: v for k, v in vars(args).items() if k in cfg and v is not None})
+    if args.mode == "mapped":
+        from mapped_equity import run
+
+        print(run(d, cfg, args.output / "mapped_equity")["scenarios"])
         return
-    out = args.output / args.mode
-    out.mkdir(parents=True, exist_ok=True)
-    if args.mode == "demo":
-        print("Synthetic placement effects only. No access or representation checks.")
-    chosen = ({i: (0, v) for i, v in base.items()} if args.mode == "baseline"
-              else solve(args, base, out))
-    write(out / "decisions.csv", "stop_id action E C R P score",
-          ((i, a, *v, score(v)) for i, (a, v) in chosen.items()))
-    totals = tuple(map(sum, zip(*(v for a, v in chosen.values()))))
-    count = sum(a != 0 for a, v in chosen.values())
-    write(out / "summary.csv", "mode stops projects E C R P score",
-          [(args.mode, len(base), count, *totals, score(totals))])
-    ranked = sorted(base, key=lambda i: score(base[i]), reverse=True)
-    groups = []
-    for k, name in enumerate(("high", "middle", "low")):
-        ids = ranked[(k*len(base)+2)//3:((k+1)*len(base)+2)//3]
-        if ids:
-            groups.append((name, len(ids), *(sum(col)/len(ids) for col in zip(*(base[i] for i in ids)))))
-    write(args.output / "group_means.csv", "group stops E C R P", groups)
-    print(f"{len(base)} stops, {count} projects, score {score(totals):.6f}. Results in {out}")
+    if args.mode == "equity":
+        return equity_run(d, cfg, args.inputs / "equity", args.output)
+    p = problem(d, cfg, args.inputs if args.mode == "plan" else None)
+    args.output.mkdir(exist_ok=True, parents=True)
+    chosen, stats, checks = solve(
+        p, cfg, args.mode == "baseline", args.output / "infeasible.ilp"
+    )
+    if not chosen:
+        raise SystemExit(stats)
+    decision_table(d, p, chosen, cfg).to_csv(
+        args.output / (args.mode + ".csv"), index=False
+    )
+    print(args.mode, stats, checks)
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except (ValueError, KeyError, OSError) as error:
-        raise SystemExit(f"Input/output error: {error}") from error
+    main()

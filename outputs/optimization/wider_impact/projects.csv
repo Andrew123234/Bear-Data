@@ -1,0 +1,9 @@
+action,kind,route,projects,minutes,trips
+frequency-56-AM,frequency,56,1,57.49999999999999,1
+circulator-STRN-AM,circulator,STRN,1,294.4,8
+stops-01,stops,81,2,9.666666666666666,0
+stops-02,stops,81,2,9.666666666666666,0
+stops-03,stops,81,2,9.666666666666666,0
+stops-08,stops,72,1,7.833333333333333,0
+stops-12,stops,81,1,4.666666666666667,0
+stops-17,stops,62,1,6.0,0

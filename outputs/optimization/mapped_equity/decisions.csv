@@ -1,0 +1,763 @@
+site,block_group,lat,lon,name,routes,trial_pair_gain_count_once,direction_id,pair_id,shape_id,unchanged,strict,time_trial,status,alternatives,protected,potential_pair_gain_count_once
+30319,040132181002,33.458509,-111.930324,Continental Dr & 70th St,"68CM, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9643,040132181002,33.458516,-111.927203,Continental Dr & Scottsdale Rd,"68CM, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30558,040133184001,33.447047,-111.922173,Bridalwreath St & Susan Ln,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30559,040133184001,33.446754,-111.92229,Bridalwreath St & Susan Ln,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3063,040133184001,33.447127,-111.926269,Scottsdale Rd & Hancock Av,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4695,040133184001,33.444896,-111.918036,Miller Rd & Marny Dr,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+532,040133184001,33.451063,-111.925589,McKellips Rd & Scottsdale Rd,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9496,040133184001,33.449073,-111.926259,Scottsdale Rd & Lilac Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3522,040133184002,33.424693,-111.926204,Rural Rd & 6th St,"72, FLSH",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3546,040133184002,33.422799,-111.926081,Rural Rd & University Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3550,040133184002,33.429224,-111.926101,Rural Rd & Rio Salado Pkwy,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5169,040133184002,33.42862,-111.909194,McClintock Dr & Rio Salado Pkwy,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6089,040133184002,33.422136,-111.918052,University Dr & Dorsey Ln,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6093,040133184002,33.422125,-111.909736,University Dr & McClintock Dr,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6105,040133184002,33.422141,-111.923234,University Dr & Athletes Pl,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9422,040133184002,33.424498,-111.909227,McClintock Dr & 526 South,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9736,040133184002,33.428689,-111.925653,Rio Salado Pkwy & Rural Rd,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9737,040133184002,33.429304,-111.909749,Rio Salado Pkwy & McClintock Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+2999,040133184003,33.440687,-111.917841,Miller Rd & Curry Rd,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3014,040133184003,33.444999,-111.917837,Miller Rd & Marny Dr,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30465,040133184003,33.440506,-111.910323,Curry Rd & McClintock Dr,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30466,040133184003,33.440482,-111.913434,Curry Rd & Stadem Dr,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30467,040133184003,33.440282,-111.917067,Curry Rd & Miller Rd,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30468,040133184003,33.440286,-111.9134,Curry Rd & Stadem Dr,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3056,040133184003,33.440736,-111.926153,Scottsdale Rd & Curry Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4655,040133184003,33.445965,-111.90958,McClintock Dr & 1500 North,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+4674,040133184003,33.449342,-111.90951,McClintock Dr & Larkspur Ln,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4675,040133184003,33.440027,-111.909768,McClintock Dr & Curry Rd,"81, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+4676,040133184003,33.443559,-111.909651,McClintock Dr & Weber Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+7715,040133184003,33.443752,-111.926259,Scottsdale Rd & Weber Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6050,040133184004,33.422177,-111.888141,University Dr & George Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6090,040133184004,33.422238,-111.883377,University Dr & Evergreen Rd,"30, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3041,040133184005,33.434424,-111.92606,Rural Rd & Playa Del Norte Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+30363,040133184006,33.422536,-111.900394,Smith Rd & University Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30364,040133184006,33.426056,-111.900376,Smith Rd & 5th St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+30365,040133184006,33.429437,-111.90104,Rio Salado Pkwy & Smith Rd,"48, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+30366,040133184006,33.429102,-111.904169,Rio Salado Pkwy & Perry Ln,"48, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30367,040133184006,33.425467,-111.900576,Smith Rd & 5th St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30368,040133184006,33.428732,-111.900543,Smith Rd & Rio Salado Pkwy,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30569,040133184006,33.429519,-111.892716,Rio Salado Pkwy & Price Rd,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30570,040133184006,33.42949,-111.897421,Rio Salado Pkwy & Rockford Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30571,040133184006,33.42915,-111.899764,Rio Salado Pkwy & Smith Rd,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30572,040133184006,33.429209,-111.894798,Rio Salado Pkwy & River Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30573,040133184006,33.429229,-111.892457,Rio Salado Pkwy & Price Rd,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30577,040133184006,33.431256,-111.904634,Tempe Marketplace,"48, 81",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3431,040133184006,33.422668,-111.908884,McClintock Dr & University Dr,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6094,040133184006,33.422156,-111.905426,University Dr & Perry Ln,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6095,040133184006,33.422215,-111.892593,University Dr & Price Rd,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6096,040133184006,33.422218,-111.895804,University Dr & River Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6098,040133184006,33.422233,-111.900872,University Dr & Smith Rd,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9421,040133184006,33.42495,-111.908952,McClintock Dr & 525 South,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9423,040133184006,33.429162,-111.908468,Rio Salado Pkwy & McClintock Dr,"48, 62, 81, 81s, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9564,040133184006,33.430876,-111.904626,Tempe Marketplace,"62, 81s, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+2850,040133185011,33.454963,-111.935008,College Av & Fillmore St,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4752,040133185011,33.457972,-111.926538,Scottsdale Rd & Continental Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+4755,040133185011,33.454392,-111.926586,Scottsdale Rd & Fillmore St,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9626,040133185011,33.45832,-111.930242,Continental Dr & McAllister Av,"68CM, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9627,040133185011,33.458327,-111.92739,Continental Dr & Scottsdale Rd,"68CM, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9684,040133185012,33.451767,-111.935112,College Av & McKellips Rd,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4557,040133185013,33.458142,-111.935124,College Av & Continental Dr,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4560,040133185013,33.455014,-111.935202,College Av & Fillmore St,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30018,040133187001,33.425216,-111.92915,Packard Dr & 6th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30362,040133187001,33.430484,-111.937794,Rio Salado Pkwy & Hayden Ferry,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3327,040133187001,33.422948,-111.934875,College Av & University Dr,"62, MARS, MARz, MERC, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+4731,040133187001,33.43426,-111.926452,Rural Rd & Playa Del Norte Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5260,040133187001,33.42401,-111.926458,Rural Rd & 6th St,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5282,040133187001,33.428334,-111.926434,Rural Rd & Rio Salado Pkwy,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6097,040133187001,33.422179,-111.926992,University Dr & Rural Rd,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6099,040133187001,33.422089,-111.93112,University Dr & Palo Verde Dorms,"30, 62, MARS, MARz, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7883,040133187001,33.4293,-111.931516,Rio Salado Pkwy & Marina Heights East,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7884,040133187001,33.43004,-111.934436,Rio Salado Pkwy & Marina Heights West,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+9735,040133187001,33.428688,-111.928678,Rio Salado Pkwy & Packard Dr,"48, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9738,040133187001,33.429005,-111.926974,Rio Salado Pkwy & Rural Rd,"48, EART, FLSH",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9739,040133187001,33.427606,-111.929094,Packard Dr & Lot 59 North,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+11,040133187002,33.42537,-111.938817,5th St & Myrtle Av,"48, 62, 62s, 66, EART, JUPI, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+30152,040133187002,33.430254,-111.937559,Rio Salado Pkwy & Hayden Ferry,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30369,040133187002,33.425719,-111.936317,Tempe TC,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30370,040133187002,33.42571,-111.936063,Tempe TC,VENU,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30371,040133187002,33.425714,-111.935798,Tempe TC,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30372,040133187002,33.42568,-111.935561,Tempe TC,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30373,040133187002,33.425629,-111.936284,Tempe TC,VENU,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30374,040133187002,33.425628,-111.936082,Tempe TC,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30375,040133187002,33.425629,-111.93589,Tempe TC,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30376,040133187002,33.425625,-111.9357,Tempe TC,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30451,040133187002,33.427824,-111.942451,Ash Av & 3rd St,"48, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3449,040133187002,33.425704,-111.939882,Mill Av & 5th St,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+3450,040133187002,33.424638,-111.939869,Mill Av & 6th St,"66, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+3462,040133187002,33.422569,-111.939859,Mill Av & University Dr,"66, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,4,False,0
+3468,040133187002,33.429716,-111.938611,Rio Salado Pkwy & Mill Av,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3471,040133187002,33.427154,-111.939886,Mill Av & 3rd St,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+5020,040133187002,33.428087,-111.942661,Ash Av & 3rd St,"48, 62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5194,040133187002,33.427112,-111.940142,Mill Av & 3rd St,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5196,040133187002,33.425167,-111.940134,Mill Av & 5th St,"66, JUPI, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+5197,040133187002,33.423897,-111.940126,Mill Av & 6th St,"66, JUPI, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+5198,040133187002,33.422821,-111.940137,Mill Av & 7th St,"66, JUPI, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5213,040133187002,33.426364,-111.929337,Packard Dr & Lot 59 South,"48, FLSH",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5214,040133187002,33.424717,-111.929318,Packard Dr & 6th St,"48, FLSH",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5324,040133187002,33.425598,-111.938496,5th St & Myrtle Av,"48, 62, 66, EART, JUPI, MERC, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6088,040133187002,33.42204,-111.93535,University Dr & College Av,"30, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6091,040133187002,33.422039,-111.937021,University Dr & Forest Av,"30, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6256,040133187002,33.425595,-111.940743,5th St & Mill Av,"48, 62, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7112,040133187002,33.42204,-111.940647,University Dr & Mill Av,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7626,040133187002,33.427152,-111.929359,Packard Dr & Lot 59 North,"48, FLSH",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7757,040133187002,33.423615,-111.939906,Mill Av & 7th St,"66, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,4,True,0
+7987,040133187002,33.429294,-111.933751,Rio Salado Pkwy & Marina Heights West,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7988,040133187002,33.42886,-111.930986,Rio Salado Pkwy & Marina Heights East,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+8756,040133187002,33.425917,-111.935881,Tempe TC,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8757,040133187002,33.425914,-111.936123,Tempe TC,JUPI,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8765,040133187002,33.425885,-111.936425,Tempe TC,"MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9469,040133187002,33.42559,-111.943139,5th St & Ash Av,"48, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+979,040133187002,33.429202,-111.940146,Mill Av & Rio Salado Pkwy,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+996,040133187002,33.425392,-111.942948,5th St & Ash Av,"48, 62, 62s, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+997,040133187002,33.425404,-111.940698,5th St & Maple Av,"48, 62, 62s, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3387,040133188001,33.422228,-111.952095,Hardy Dr & University Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3393,040133188001,33.425318,-111.952166,Hardy Dr & 5th St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7108,040133188001,33.422013,-111.94468,University Dr & Farmer Av,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7114,040133188001,33.422015,-111.947615,University Dr & Roosevelt St,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3499,040133188002,33.425889,-111.960775,Priest Dr & 5th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5112,040133188002,33.428885,-111.952415,Hardy Dr & 1st St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3510,040133188003,33.422374,-111.960732,Priest Dr & University Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5114,040133188003,33.425221,-111.952348,Hardy Dr & 5th St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7106,040133188003,33.422035,-111.95672,University Dr & Beck Av,"30, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7110,040133188003,33.422034,-111.952566,University Dr & Hardy Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30576,040133188004,33.429643,-111.960267,Rio Salado Pkwy & Priest Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3508,040133188004,33.430259,-111.960761,Priest Dr & Rio Salado Pkwy,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6252,040133188004,33.429221,-111.944541,1st St & Farmer Av,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6253,040133188004,33.429197,-111.950341,1st St & McKemy St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+6254,040133188004,33.429207,-111.947537,1st St & Roosevelt St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+7720,040133188004,33.425568,-111.944038,5th St & Farmer Av,VENU,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8918,040133188004,33.431095,-111.952038,Rio Salado Pkwy & Hardy Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8919,040133188004,33.430889,-111.951878,Rio Salado Pkwy & Hardy Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+8920,040133188004,33.431537,-111.945369,Rio Salado Pkwy & 400 West,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9565,040133188004,33.430932,-111.949209,Rio Salado Pkwy & 700 West,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+9566,040133188004,33.430851,-111.946808,Rio Salado Pkwy & Lakeside Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+989,040133188004,33.429022,-111.951778,1st St & Hardy Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+990,040133188004,33.429029,-111.949814,1st St & McKemy St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+991,040133188004,33.42905,-111.947558,1st St & Roosevelt St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+992,040133188004,33.429044,-111.944845,1st St & Farmer Av,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+1795,040133189001,33.421837,-111.960113,University Dr & Priest Dr,"30, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3492,040133189001,33.409791,-111.960627,Priest Dr & 17th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3497,040133189001,33.412669,-111.960684,Priest Dr & 14th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3504,040133189001,33.40818,-111.960632,Priest Dr & Broadway Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3511,040133189001,33.417025,-111.960691,Priest Dr & 11th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+6365,040133189001,33.40752,-111.958888,Broadway Rd & Cutler Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+7657,040133189001,33.415038,-111.960655,Priest Dr & 13th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+7658,040133189001,33.419343,-111.960715,Priest Dr & Elna Rae St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+1790,040133189002,33.421811,-111.956166,University Dr & Beck Av,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5108,040133189002,33.417674,-111.952268,Hardy Dr & 11th St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5110,040133189002,33.41444,-111.952273,Hardy Dr & 13th St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5111,040133189002,33.412115,-111.952256,Hardy Dr & 16th St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5124,040133189002,33.421528,-111.952303,Hardy Dr & University Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5133,040133189002,33.419893,-111.952268,Hardy Dr & Elna Rae St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6362,040133189002,33.407516,-111.955108,Broadway Rd & Beck Av,"45, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6370,040133189002,33.407518,-111.952848,Broadway Rd & Hardy Dr,"45, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1793,040133189003,33.421782,-111.951519,University Dr & Hardy Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1794,040133189003,33.421789,-111.94762,University Dr & Mitchell Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3376,040133189003,33.41989,-111.952123,Hardy Dr & Romo Jones St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3377,040133189003,33.414272,-111.952065,Hardy Dr & 14th St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3381,040133189003,33.40778,-111.952026,Hardy Dr & Broadway Rd,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3384,040133189003,33.41751,-111.952093,Hardy Dr & 11th St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3389,040133189003,33.412078,-111.95207,Hardy Dr & 16th St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6376,040133189003,33.407494,-111.948331,Broadway Rd & Roosevelt St,"45, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1792,040133189004,33.421757,-111.944605,University Dr & Farmer Av,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+6369,040133189004,33.407474,-111.944193,Broadway Rd & Farmer Av,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3353,040133190011,33.41758,-111.936524,Forest Av & Gammage Pkwy,JUPI,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+3354,040133190011,33.415915,-111.936503,Forest Av & Lemon St,JUPI,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+3412,040133190011,33.416274,-111.929577,McAllister Av & Apache Bl,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3414,040133190011,33.418814,-111.928699,McAllister Av & Orange St,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3456,040133190011,33.417859,-111.939785,Mill Av & Gammage Pkwy,"66, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5,040133190011,33.417393,-111.937842,Gammage Pkwy & Forest Av,"FLSH, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5087,040133190011,33.416382,-111.936703,Forest Av & Lemon St,"FLSH, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5153,040133190011,33.415427,-111.930582,McAllister Av & Apache Bl,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+5263,040133190011,33.415134,-111.926445,Rural Rd & Apache Bl,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5287,040133190011,33.418279,-111.926478,Rural Rd & Terrace Mall,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5288,040133190011,33.420671,-111.926521,Rural Rd & Tyler St,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5317,040133190011,33.417711,-111.938315,Gammage Pkwy & Forest Av,JUPI,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,4,True,0
+5332,040133190011,33.414837,-111.935189,Apache Bl & College Av,"FLSH, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5335,040133190011,33.414872,-111.931127,Apache Bl & McAllister Av,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+7607,040133190011,33.420742,-111.92904,McAllister Av & Tyler St,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7608,040133190011,33.418184,-111.928947,McAllister Av & Orange St,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+7609,040133190011,33.416975,-111.929209,McAllister Av & Lemon St,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+7736,040133190011,33.420126,-111.928772,McAllister Av & Tyler St,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+825,040133190011,33.421823,-111.934432,University Dr & College Av,"30, 62, MARS, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+860,040133190011,33.421847,-111.937421,University Dr & Myrtle Av,"30, MERC, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+867,040133190011,33.421877,-111.93263,University Dr & Palo Verde Dorms,"30, 62, MARS, MERC",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9339,040133190011,33.420879,-111.927252,University/Rural TC,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9341,040133190011,33.420784,-111.92714,University/Rural TC,"MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9342,040133190011,33.420477,-111.927056,University/Rural TC,MARS,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9344,040133190011,33.420387,-111.926965,University/Rural TC,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9732,040133190011,33.417187,-111.936715,Forest Av & Gammage Pkwy,"FLSH, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5258,040133190021,33.412672,-111.926443,Rural Rd & Spence Av,"72, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1789,040133190022,33.421813,-111.941515,University Dr & Maple Av,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+24,040133190022,33.414547,-111.934651,Apache Bl & College Av,FLSH,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3447,040133190022,33.420803,-111.939811,Mill Av & 9th St,"66, JUPI, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3448,040133190022,33.419474,-111.939778,Mill Av & 10th St,"66, JUPI, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3453,040133190022,33.407893,-111.939658,Mill Av & Broadway Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3466,040133190022,33.414537,-111.93974,Mill Av & 13th St,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5191,040133190022,33.41888,-111.940101,Mill Av & 10th St,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5193,040133190022,33.414148,-111.940015,Mill Av & 13th St,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5210,040133190022,33.421085,-111.94014,Mill Av & University Dr,"66, JUPI, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5211,040133190022,33.407995,-111.939978,Mill Av & Broadway Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5274,040133190022,33.408007,-111.926384,Rural Rd & Broadway Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5474,040133190022,33.407654,-111.926658,Broadway Rd & Rural Rd,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5481,040133190022,33.40758,-111.930667,Broadway Rd & Ventura Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5489,040133190022,33.407538,-111.934714,Broadway Rd & College Av,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6372,040133190022,33.407492,-111.940285,Broadway Rd & Mill Av,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+859,040133190022,33.421847,-111.939307,University Dr & Mill Av,"30, MERC, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9468,040133190022,33.410229,-111.926414,Rural Rd & Vista Del Cerro Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30357,040133191011,33.41672,-111.917965,Lemon St & Dorsey Ln,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+30358,040133191011,33.416806,-111.921942,Lemon St & Terrace Rd,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30350,040133191012,33.41669,-111.921852,Lemon St & Terrace Rd,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3525,040133191012,33.41507,-111.926053,Rural Rd & Apache Bl,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+30356,040133191031,33.419324,-111.917735,Dorsey Ln & 8th St,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3545,040133191031,33.420481,-111.926139,Rural Rd & Terrace Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+863,040133191031,33.421882,-111.925963,University Dr & Rural Rd,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+864,040133191031,33.421906,-111.922113,University Dr & Athletes Pl,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30351,040133191032,33.416846,-111.917663,Dorsey Ln & Lemon St,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5163,040133191032,33.417029,-111.909234,McClintock Dr & Don Carlos Av,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+15,040133191033,33.419432,-111.912607,8th St & Una Av,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+30578,040133191033,33.419587,-111.909403,8th St & McClintock Dr,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30579,040133191033,33.419464,-111.909388,8th St & McClintock Dr,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5172,040133191033,33.421489,-111.909304,McClintock Dr & University Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5177,040133191033,33.419749,-111.909235,McClintock Dr & 8th St,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5325,040133191033,33.419576,-111.912965,8th St & Una Av,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+854,040133191033,33.421899,-111.917305,University Dr & Dorsey Ln,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9418,040133191033,33.421843,-111.913035,University Dr & 1655 East,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3543,040133191041,33.413173,-111.926113,Rural Rd & Spence Av,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+9669,040133191041,33.411818,-111.926118,Rural Rd & 1500 South,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,True,0
+3547,040133191042,33.410684,-111.926123,Rural Rd & Vista Del Cerro Dr,"72, MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5455,040133191042,33.407656,-111.913927,Broadway Rd & Elm St,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5466,040133191042,33.407654,-111.909715,Broadway Rd & McClintock Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9424,040133191042,33.40798,-111.917589,Dorsey Ln & Broadway Rd,"MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5156,040133191043,33.414339,-111.909267,McClintock Dr & Apache Bl,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3529,040133191044,33.408049,-111.926092,Rural Rd & Broadway Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5454,040133191044,33.407648,-111.918008,Broadway Rd & Dorsey Ln,"45, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5461,040133191044,33.407652,-111.924061,Broadway Rd & Jentilly Ln,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5485,040133191044,33.40764,-111.920702,Broadway Rd & 1208 East,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+30433,040133192011,33.418695,-111.893944,Escalante Center,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5809,040133192011,33.418501,-111.893555,Orange St & Lola Ln,MERC,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+862,040133192011,33.421941,-111.895876,University Dr & River Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+870,040133192011,33.421812,-111.892335,University Dr & Price Rd,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+871,040133192011,33.421947,-111.899981,University Dr & Smith Rd,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3421,040133192012,33.417807,-111.908988,McClintock Dr & Don Carlos Av,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3425,040133192014,33.419369,-111.908962,McClintock Dr & Hayden Ln,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+857,040133192014,33.421844,-111.908184,University Dr & McClintock Dr,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+858,040133192014,33.421952,-111.903332,University Dr & Perry Ln,"30, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3417,040133192021,33.414277,-111.908954,McClintock Dr & Apache Bl,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3420,040133192022,33.408077,-111.908899,McClintock Dr & Broadway Rd,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5453,040133192022,33.407631,-111.901101,Broadway Rd & Country Club Wy,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5464,040133192022,33.407638,-111.904503,Broadway Rd & Los Feliz Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5470,040133192022,33.407635,-111.892354,Broadway Rd & 2100 East,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5488,040133192022,33.407629,-111.897433,Broadway Rd & River Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+855,040133193001,33.421969,-111.882498,University Dr & Evergreen Rd,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+869,040133193001,33.422002,-111.879955,University Dr & May,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+872,040133193001,33.421964,-111.887128,University Dr & George Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3485,040133193002,33.408009,-111.89025,Price Rd & Broadway Rd,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+861,040133193002,33.421866,-111.889424,University Dr & 2300 East,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9682,040133193002,33.407646,-111.889933,Broadway Rd & Price Rd,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5164,040133194011,33.37981,-111.909423,McClintock Dr & Dunbar Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+8047,040133194011,33.378575,-111.909796,Baseline Rd & McClintock Dr,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3536,040133194012,33.38804,-111.926272,Rural Rd & Hermosa Dr,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3538,040133194012,33.389595,-111.926239,Rural Rd & La Jolla Dr,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+716,040133194012,33.3928,-111.925887,Southern Av & Rural Rd,"61, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+720,040133194012,33.392839,-111.922628,Southern Av & Terrace Rd,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5166,040133194013,33.390525,-111.909319,McClintock Dr & Laguna Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5170,040133194013,33.392539,-111.909308,McClintock Dr & Southern Av,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5176,040133194013,33.387397,-111.909343,McClintock Dr & Hermosa Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+690,040133194013,33.392815,-111.911017,Southern Av & Butte Av,"61, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+696,040133194013,33.392833,-111.917255,Southern Av & Dorsey Ln,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+711,040133194013,33.392861,-111.914844,Southern Av & Oak St,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3553,040133194014,33.384203,-111.926274,Rural Rd & Superstition Fwy,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5161,040133194014,33.383583,-111.909373,McClintock Dr & Carson Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5175,040133194014,33.382152,-111.909387,McClintock Dr & Minton Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6285,040133194014,33.378519,-111.914068,Baseline Rd & Elm St,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3526,040133194015,33.378852,-111.928488,Rural Rd & Baseline Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3530,040133194015,33.381518,-111.927102,Rural Rd & Lakeshore Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6280,040133194015,33.378479,-111.918224,Baseline Rd & Dorsey Ln,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6284,040133194015,33.378459,-111.920868,Baseline Rd & Lakeshore Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6292,040133194015,33.378397,-111.926073,Baseline Rd & 950 East,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3426,040133194021,33.39057,-111.90901,McClintock Dr & La Jolla Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3433,040133194021,33.387148,-111.908992,McClintock Dr & Hermosa Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+694,040133194021,33.392854,-111.900847,Southern Av & Country Club Wy,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+707,040133194021,33.392802,-111.90859,Southern Av & McClintock Dr,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+715,040133194021,33.392844,-111.895912,Southern Av & River Dr,"61, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+730,040133194021,33.392845,-111.904434,Southern Av & Los Feliz Dr,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+731,040133194021,33.39274,-111.892882,Southern Av & Price Rd,"61, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3418,040133194022,33.378925,-111.909087,McClintock Dr & Baseline Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3423,040133194022,33.380935,-111.909071,McClintock Dr & Ellis Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3434,040133194022,33.384083,-111.909,McClintock Dr & Carson Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5358,040133194022,33.378581,-111.904208,Baseline Rd & Hazelton Ln,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5372,040133194022,33.378596,-111.900993,Baseline Rd & Country Club Wy,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5373,040133194022,33.37859,-111.89432,Baseline Rd & Price Rd,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5374,040133194022,33.378579,-111.897511,Baseline Rd & River Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5381,040133194022,33.378575,-111.906764,Baseline Rd & 1800 East,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+171,040133194031,33.407342,-111.908317,Broadway Rd & McClintock Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3415,040133194031,33.400453,-111.90897,McClintock Dr & Alameda Dr,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3429,040133194031,33.405033,-111.908983,McClintock Dr & Palmcroft Dr,"81, 81s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5950,040133194032,33.393104,-111.892531,Southern Av & Price Rd,"61, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5951,040133194032,33.393095,-111.896509,Southern Av & River Dr,"61, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3430,040133194033,33.393238,-111.908911,McClintock Dr & Southern Av,"81, 81s, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3435,040133194033,33.398101,-111.908934,McClintock Dr & Campus Dr,"81, 81s, MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5936,040133194033,33.393094,-111.901107,Southern Av & Country Club Wy,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5946,040133194033,33.393094,-111.905165,Southern Av & Los Feliz Dr,"61, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9361,040133194033,33.396531,-111.906916,Del Rio Dr & McClintock Dr,"JUPI, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9362,040133194033,33.396675,-111.906932,Del Rio Dr & McClintock Dr,"MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+9363,040133194033,33.39652,-111.904433,Del Rio Dr & Los Feliz Dr,"JUPI, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9364,040133194033,33.39668,-111.90443,Del Rio Dr & Los Feliz Dr,"MARS, MARz",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+158,040133194034,33.407365,-111.899867,Broadway Rd & Country Club Wy,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+169,040133194034,33.407353,-111.903879,Broadway Rd & Los Feliz Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+178,040133194034,33.407353,-111.897352,Broadway Rd & River Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+193,040133194034,33.407255,-111.892588,Broadway Rd & Price Rd,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30557,040133194034,33.403936,-111.897903,Concorda Dr & River Dr,MARz,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+157,040133194041,33.407337,-111.888946,Broadway Rd & Cottonwood Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5938,040133194041,33.393138,-111.883674,Southern Av & Evergreen Rd,"61, 61s, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5939,040133194041,33.39311,-111.887941,Southern Av & George Dr,"61, 61s, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+697,040133194042,33.392862,-111.882534,Southern Av & Evergreen Rd,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+698,040133194042,33.39286,-111.887402,Southern Av & George Dr,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+714,040133194042,33.392738,-111.88978,Southern Av & 2300 East,"61, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+187,040133195001,33.407375,-111.92215,Broadway Rd & Terrace Rd,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+192,040133195001,33.407376,-111.919842,Broadway Rd & 1221 East,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5937,040133195001,33.393083,-111.918193,Southern Av & Dorsey Ln,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+180,040133195002,33.407376,-111.925562,Broadway Rd & Rural Rd,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3523,040133195002,33.400644,-111.926121,Rural Rd & Alameda Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3528,040133195002,33.403756,-111.926139,Rural Rd & Broadmor Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3540,040133195002,33.397249,-111.926169,Rural Rd & Loyola Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3541,040133195002,33.394061,-111.926096,Rural Rd & Southern Av,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5962,040133195002,33.393074,-111.923239,Southern Av & Terrace Rd,"61, 61s, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+159,040133195003,33.407372,-111.91734,Broadway Rd & Dorsey Ln,"45, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+161,040133195003,33.407371,-111.912703,Broadway Rd & Elm St,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5159,040133195003,33.407084,-111.909266,McClintock Dr & Broadway Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5155,040133195004,33.399917,-111.90926,McClintock Dr & Alameda Dr,"81, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5160,040133195004,33.398063,-111.90926,McClintock Dr & Campus Dr,"61s, 81, MARS",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5168,040133195004,33.403889,-111.909251,McClintock Dr & Palmcroft Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5174,040133195004,33.394956,-111.909276,McClintock Dr & 3200 South,"61s, 81",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5912,040133195004,33.393093,-111.911766,Southern Av & Juniper St,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5948,040133195004,33.393088,-111.90986,Southern Av & McClintock Dr,"61, 61s, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9674,040133195004,33.393084,-111.914364,Southern Av & 1470 East,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+181,040133196001,33.407366,-111.930418,Broadway Rd & Sierra Vista Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5266,040133196001,33.403157,-111.926453,Rural Rd & Broadmor Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5261,040133196002,33.399678,-111.926459,Rural Rd & Alameda Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5275,040133196002,33.394835,-111.926474,Rural Rd & Geneva Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5291,040133196002,33.397431,-111.926469,Rural Rd & Wesleyan Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5947,040133196002,33.393043,-111.930874,Southern Av & McAllister Av,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5955,040133196002,33.393104,-111.926758,Southern Av & Rural Rd,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3454,040133196003,33.397967,-111.939534,Mill Av & Del Rio Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3457,040133196003,33.395657,-111.939503,Mill Av & Geneva Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3461,040133196003,33.393214,-111.939421,Mill Av & Southern Av,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5199,040133196003,33.399552,-111.93982,Mill Av & Alameda Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5202,040133196003,33.397628,-111.939788,Mill Av & Del Rio Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5204,040133196003,33.394825,-111.939739,Mill Av & Geneva Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5935,040133196003,33.393021,-111.935524,Southern Av & College Av,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6970,040133196003,33.392969,-111.940414,Southern Av & Mill Av,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+173,040133196004,33.4073,-111.939195,Broadway Rd & Mill Av,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3451,040133196004,33.400362,-111.939542,Mill Av & Alameda Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3464,040133196004,33.402894,-111.939587,Mill Av & Broadmor Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5188,040133196004,33.402887,-111.939862,Mill Av & Broadmor Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7868,040133196004,33.407342,-111.935112,Broadway Rd & College Av,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1086,040133197051,33.407246,-111.944269,Broadway Rd & Farmer Av,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1093,040133197051,33.407288,-111.958065,Broadway Rd & Cutler Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+1098,040133197051,33.40726,-111.95175,Broadway Rd & Hardy Dr,"45, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+1099,040133197051,33.407288,-111.954521,Broadway Rd & Industrial Park Av,"45, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+1103,040133197051,33.40732,-111.960292,Broadway Rd & Priest Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1105,040133197051,33.407258,-111.947428,Broadway Rd & Roosevelt St,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1650,040133197051,33.392707,-111.960072,Southern Av & Priest Dr,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1655,040133197051,33.392731,-111.955352,Southern Av & Westfall Av,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3378,040133197051,33.403041,-111.952031,Hardy Dr & 24th St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3379,040133197051,33.400395,-111.952025,Hardy Dr & Alameda Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3383,040133197051,33.396686,-111.952014,Hardy Dr & Fairmont Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3386,040133197051,33.393274,-111.951856,Hardy Dr & Southern Av,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3498,040133197051,33.40401,-111.960623,Priest Dr & 23rd St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3500,040133197051,33.400994,-111.960582,Priest Dr & Alameda Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3506,040133197051,33.396727,-111.960607,Priest Dr & Fairmont Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3507,040133197051,33.388978,-111.96066,Priest Dr & Manhatton Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3509,040133197051,33.393503,-111.960527,Priest Dr & Southern Av,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5113,040133197051,33.403565,-111.952229,Hardy Dr & 23rd St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5115,040133197051,33.399855,-111.952223,Hardy Dr & Alameda Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5117,040133197051,33.407081,-111.952287,Hardy Dr & Broadway Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5120,040133197051,33.396283,-111.952212,Hardy Dr & Fairmont Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5122,040133197051,33.389117,-111.952645,Hardy Dr & Manhatton Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5913,040133197051,33.392947,-111.943991,Southern Av & Kyrene Rd,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6952,040133197051,33.392957,-111.955873,Southern Av & Westfall Av,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6967,040133197051,33.392972,-111.952651,Southern Av & Hardy Dr,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6974,040133197051,33.392949,-111.948132,Southern Av & Roosevelt St,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7653,040133197051,33.391082,-111.960605,Priest Dr & La Jolla Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+7695,040133197051,33.392553,-111.952102,Hardy Dr & Southern Av,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1646,040133197052,33.392727,-111.951558,Southern Av & Hardy Dr,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3395,040133197052,33.389145,-111.952473,Hardy Dr & Manhatton Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1651,040133197053,33.392719,-111.947424,Southern Av & Roosevelt St,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+1661,040133197053,33.392729,-111.944361,Southern Av & Kyrene Rd,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3391,040133197061,33.384174,-111.952239,Hardy Dr & Greenway Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3380,040133197062,33.37854,-111.952366,Hardy Dr & Baseline Rd,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6283,040133197062,33.378323,-111.946248,Baseline Rd & Kyrene Rd,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6289,040133197062,33.378343,-111.948125,Baseline Rd & Roosevelt St,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7729,040133197062,33.38069,-111.952354,Hardy Dr & Minton Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3495,040133197063,33.380837,-111.961228,Priest Dr & Darrow Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3502,040133197063,33.385033,-111.960737,Priest Dr & AZ Mills East,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5123,040133197063,33.380356,-111.952525,Hardy Dr & Minton Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5128,040133197063,33.384116,-111.95242,Hardy Dr & 4502 South,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6271,040133197063,33.378396,-111.960592,Baseline Rd & Darrow Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6282,040133197063,33.37836,-111.952958,Baseline Rd & Hardy Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6293,040133197063,33.37838,-111.957628,Baseline Rd & 1222 West,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6295,040133197063,33.378365,-111.955132,Baseline Rd & Terry Ln,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3503,040133197071,33.378839,-111.962885,Priest Dr & Baseline Rd,"48, 56",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5231,040133197071,33.380405,-111.962039,Priest Dr & Darrow Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5236,040133197071,33.384066,-111.961137,Priest Dr & AZ Mills East,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6288,040133197071,33.378464,-111.963863,Baseline Rd & Priest Dr,"48, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9558,040133200021,33.378095,-111.964887,Baseline Rd & AZ Mills South,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+1642,040133197081,33.392731,-111.963061,Southern Av & Clementine Dr,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5245,040133197081,33.389967,-111.960982,Priest Dr & La Jolla Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5248,040133197081,33.392157,-111.960961,Priest Dr & Southern Av,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7654,040133197081,33.388417,-111.961083,Priest Dr & US 60,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1627,040133197082,33.392649,-111.975632,Southern Av & Fair Ln,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+1639,040133197082,33.392622,-111.977849,Southern Av & 48th St,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1649,040133197082,33.392659,-111.971796,Southern Av & Potter Rd,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1012,040133197083,33.378033,-111.977727,Baseline Rd & 48th St,"48, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6287,040133197083,33.378403,-111.972391,Baseline Rd & Arizona Grand Pkwy,"48, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7679,040133197083,33.378371,-111.975619,Baseline Rd & Calle Los Cerros,"48, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7681,040133197083,33.37806,-111.972327,Baseline Rd & Arizona Grand Pkwy,"48, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9466,040133197083,33.378125,-111.973761,Baseline Rd & Calle Los Cerros Dr,"48, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+1088,040133197091,33.40719,-111.977504,Broadway Rd & 48th St,"45, 48",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3235,040133197091,33.40034,-111.978123,48th St & Alameda Dr,"48, 52, 52s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3236,040133197091,33.396773,-111.97819,48th St & Fairmont Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3237,040133197091,33.393125,-111.978157,48th St & Southern Av,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6972,040133197091,33.392917,-111.972821,Southern Av & Potter Rd,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6983,040133197091,33.392889,-111.975721,Southern Av & Fair Ln,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+8909,040133197091,33.403379,-111.978123,48th St & Westcourt Wy,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1091,040133197101,33.407347,-111.965345,Broadway Rd & 55th St,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1787,040133197101,33.421771,-111.975727,University Dr & 48th St,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1788,040133197101,33.421812,-111.969109,University Dr & 52nd St,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1791,040133197101,33.421837,-111.965485,University Dr & Edward Dr,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30016,040133197101,33.431203,-111.966312,Rio Salado Pkwy & 1721 West,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+30017,040133197101,33.431419,-111.96687,Rio Salado Pkwy & 1910 West,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3247,040133197101,33.417978,-111.969425,52nd St & 10th Pl,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5229,040133197101,33.410139,-111.960954,Priest Dr & 18th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5230,040133197101,33.417373,-111.960994,Priest Dr & 11th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5232,040133197101,33.412855,-111.960954,Priest Dr & 14th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5233,040133197101,33.425327,-111.961156,Priest Dr & 5th St,"56, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5235,040133197101,33.399857,-111.960901,Priest Dr & Alameda Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5240,040133197101,33.406995,-111.960901,Priest Dr & Broadway Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5243,040133197101,33.396169,-111.960956,Priest Dr & Fairmont Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5247,040133197101,33.428959,-111.961147,Priest Dr & Rio Salado Pkwy,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5250,040133197101,33.421266,-111.961069,Priest Dr & University Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6373,040133197101,33.407561,-111.961209,Broadway Rd & Priest Dr,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6386,040133197101,33.40764,-111.965301,Broadway Rd & 55th St,45,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6962,040133197101,33.392949,-111.964062,Southern Av & Clementine Dr,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6973,040133197101,33.393032,-111.961321,Southern Av & Priest Dr,"61, 61s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7105,040133197101,33.422053,-111.969928,University Dr & 52nd St,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7111,040133197101,33.422073,-111.965521,University Dr & Lindon Ln,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7113,040133197101,33.422092,-111.961319,University Dr & Priest Dr,"30, VENU",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7116,040133197101,33.42204,-111.975897,University Dr & 48th St,30,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7651,040133197101,33.414957,-111.960987,Priest Dr & 13th St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+7652,040133197101,33.404003,-111.9609,Priest Dr & Fountainhead Pkwy,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7812,040133197101,33.417685,-111.969626,52nd St & Medtronic Wy,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7814,040133197101,33.413833,-111.969391,52nd St & 14th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7816,040133197101,33.413263,-111.969587,52nd St & 14th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7817,040133197101,33.421609,-111.969683,52nd St & University Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+8911,040133197101,33.43013,-111.969781,Rio Salado Pkwy & 2050 West,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8912,040133197101,33.411329,-111.969587,52nd St & 16th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8913,040133197101,33.426644,-111.969539,52nd St & 4th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+8914,040133197101,33.411796,-111.969397,52nd St & 16th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8915,040133197101,33.430336,-111.969391,Rio Salado Pkwy & 2021 West,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8916,040133197101,33.429542,-111.961552,Rio Salado Pkwy & Priest Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9420,040133197101,33.426564,-111.969724,52nd St & 4th St,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9563,040133197101,33.422371,-111.969444,52nd St & University Dr,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3452,040133198011,33.37884,-111.939211,Mill Av & Baseline Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3455,040133198011,33.380864,-111.939246,Mill Av & Ellis Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5371,040133198011,33.378368,-111.935947,Baseline Rd & College Av,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5201,040133198012,33.382786,-111.939568,Mill Av & Carter Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5203,040133198012,33.380387,-111.939538,Mill Av & Ellis Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+6275,040133198012,33.378356,-111.941859,Baseline Rd & Ash Av,"66, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6286,040133198012,33.378372,-111.939811,Baseline Rd & Mill Av,"66, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3465,040133198013,33.383537,-111.939297,Mill Av & Carter Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5268,040133198013,33.380897,-111.927959,Rural Rd & Carter Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5279,040133198013,33.379601,-111.928685,Rural Rd & Minton Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5286,040133198013,33.384372,-111.926697,Rural Rd & Superstition Fwy,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5375,040133198013,33.378399,-111.929441,Baseline Rd & Rural Rd,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3458,040133198021,33.388501,-111.939364,Mill Av & Hermosa Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3460,040133198021,33.390987,-111.93942,Mill Av & Pebble Beach Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+709,040133198021,33.392719,-111.939165,Southern Av & Mill Av,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5187,040133198022,33.390422,-111.939673,Mill Av & Pebble Beach Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5206,040133198022,33.38793,-111.939638,Mill Av & Hermosa Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5209,040133198022,33.392545,-111.939731,Mill Av & Southern Av,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5277,040133198023,33.387443,-111.926594,Rural Rd & Hermosa Dr,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5278,040133198023,33.389975,-111.926586,Rural Rd & Tempe Library PNR,"521, 72, JUPI, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5284,040133198023,33.392446,-111.926546,Rural Rd & Southern Av,"72, JUPI, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+693,040133198023,33.392776,-111.934223,Southern Av & College Av,61,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+724,040133198023,33.392831,-111.930137,Southern Av & McAllister Av,"61, JUPI",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9733,040133198023,33.390759,-111.927981,Tempe Library,"JUPI, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3446,040133199021,33.371548,-111.935147,Mill Av & Forest Av,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5264,040133199021,33.377645,-111.928895,Rural Rd & Baseline Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+5280,040133199021,33.374933,-111.928795,Rural Rd & Oxford Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+63,040133199021,33.378094,-111.934845,Baseline Rd & College Av,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+73,040133199021,33.378081,-111.938888,Baseline Rd & Mill Av,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+1016,040133199022,33.378007,-111.945454,Baseline Rd & Kyrene Rd,"66, 77",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3397,040133199022,33.374361,-111.945805,Kyrene Rd & Colgate Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3399,040133199022,33.371335,-111.94579,Kyrene Rd & Cornell Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3402,040133199022,33.367581,-111.945767,Kyrene Rd & Gemini Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3404,040133199022,33.364001,-111.945715,Kyrene Rd & Guadalupe Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+47,040133199022,33.378075,-111.942139,Baseline Rd & Ash Av,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5190,040133199022,33.371448,-111.935417,Mill Av & All American Wy,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5270,040133199022,33.371817,-111.928788,Rural Rd & Cornell Dr,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5292,040133199022,33.367085,-111.928779,Rural Rd & Westchester Dr,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5664,040133199022,33.363816,-111.937772,Guadalupe Rd & Maple Av,"62s, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5665,040133199022,33.363842,-111.934004,Guadalupe Rd & College Av,62s,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5672,040133199022,33.363887,-111.928941,Guadalupe Rd & Rural Rd,62s,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5673,040133199022,33.363775,-111.941162,Guadalupe Rd & Ash Av,"62s, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3521,040133199031,33.374235,-111.928538,Rural Rd & Oxford Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3542,040133199031,33.37256,-111.928507,Rural Rd & Southshore Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+77,040133199031,33.37812,-111.927748,Baseline Rd & Rural Rd,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+80,040133199031,33.378114,-111.925724,Baseline Rd & 999 East,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5167,040133199032,33.365365,-111.911369,McClintock Dr & Libra Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5171,040133199032,33.371996,-111.911425,McClintock Dr & Southshore Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5173,040133199032,33.369195,-111.9114,McClintock Dr & Watson Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5668,040133199032,33.363869,-111.915754,Guadalupe Rd & Juniper St,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5670,040133199032,33.363893,-111.911785,Guadalupe Rd & McClintock Dr,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3535,040133199033,33.364245,-111.928422,Rural Rd & Guadalupe Rd,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3549,040133199033,33.367715,-111.92846,Rural Rd & Westchester Dr,"72, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5654,040133199033,33.363873,-111.924433,Guadalupe Rd & Terrace Rd,"62s, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5669,040133199033,33.363886,-111.920314,Guadalupe Rd & Lakeshore Dr,"62s, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+43,040133199034,33.378232,-111.917246,Baseline Rd & Dorsey Ln,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5154,040133199034,33.375842,-111.910263,McClintock Dr & Oxford Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5157,040133199034,33.378088,-111.909422,McClintock Dr & Baseline Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+70,040133199034,33.378183,-111.920051,Baseline Rd & Lakeshore Dr,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+71,040133199034,33.378257,-111.913442,Baseline Rd & Marine Dr,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3424,040133199041,33.364194,-111.911019,McClintock Dr & Guadalupe Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3428,040133199041,33.375704,-111.910012,McClintock Dr & Oxford Dr,"81, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3432,040133199041,33.369858,-111.91112,McClintock Dr & Watson Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3436,040133199041,33.37184,-111.911173,McClintock Dr & Cornell Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+44,040133199041,33.378314,-111.904629,Baseline Rd & Hazelton Ln,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5666,040133199041,33.363903,-111.903019,Guadalupe Rd & Country Club Wy,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5667,040133199041,33.363906,-111.906972,Guadalupe Rd & Hazelton Ln,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+72,040133199041,33.378306,-111.908769,Baseline Rd & McClintock Dr,"77, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+64,040133199043,33.378321,-111.900322,Baseline Rd & Country Club Wy,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+76,040133199043,33.378315,-111.896951,Baseline Rd & River Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+81,040133199043,33.378245,-111.894405,Baseline Rd & Price Rd,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3527,040133199051,33.358209,-111.928388,Rural Rd & Bell De Mar Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3544,040133199051,33.361175,-111.928441,Rural Rd & Vaughn Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+387,040133199051,33.363636,-111.9281,Guadalupe Rd & Rural Rd,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+388,040133199051,33.363644,-111.924157,Guadalupe Rd & Terrace Rd,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+383,040133199052,33.363643,-111.914547,Guadalupe Rd & Juniper St,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+384,040133199052,33.36362,-111.919483,Guadalupe Rd & Lakeshore Dr,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5158,040133199052,33.359468,-111.911359,McClintock Dr & Bell De Mar Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5165,040133199052,33.363325,-111.911417,McClintock Dr & Guadalupe Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5162,040133199053,33.354074,-111.91134,McClintock Dr & Dava Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5625,040133199053,33.349245,-111.911932,Elliot Rd & McClintock Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5630,040133199053,33.349257,-111.915241,Elliot Rd & Willow Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3533,040133199054,33.34964,-111.928285,Rural Rd & Elliot Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3552,040133199054,33.354124,-111.92835,Rural Rd & Stephens Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5623,040133199054,33.349296,-111.92006,Elliot Rd & Lakeshore Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5627,040133199054,33.349295,-111.923749,Elliot Rd & Rita Ln,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3419,040133199061,33.360106,-111.911056,McClintock Dr & Bell De Mar Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+382,040133199061,33.36367,-111.906195,Guadalupe Rd & Hazelton Ln,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+385,040133199061,33.363591,-111.910533,Guadalupe Rd & McClintock Dr,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3416,040133199062,33.353958,-111.911016,McClintock Dr & Anozira Pkwy,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3422,040133199062,33.349517,-111.91103,McClintock Dr & Elliot Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5621,040133199062,33.349346,-111.903251,Elliot Rd & Shutterfly Wy,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5624,040133199062,33.34932,-111.907196,Elliot Rd & Los Feliz Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5626,040133199062,33.349524,-111.895368,Elliot Rd & Price Rd,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5628,040133199062,33.349394,-111.898266,Elliot Rd & River Pkwy,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+322,040133199071,33.349035,-111.923789,Elliot Rd & Rita Ln,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+340,040133199071,33.349033,-111.927668,Elliot Rd & Rural Rd,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3519,040133199071,33.346348,-111.928306,Rural Rd & Vinedo Ln,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3531,040133199071,33.342255,-111.92829,Rural Rd & Carver Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3551,040133199071,33.343891,-111.928289,Rural Rd & Secretariat Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+334,040133199072,33.349021,-111.919567,Elliot Rd & Lakeshore Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+342,040133199072,33.348998,-111.915389,Elliot Rd & Willow Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+343,040133199072,33.348941,-111.913403,Elliot Rd & 1515 East,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3532,040133199072,33.338503,-111.928252,Rural Rd & El Freda Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3548,040133199072,33.335096,-111.928239,Rural Rd & Warner Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8988,040133199072,33.348295,-111.911403,McClintock Dr & Elliot Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8989,040133199072,33.34425,-111.911309,McClintock Dr & Secretariat Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+8990,040133199072,33.339318,-111.911287,McClintock Dr & Calle De Caballos,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1393,040133199081,33.363555,-111.940575,Guadalupe Rd & Ash Av,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1394,040133199081,33.363545,-111.945391,Guadalupe Rd & Kyrene Rd,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1395,040133199081,33.363557,-111.938072,Guadalupe Rd & Maple Av,STRN,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3398,040133199081,33.358014,-111.945682,Kyrene Rd & Bell De Mar Dr,"62, 66",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3400,040133199081,33.361025,-111.9457,Kyrene Rd & Vaughn St,"62, 66",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3403,040133199081,33.355426,-111.945704,Kyrene Rd & Grove Pkwy,"62, 66, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5265,040133199081,33.357462,-111.928683,Rural Rd & Bell De Mar Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5271,040133199081,33.355387,-111.928695,Rural Rd & Divot Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5276,040133199081,33.363316,-111.92876,Rural Rd & Guadalupe Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5285,040133199081,33.360534,-111.928686,Rural Rd & Strahan Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5294,040133199081,33.353098,-111.928675,Rural Rd & Todd Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5629,040133199081,33.349323,-111.928887,Elliot Rd & Rural Rd,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5632,040133199081,33.349314,-111.933572,Elliot Rd & College Av,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6548,040133199081,33.349335,-111.939419,Elliot Rd & Kyrene Canal Path,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6571,040133199081,33.34931,-111.937404,Elliot Rd & Mill Av,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+323,040133199091,33.349069,-111.903073,Elliot Rd & Shutterfly Wy,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+337,040133199091,33.349031,-111.906464,Elliot Rd & Los Feliz Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+338,040133199091,33.348965,-111.910696,Elliot Rd & McClintock Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+345,040133199091,33.349112,-111.898589,Elliot Rd & River Pkwy,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5255,040133199091,33.345115,-111.897417,River Pkwy & Technology Cir,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6167,040133199091,33.334834,-111.901102,Warner Rd & Fairfield Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6173,040133199091,33.334779,-111.906922,Warner Rd & Los Feliz Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7735,040133199091,33.334805,-111.903785,Warner Rd & Kenwood Ln,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+8985,040133199091,33.335116,-111.91102,McClintock Dr & Warner Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8986,040133199091,33.339799,-111.911026,McClintock Dr & Calle De Caballos,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8987,040133199091,33.344868,-111.911028,McClintock Dr & Secretariat Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9345,040133199091,33.339849,-111.899131,Centennial Cir & River Pkwy,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+329,040133199101,33.349061,-111.933511,Elliot Rd & College Av,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+339,040133199101,33.349039,-111.936776,Elliot Rd & Mill Av,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5269,040133199101,33.341626,-111.92861,Rural Rd & Carver Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5272,040133199101,33.338067,-111.92856,Rural Rd & El Freda Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5273,040133199101,33.348702,-111.928694,Rural Rd & Elliot Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5283,040133199101,33.344003,-111.9286,Rural Rd & Secretariat Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5289,040133199101,33.345954,-111.928632,Rural Rd & Vinedo Ln,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+1263,040133199102,33.349035,-111.949475,Elliot Rd & Roosevelt St,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1275,040133199102,33.348963,-111.953708,Elliot Rd & Hardy Dr,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1280,040133199102,33.348941,-111.962534,Elliot Rd & Priest Dr,"108, 522, 56",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+1281,040133199102,33.348994,-111.957863,Elliot Rd & Beck Av,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+30597,040133199102,33.336824,-111.968314,Emerald Dr & Jewel St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3373,040133199102,33.343953,-111.954307,Hardy Dr & Auto Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3388,040133199102,33.334922,-111.954211,Hardy Dr & Warner Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3390,040133199102,33.346307,-111.954351,Hardy Dr & 7805 South,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3392,040133199102,33.339084,-111.954255,Hardy Dr & 8320 South,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5119,040133199102,33.348673,-111.954602,Hardy Dr & Elliot Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5125,040133199102,33.34205,-111.9545,Hardy Dr & Carver Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5126,040133199102,33.338827,-111.954461,Hardy Dr & 8320 South,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5127,040133199102,33.346108,-111.954538,Hardy Dr & 7850 South,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5130,040133199102,33.344083,-111.954542,Hardy Dr & Auto Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+5139,040133199102,33.336474,-111.945788,Kyrene Rd & Calle Monte Vista,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5145,040133199102,33.339099,-111.945835,Kyrene Rd & Palomino Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5149,040133199102,33.341361,-111.945867,Kyrene Rd & Pecan Pl,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5151,040133199102,33.345154,-111.945901,Kyrene Rd & Verde St,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7154,040133199102,33.33466,-111.958988,Warner Rd & Beck Av,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7158,040133199102,33.334686,-111.954732,Warner Rd & Hardy Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+7656,040133199102,33.348292,-111.945884,Kyrene Rd & Elliot Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+7725,040133199102,33.342214,-111.954297,Hardy Dr & Carver Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+7986,040133199102,33.339955,-111.969146,Ruby Dr & IKEA,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+7993,040133199102,33.335112,-111.962925,Priest Dr & Warner Rd,"56, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+7994,040133199102,33.340261,-111.964248,Ruby Dr & Priest Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9127,040133199102,33.336632,-111.954243,Hardy Dr & Tempe Sports Complex,"522, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9128,040133199102,33.335807,-111.954443,Hardy Dr & Tempe Sports Complex,"522, 62",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9447,040133199102,33.340888,-111.962933,Priest Dr & Ruby Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9448,040133199102,33.345818,-111.962965,Priest Dr & Auto Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9449,040133199102,33.348624,-111.963313,Priest Dr & Elliot Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9450,040133199102,33.345145,-111.963295,Priest Dr & Auto Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9451,040133199102,33.339674,-111.963355,Priest Dr & Ruby Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+9453,040133199102,33.34894,-111.965279,Elliot Rd & Autoplex Lp,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+2959,040133199103,33.339313,-111.945571,Kyrene Rd & Palomino Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+330,040133199103,33.349063,-111.93923,Elliot Rd & Kyrene Canal Path,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+333,040133199103,33.349012,-111.944965,Elliot Rd & Kyrene Rd,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3401,040133199103,33.337038,-111.945541,Kyrene Rd & Calle Monte Vista,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3405,040133199103,33.341693,-111.945578,Kyrene Rd & Pecan Pl,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3406,040133199103,33.344926,-111.945608,Kyrene Rd & Verde Ln,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3407,040133199103,33.335075,-111.945467,Kyrene Rd & Warner Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6685,040133200011,33.354905,-111.952467,Grove Pkwy & 600 West,"62, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9672,040133200011,33.354935,-111.948708,Grove Pkwy & Kyrene Rd,"62, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3490,040133200012,33.357644,-111.963008,Priest Dr & Bell De Mar Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+3491,040133200012,33.355568,-111.962959,Priest Dr & Drake Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3493,040133200012,33.352671,-111.962998,Priest Dr & Todd Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4946,040133200012,33.359784,-111.963307,Priest Dr & Carmen St,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5239,040133200012,33.357773,-111.963296,Priest Dr & Bell De Mar Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5242,040133200012,33.355341,-111.963271,Priest Dr & Drake Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5244,040133200012,33.351177,-111.962928,Priest Dr & Grove Pkwy,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5249,040133200012,33.352524,-111.963313,Priest Dr & Todd Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+6566,040133200012,33.34924,-111.966469,Elliot Rd & Harl Av,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6568,040133200012,33.349259,-111.963922,Elliot Rd & Priest Dr,"108, 522, 56",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5143,040133200013,33.363298,-111.946039,Kyrene Rd & Guadalupe Rd,"62, 66",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5146,040133200013,33.360848,-111.945997,Kyrene Rd & Vaughn St,"62, 66",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6692,040133200013,33.363558,-111.954191,Guadalupe Rd & Hardy Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+7659,040133200013,33.358573,-111.945997,Kyrene Rd & Bell De Mar Dr,"62, 66",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7723,040133200013,33.363554,-111.949711,Guadalupe Rd & Roosevelt St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+1387,040133200014,33.354681,-111.953862,Grove Pkwy & Hardy Dr,"62, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1388,040133200014,33.354693,-111.948265,Grove Pkwy & 701 West,"62, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3382,040133200014,33.349524,-111.954343,Hardy Dr & Elliot Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+3394,040133200014,33.351451,-111.954369,Hardy Dr & Chilton Av,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5141,040133200014,33.354464,-111.945991,Kyrene Rd & Grove Pkwy,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6567,040133200014,33.349371,-111.946457,Elliot Rd & Kyrene Rd,"108, 66",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+6569,040133200014,33.349305,-111.95085,Elliot Rd & Roosevelt St,108,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7655,040133200014,33.350604,-111.945924,Kyrene Rd & 7400 South,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3505,040133200015,33.349532,-111.962917,Priest Dr & Elliot Rd,"108, 56, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5118,040133200015,33.3515,-111.954575,Hardy Dr & Chilton Dr,"62, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+5121,040133200015,33.354484,-111.954598,Hardy Dr & Grove Pkwy,"62, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+6565,040133200015,33.349297,-111.955018,Elliot Rd & Hardy Dr,"108, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+6570,040133200015,33.349286,-111.958891,Elliot Rd & Beck Av,"108, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5237,040133200021,33.377245,-111.963307,Priest Dr & Baseline Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+1020,040133200071,33.378057,-111.962472,Baseline Rd & Priest Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+6699,040133200071,33.363781,-111.954078,Guadalupe Rd & Hardy Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+7722,040133200071,33.367677,-111.954676,Hardy Dr & Ladonna Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+8046,040133200071,33.378125,-111.960684,Baseline Rd & Darrow Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,3,False,0
+5137,040133200072,33.377672,-111.946148,Kyrene Rd & Baseline Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5150,040133200072,33.373737,-111.946086,Kyrene Rd & Oxford Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+67,040133200072,33.378052,-111.952163,Baseline Rd & Hardy Dr,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+7680,040133200072,33.378063,-111.948987,Baseline Rd & 647 West,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+1007,040133200073,33.378079,-111.955421,Baseline Rd & Terry Ln,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+1013,040133200073,33.378097,-111.958156,Baseline Rd & Beck Av,77,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5116,040133200073,33.37788,-111.952617,Hardy Dr & Baseline Rd,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5129,040133200073,33.373815,-111.954535,Hardy Dr & Oxford Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5134,040133200073,33.371037,-111.954642,Hardy Dr & Cornell Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+7721,040133200073,33.375592,-111.953043,Hardy Dr & McKemy St,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+3375,040133200074,33.373196,-111.954464,Hardy Dr & Oxford Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+5140,040133200074,33.371417,-111.946068,Kyrene Rd & Cornell Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5144,040133200074,33.367797,-111.94603,Kyrene Rd & La Donna Dr,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6693,040133200074,33.363793,-111.946232,Guadalupe Rd & Kyrene Rd,"62, 62s, STRN",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+6698,040133200074,33.363797,-111.950037,Guadalupe Rd & Roosevelt St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7726,040133200074,33.367681,-111.954471,Hardy Dr & Julie Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7727,040133200074,33.371101,-111.954456,Hardy Dr & Cornell Dr,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+7728,040133200074,33.375377,-111.952961,Hardy Dr & McKemy St,"62, 62s",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+1845,040133201001,33.445022,-111.960418,Washington St & 56th St,1,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+3033,040133201001,33.442861,-111.955814,Priest Dr & Washington St,"1, 56",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+4726,040133201001,33.444219,-111.955212,Priest Dr & Center Pkwy,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4729,040133201001,33.442329,-111.957457,Priest Dr & Washington St,"1, 56",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+7170,040133201001,33.445097,-111.959284,Washington St & Desert Dr,1,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7172,040133201001,33.443078,-111.956688,Washington St & Priest Dr,1,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9559,040133201001,33.445055,-111.954678,Priest Dr & Center Pkwy,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+2849,040133201002,33.440932,-111.930706,College Av & Curry Rd,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+313,040133201002,33.440098,-111.930402,Curry Rd & College Av,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+4733,040133201002,33.438082,-111.926456,Rural Rd & Gilbert Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4749,040133201002,33.44866,-111.926628,Scottsdale Rd & Cavalier Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+4770,040133201002,33.450906,-111.926638,Scottsdale Rd & McKellips Rd,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+4790,040133201002,33.439966,-111.926504,Scottsdale Rd & Curry Rd,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+5604,040133201002,33.440416,-111.926832,Curry Rd & Scottsdale Rd,EART,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+7712,040133201002,33.44635,-111.926618,Scottsdale Rd & Hancock Dr,"72, EART",0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+7713,040133201002,33.443227,-111.926568,Scottsdale Rd & Weber Dr,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30574,040134212011,33.429177,-111.888853,Rio Salado Pkwy & 2325 East,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30575,040134212011,33.429186,-111.886967,Rio Salado Pkwy & 2401 East,48,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1837,040138100001,33.334412,-111.957966,Warner Rd & Beck Av,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+1840,040138100001,33.334359,-111.965884,Warner Rd & Harl Av,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+1844,040138100001,33.33439,-111.962411,Warner Rd & Priest Dr,62,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+30582,040138100001,33.329691,-111.963258,Priest Dr & Caroline Ln,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5147,040138100001,33.334153,-111.945809,Kyrene Rd & Warner Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+8623,040138100001,33.331767,-111.945547,Kyrene Rd & La Vieve Ln,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+8624,040138100001,33.328344,-111.945503,Kyrene Rd & Knox Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+8626,040138100001,33.333022,-111.945472,Kyrene Rd & 8800 South,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+8629,040138100001,33.328477,-111.945765,Kyrene Rd & Knox Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8630,040138100001,33.331137,-111.9458,Kyrene Rd & La Vieve Ln,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+9444,040138100001,33.320681,-111.962962,Priest Dr & Ray Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9445,040138100001,33.327024,-111.96297,Priest Dr & Knox Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+9446,040138100001,33.331836,-111.962975,Priest Dr & Greentree Dr,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9452,040138100001,33.334126,-111.963296,Priest Dr & Warner Rd,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+9462,040138100001,33.323267,-111.963258,Priest Dr & Orchid Ln,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+9463,040138100001,33.323788,-111.962967,Priest Dr & Stacey Ln,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30096,040138101001,33.32017,-111.92885,Ray Rd & Rural Rd,140,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5259,040138101001,33.331137,-111.928499,Rural Rd & La Vieve Ln,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+5262,040138101001,33.323482,-111.928381,Rural Rd & Alexander Bl,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5290,040138101001,33.33432,-111.928594,Rural Rd & Warner Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+5293,040138101001,33.327606,-111.928451,Rural Rd & Knox Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+8625,040138101002,33.32523,-111.94543,Kyrene Rd & Warner Ranch Rd,66,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+3524,040138101003,33.324065,-111.928059,Rural Rd & Alexander Bl,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3537,040138101003,33.327774,-111.928128,Rural Rd & Knox Rd,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,False,0
+3539,040138101003,33.331185,-111.928218,Rural Rd & La Vieve Ln,72,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+8631,040138101003,33.328583,-111.91126,McClintock Dr & Jeanine Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+8632,040138101003,33.331212,-111.911269,McClintock Dr & La Vieve Ln,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+8633,040138101003,33.333737,-111.911279,McClintock Dr & Warner Rd,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,False,0
+8627,040138101004,33.33194,-111.911039,McClintock Dr & La Vieve Ln,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,True,0
+8628,040138101004,33.328607,-111.911048,McClintock Dr & Jeanine Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+940,040138101004,33.334621,-111.900192,Warner Rd & Fairfield Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+945,040138101004,33.334586,-111.905918,Warner Rd & Los Feliz Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+946,040138101004,33.334515,-111.910628,Warner Rd & McClintock Dr,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,0,True,0
+951,040138101004,33.334623,-111.903227,Warner Rd & Kenwood Ln,81,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,2,False,0
+30014,040138104002,33.325544,-111.963282,Priest Dr & Lisa Ln,56,0,,,,retain,retain,retain,Retain. No validated closure impacts or receiving capacity.,1,True,0
+P1-0,040133197052,33.386661,-111.95224,Hardy & Riviera,62,0,0,1.0,620032,do not open,do not open,do not open,Hold for US 60 structure and curb review • field clearance pending,0,False,278
+P1-1,040133197051,33.385938,-111.952384,Hardy & Riviera,62,0,1,1.0,620033,do not open,do not open,do not open,Hold for US 60 structure and curb review • field clearance pending,0,False,278
+P2-0,040133199061,33.357749,-111.911074,McClintock & Diamond,81,213,0,2.0,810054,do not open,do not open,add,First field visit • field clearance pending,0,False,213
+P2-1,040133199052,33.356993,-111.911368,McClintock & Diamond,81,213,1,2.0,810058,do not open,do not open,add,First field visit • field clearance pending,0,False,213
+P3-0,040133199091,33.342992,-111.911043,McClintock & Citation,81,166,0,3.0,810054,do not open,do not open,add,Check 82 m block connector • field clearance pending,0,False,166
+P3-1,040133199072,33.342371,-111.911333,McClintock & Citation,81,166,1,3.0,810058,do not open,do not open,add,Check 82 m block connector • field clearance pending,0,False,166
+P4-0,040133199041,33.367981,-111.911142,McClintock & Julie,81,105,0,4.0,810054,do not open,do not open,add,Check sensitivity to 400 m cutoff • field clearance pending,0,False,105
+P4-1,040133199032,33.367289,-111.911421,McClintock & Julie,81,105,1,4.0,810058,do not open,do not open,add,Check sensitivity to 400 m cutoff • field clearance pending,0,False,105
+P5-0,040133196004,33.405511,-111.939675,Mill & Palmcroft,66,0,0,5.0,660055,do not open,do not open,do not open,Check 199 m crossing path • field clearance pending,0,False,40
+P5-1,040133196004,33.404712,-111.939889,Mill & Palmcroft,66,0,1,5.0,660063,do not open,do not open,do not open,Check 199 m crossing path • field clearance pending,0,False,40

@@ -1,0 +1,11 @@
+Model,Measure,Before,After,Change,Interpretation
+Scoring alternatives,Stops physically changed,0.0,0.0,0.0,Priorities only
+Legacy placement demo,Total priority points,231.1848529649016,230.06474858025877,-1.1201043846428433,Synthetic placement reduction
+Boarding pilot • 50 sites,Peak weekday bus-minutes saved,0.0,54.06666666666667,54.06666666666667,Assumed two seconds saved per trip
+Strict equity,Residents covered,90738.0,90738.0,0.0,No extra time allowed
+Six stops • time allowance,Residents covered,90738.0,91222.0,484.0,400 m access estimate
+Six stops • time allowance,Population covered (%),50.24614174885236,50.514156611494734,0.2680148626423744,Percentage-point change
+Six stops • time allowance,Need-weighted coverage (%),51.40858573708111,51.63492610059567,0.22634036351455933,Percentage-point change
+Six stops • time allowance,Worst group (%),0.0,0.0,0.0,Percentage-point change
+Six stops • time allowance,Best–worst gap (points),100.0,100.0,0.0,Geographic disparity
+Six stops • time allowance,Additional bus-minutes per weekday,0.0,29.0,29.0,"Fleet total, not minutes per rider"

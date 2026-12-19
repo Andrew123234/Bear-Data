@@ -1,0 +1,11 @@
+pair,route,direction_id,shape_id,lat,lon,nearby_reference,shape_trips,route_offset_m,spacing_m,between_sides_m,pair_population,incremental_pair_population,blocks,max_new_walk_m,status,intersection,review
+1,62,0,620032,33.386661,-111.95224,Hardy Dr & Manhatton Dr,36,6.5,276,100,404,278,2,262.3,Screened only. Field verification required,Hardy & Riviera,Hold for US 60 structure and curb review
+1,62,1,620033,33.385938,-111.952384,Hardy Dr & Greenway Dr,35,4.5,203,100,404,278,2,361.9,Screened only. Field verification required,Hardy & Riviera,Hold for US 60 structure and curb review
+2,81,0,810054,33.357749,-111.911074,McClintock Dr & Bell De Mar Dr,30,13.3,262,160,416,213,1,264.5,Screened only. Field verification required,McClintock & Diamond,First field visit
+2,81,1,810058,33.356993,-111.911368,McClintock Dr & Bell De Mar Dr,28,14.9,275,160,416,213,1,236.9,Screened only. Field verification required,McClintock & Diamond,First field visit
+3,81,0,810054,33.342992,-111.911043,McClintock Dr & Secretariat Dr,30,13.0,208,94,190,166,2,385.7,Screened only. Field verification required,McClintock & Citation,Check 82 m block connector
+3,81,1,810058,33.342371,-111.911333,McClintock Dr & Secretariat Dr,28,17.1,207,94,190,166,2,379.9,Screened only. Field verification required,McClintock & Citation,Check 82 m block connector
+4,81,0,810054,33.367981,-111.911142,McClintock Dr & Watson Dr,30,13.3,208,105,498,105,2,244.9,Screened only. Field verification required,McClintock & Julie,Check sensitivity to 400 m cutoff
+4,81,1,810058,33.367289,-111.911421,McClintock Dr & Watson Dr,28,14.2,211,105,498,105,2,322.5,Screened only. Field verification required,McClintock & Julie,Check sensitivity to 400 m cutoff
+5,66,0,660055,33.405511,-111.939675,Broadway Rd & Mill Av,32,11.1,264,199,542,40,1,319.7,Screened only. Field verification required,Mill & Palmcroft,Check 199 m crossing path
+5,66,1,660063,33.404712,-111.939889,Mill Av & Broadmor Dr,30,9.6,202,199,542,40,1,386.3,Screened only. Field verification required,Mill & Palmcroft,Check 199 m crossing path

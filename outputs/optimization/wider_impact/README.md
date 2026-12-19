@@ -1,0 +1,23 @@
+# Tempe broader service scenarios
+
+This is a modeled weekday service proposal. No public service has changed. Open map.html online, or reach.png offline. The interactive map shows proposed boarding locations, representative extra-trip shapes and residential Census points. A point represents an entire populated block. The estimates describe access to an opportunity. They cannot establish actual use or travel-time changes.
+
+**Route and arrival data provided by permission of Valley Metro.** The [Valley Metro developer page](https://www.valleymetro.org/contact/developers-resources) links to schedule resources. The feed used here covers December 16, 2026. Population comes from 2020 Census blocks with 2024 ACS block-group context. Walk paths derive from © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). The existing access_map and expanded_50 folders document the walking network and candidate screens.
+
+## Outputs
+
+- projects.csv, stops.csv, trips.csv and pilot_runs.csv describe the proposed portfolio with reserve. STRN is Orbit Saturn and 56 is Priest Drive. Directions are GTFS identifiers. Template IDs link to original scheduled trips. All times are local. The minute-resolution files are planning drafts. They are not ready for dispatch.
+- models.csv covers the five models and resource levels. portfolios.csv compares the combined model with and without a time reserve. E, C, R and P are normalized opportunity indices multiplied by 100. R is the percentage of residents near qualifying opportunities. Other columns give the actual modeled time, count and coverage units.
+- blocks.csv assigns each point its highest-scoring opportunity. Its before and after fields are scheduled minutes for timetable actions or walking meters for stops. Old walking distances beyond 400 m are censored at 400. effects.csv lists all qualifying actions in the reserve plan, including overlaps. Never sum their populations. areas.csv summarizes populations by Census block group. wait_comparison.csv averages residential exposure, not rider counts.
+- targets.csv minimizes estimated weekday bus-minutes needed to achieve each potential reach target within this candidate library. thresholds.csv rechecks the fixed reserve portfolio with stronger cutoffs. The first-time access test remains the same in all rows.
+- The street-level feasibility, dwell impact, ridership response, crew and vehicle schedule, direction-specific passenger demand, layovers, cost and funding remain unverified. No relocation, removal, signal, construction or entirely new route is assumed possible without evidence.
+
+## Reproduction
+
+In the repository's outputs directory run python3 wider_impact.py, or run the wider impact section of optimization_evaluation.ipynb to include the maps and plots. Use the same licensed Gurobi environment and Python dependencies as the earlier model, plus Folium and Shapely. Run python3 -m unittest test_wider_impact for schedule and accounting checks. The notebook uses the staged schedule extract and existing project data. To rebuild the schedule extract with the same source feed, run python3 wider_service.py /path/to/gtfs.zip. Preserve leading zeros in Census and shape IDs.
+
+The combined objective uses the provisional 30/30/25/15 policy reference for need-adjusted access, wait relief, distinct residential reach and shorter walking. Each point contributes at most once. Fixed walks use an exponential distance decay with a 400 m half-distance. All changes are additions, with no closures or loss of existing access. Outreach to the six proxy groups with no mapped service requires further corridor and walking-network work.
+
+New service uses existing route patterns and a previously scheduled travel profile. Extra trips fill gaps at a local midpoint of a dominant pattern. Schedule-only comparisons treat a reachable pickup as useful without inferring a destination. Average waiting uses uniformly arriving passengers and a 60-minute ceiling. The AM and PM windows are 07:00–09:00 and 16:00–18:00. The nearest reachable stop on a route and direction must qualify. One qualifying window is sufficient. Totals include people who may never make that trip. Longer-service options extend existing shorter trips only when the ordered stop list is an exact prefix or suffix. A timetable change and new stops on the same route cannot be combined in this model.
+
+The eight-hour resource level is exploratory. The reserve plan limits nominal time to 400 minutes. Times use an illustrative 15% recovery allowance for service changes and ten seconds per scheduled pass at each new stop. The 1,000-draw stress range is an assumption, not a guarantee. Reserves do not replace a full duty, fleet and budget analysis.

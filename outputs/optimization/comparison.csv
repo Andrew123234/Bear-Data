@@ -1,0 +1,20 @@
+Metric,Baseline,Nominal,Change,Change %,5–95%,Unit,Evidence
+E,0.0,0.0,0.0,,0.00 to 0.00,dependent demand points gaining coverage,unchanged by design
+C,0.0,3244.0,3244.0,,-1455.86 to 5273.68,peak weekday bus seconds saved,stress assumption
+R,0.0,0.0,0.0,,0.00 to 0.00,weekday boardings spared displacement relative to unchanged,unchanged by design
+P,0.0,0.0,0.0,,0.00 to 0.00,redundant sites resolved,unchanged by design
+Benefit,0.0,54.06666666666667,54.06666666666667,,-24.26 to 87.89,points,hypothetical
+Retain,907.0,857.0,-50.0,-5.512679162072767,857.00 to 857.00,decisions,fixed decisions
+Relocate,0.0,0.0,0.0,,0.00 to 0.00,decisions,fixed decisions
+Add,0.0,0.0,0.0,,0.00 to 0.00,decisions,fixed decisions
+Consolidate,0.0,0.0,0.0,,0.00 to 0.00,decisions,fixed decisions
+Pilot,0.0,50.0,50.0,,50.00 to 50.00,decisions,fixed decisions
+Open records,907.0,907.0,0.0,0.0,907.00 to 907.00,sites,no closures
+Walking coverage,,,,,—,%,no paths or demand
+Dependent coverage,,,,,—,%,no demand weights
+Additional walking,0.0,0.0,0.0,,0.00 to 0.00,m,no moves
+Exposed,0.0,752.8583333333333,752.8583333333333,,752.86 to 752.86,weekday boardings,historic proxy
+Displaced,0.0,0.0,0.0,,0.00 to 0.00,weekday boardings,no transfers
+Bus time saved,0.0,54.06666666666667,54.06666666666667,,-24.26 to 87.89,peak min,hypothetical
+Implementation cost,,,,,—,USD,no cost estimates
+Modeled violations,0.0,0.0,0.0,,0.00 to 1.00,checks,demo checks only
