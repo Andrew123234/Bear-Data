@@ -37,8 +37,8 @@ def calculate_overall_scores(scores: pd.DataFrame,
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="Calculate weighted bus-stop overall scores.")
-    parser.add_argument("--input", default="bus_stop_scores.csv")
-    parser.add_argument("--output", default="bus_stop_overall_scores.csv")
+    parser.add_argument("--input", default="scoring/bus_stop_scores.csv")
+    parser.add_argument("--output", default="scoring/bus_stop_overall_scores.csv")
     args = parser.parse_args()
     output = calculate_overall_scores(pd.read_csv(args.input, dtype={"stop_id": str}))
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)

@@ -147,7 +147,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Score bus stops with four transparent objectives.")
     parser.add_argument("--stops", default="stop_master_demographics.csv")
     parser.add_argument("--segments", default="segment_master.csv")
-    parser.add_argument("--output", default="bus_stop_scores.csv")
+    parser.add_argument("--output", default="scoring/bus_stop_scores.csv")
     args = parser.parse_args()
     scored = score_stops(pd.read_csv(args.stops), pd.read_csv(args.segments))
     Path(args.output).parent.mkdir(parents=True, exist_ok=True)

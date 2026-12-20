@@ -14,7 +14,7 @@ This is a modeled weekday service proposal. No public service has changed. Open 
 
 ## Reproduction
 
-In the repository's outputs directory run python3 wider_impact.py, or run the wider impact section of optimization_evaluation.ipynb to include the maps and plots. Use the same licensed Gurobi environment and Python dependencies as the earlier model, plus Folium and Shapely. Run python3 -m unittest test_wider_impact for schedule and accounting checks. The notebook uses the staged schedule extract and existing project data. To rebuild the schedule extract with the same source feed, run python3 wider_service.py /path/to/gtfs.zip. Preserve leading zeros in Census and shape IDs.
+In the repository's outputs directory run python3 src/wider_impact.py, or run the wider impact section of optimization/optimization_evaluation.ipynb to include the maps and plots. Use the same licensed Gurobi environment and Python dependencies as the earlier model, plus Folium and Shapely. Run PYTHONPATH=src python3 -m unittest discover -s tests -p test_wider_impact.py for schedule and accounting checks. The notebook uses the staged schedule extract and existing project data. To rebuild the schedule extract with the same source feed, run python3 src/wider_service.py /path/to/gtfs.zip. Preserve leading zeros in Census and shape IDs.
 
 The combined objective uses the provisional 30/30/25/15 policy reference for need-adjusted access, wait relief, distinct residential reach and shorter walking. Each point contributes at most once. Fixed walks use an exponential distance decay with a 400 m half-distance. All changes are additions, with no closures or loss of existing access. Outreach to the six proxy groups with no mapped service requires further corridor and walking-network work.
 

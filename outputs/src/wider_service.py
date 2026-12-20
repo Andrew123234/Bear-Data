@@ -13,7 +13,7 @@ OUT.mkdir(exist_ok=True, parents=True)
 
 
 def settings():
-    return json.loads((ROOT / "wider_config.json").read_text())
+    return json.loads((ROOT / "config" / "wider_config.json").read_text())
 
 
 def make_timetable(feed):

@@ -10,7 +10,7 @@ from matplotlib.collections import LineCollection
 import shapely as sh
 from html import escape
 
-root = Path(__file__).resolve().parent
+root = Path(__file__).resolve().parents[1]
 out = root / "optimization" / "access_map"
 geom = json.loads((out / "map_geometry.json").read_text())
 sites = pd.read_csv(out / "proposed_pairs.csv", dtype={"route": str, "shape_id": str})

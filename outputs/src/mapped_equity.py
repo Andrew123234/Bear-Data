@@ -6,7 +6,7 @@ import numpy as np
 from equity_network import audit_equity, report, coverage, stress_equity
 from optimization import solve_equity
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 MAP = ROOT / "optimization" / "access_map"
 
 

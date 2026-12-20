@@ -47,4 +47,4 @@ Combined Spearman was 0.99191, versus 0.99191 at half the draws. Mean absolute r
 
 [Effective weights](effective_weights.csv) count weekday trips across three objectives (7.2% combined) and routes twice (2.4%). The two alternative density terms repeat one signal. Boardings per trip appears with opposite signs in ridership and placement. Negative correlations raise CRITIC information without establishing independent evidence. Inspect the [Pearson and Spearman matrix](feature_correlations.csv), [CRITIC diagnostics](critic_weights.csv), [candidate vectors](candidate_weights.csv) and [full comparisons](candidate_weight_metrics.csv).
 
-Reproduce from outputs with `python3 sensitivity_analysis.py --revision --config weight_revision/v2/run_config.json --output-dir weight_revision/replay` using a fresh destination. Previous results remain in the parent directory.
+Reproduce from outputs with `python3 src/sensitivity_analysis.py --revision --config weight_revision/v2/run_config.json --output-dir weight_revision/replay` using a fresh destination. Previous results remain in the parent directory.

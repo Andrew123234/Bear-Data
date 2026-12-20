@@ -1,5 +1,5 @@
 """Tempe screening, using Census blocks, scheduled GTFS and mapped pedestrian links.
-Run with python access_map.py /path/to/input-directory (see map notes).
+Run with python src/access_map.py /path/to/input-directory (see map notes).
 """
 
 import io, sys, zipfile, json
@@ -12,7 +12,7 @@ from scipy.sparse import csr_matrix
 from scipy.sparse.csgraph import dijkstra
 from intervention_effects import baseline
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 DATA = Path(sys.argv[1])
 OUT = ROOT / "optimization" / "access_map"
 OUT.mkdir(exist_ok=True, parents=True)

@@ -14,11 +14,11 @@ from score_bus_stops import (
 )
 from overall_scores import calculate_overall_scores
 
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 
 
 def config():
-    return json.loads((ROOT / "optimization_config.json").read_text())
+    return json.loads((ROOT / "config" / "optimization_config.json").read_text())
 
 
 REVISION = ROOT / "weight_revision" / "v2"

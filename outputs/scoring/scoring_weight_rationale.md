@@ -92,7 +92,7 @@ CRITIC weights reward statistical variability and low correlation among variable
 - `stop_sensitivity_metrics.csv`: per-stop score and rank uncertainty.
 - `bus_stop_scores_final.csv`: four objective subscores.
 - `bus_stop_overall_scores_final.csv`: overall scores, ranks, and review flags.
-- `weight_revision/`: CRITIC diagnostics, correlations, hybrid candidates, revised sensitivity outputs, and an archive of the earlier outputs.
+- [weight revision](../weight_revision/): CRITIC diagnostics, correlations, hybrid candidates, revised sensitivity outputs, and an archive of the earlier outputs.
 
 ## Important limitations
 

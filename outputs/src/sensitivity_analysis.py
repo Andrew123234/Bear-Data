@@ -207,7 +207,7 @@ def run_revision(stops, segments, config, out):
     from intervention_effects import raw_features
     from score_bus_stops import prepare_stop_data
 
-    root = Path(__file__).resolve().parent
+    root = Path(__file__).resolve().parents[1] / "scoring"
     manual, errors = verify_original(stops, segments, root)
     previous = json.loads((root / "final_weights.json").read_text())
     prior = pd.read_csv(
@@ -568,7 +568,7 @@ Combined Spearman was {joint.spearman:.5f}, versus {joint.first_half_spearman:.5
 
 [Effective weights](effective_weights.csv) count weekday trips across three objectives (7.2% combined) and routes twice (2.4%). The two alternative density terms repeat one signal. Boardings per trip appears with opposite signs in ridership and placement. Negative correlations raise CRITIC information without establishing independent evidence. Inspect the [Pearson and Spearman matrix](feature_correlations.csv), [CRITIC diagnostics](critic_weights.csv), [candidate vectors](candidate_weights.csv) and [full comparisons](candidate_weight_metrics.csv).
 
-Reproduce from outputs with `python3 sensitivity_analysis.py --revision --config weight_revision/v2/run_config.json --output-dir weight_revision/replay` using a fresh destination. Previous results remain in the parent directory.
+Reproduce from outputs with `python3 src/sensitivity_analysis.py --revision --config weight_revision/v2/run_config.json --output-dir weight_revision/replay` using a fresh destination. Previous results remain in the parent directory.
 """
     (out / "weight_selection_report.md").write_text(text)
 
@@ -577,8 +577,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--stops", default="stop_master_demographics.csv")
     parser.add_argument("--segments", default="segment_master.csv")
-    parser.add_argument("--output-dir", default=".")
-    parser.add_argument("--config", default="weight_selection_config.json")
+    parser.add_argument("--output-dir", default="scoring")
+    parser.add_argument("--config", default="config/weight_selection_config.json")
     parser.add_argument("--revision", action="store_true", help="Run CRITIC/hybrid revision into output-dir.")
     args = parser.parse_args()
     out = Path(args.output_dir); out.mkdir(parents=True, exist_ok=True)
@@ -588,7 +588,7 @@ def main():
     else:
         config = DEFAULT_CONFIG.copy(); config_path.write_text(json.dumps(config, indent=2) + "\n")
     if args.revision:
-        if out.resolve()==Path(__file__).resolve().parent or (out/"final_weights.json").exists():
+        if out.resolve()==Path(__file__).resolve().parents[1] or (out/"final_weights.json").exists():
             parser.error("Select a fresh --output-dir to preserve previous scoring artifacts")
         stops=pd.read_csv(args.stops,dtype={"stop_id":str,"seg_xd_segment_id":str})
         segments=pd.read_csv(args.segments,dtype={"xd_segment_id":str})
