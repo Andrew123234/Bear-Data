@@ -1,37 +1,69 @@
-# Tempe bus stop analysis
+# Tempe analysis guide
 
-Start with the [optimization evaluation](optimization/optimization_evaluation.ipynb) for proposed changes to service. Open the [priority analysis](priority_thirds/optimization_results.ipynb) for the original ranking of 907 stops and the statistical comparisons.
+**[Start with the final results](optimization/README.md)** for the recommended service package, maps and population estimates. For the full analysis, open [optimization_evaluation.ipynb](optimization/optimization_evaluation.ipynb) and search for **Wider impact**. The [wider_impact folder](optimization/wider_impact/) contains the final tables and figures.
 
-## Analysis sequence
+The similarly named [optimization_results.ipynb](priority_thirds/optimization_results.ipynb) answers an earlier question about how the 907 existing stops rank. Use it for the priority thirds, ANOVA and MANOVA.
 
-| Folder | Contents |
-| --- | --- |
-| [scoring](scoring/) | Original objective scores, weights and rationale |
-| [weight_revision/v2](weight_revision/v2/) | Revised weights, sensitivity tests and [selection report](weight_revision/v2/weight_selection_report.md). Earlier versions remain in the parent folder. |
-| [priority_thirds](priority_thirds/) | Top, middle and bottom thirds, summary statistics, charts, ANOVA and MANOVA |
-| [optimization](optimization/) | Evaluation notebook, baseline, pilot scenarios and stress tests |
+## Which folder does what?
 
-## Service studies
+Folders hold saved data or code. The middle column identifies the script or notebook to run. Scripts are in [src](src/) unless otherwise indicated.
 
-| Folder | Question |
-| --- | --- |
-| [access_map](optimization/access_map/) | Where are the walking access gaps and potential stop locations? |
-| [mapped_equity](optimization/mapped_equity/) | Which areas gain access under the initial stop plan? |
-| [model_comparison](optimization/model_comparison/) | How do the early scenarios compare with existing service? |
-| [expanded_50](optimization/expanded_50/) | How much coverage could 50 screened stops add? |
-| [wider_impact](optimization/wider_impact/) | How do new stops and additional trips affect walking and scheduled waiting? See [block estimates](optimization/wider_impact/blocks.csv) and [wait comparisons](optimization/wider_impact/wait_comparison.csv). |
-| [legacy_demo](optimization/legacy_demo/) | Original placement demonstration retained for comparison |
+| Folder | Run or open | What it produces or explains |
+| --- | --- | --- |
+| [Repository root](../) and [scripts](../scripts/) | [EDA notebook](../tempe_bus_stops_eda.ipynb), then [demographic join](../scripts/build_demographic_join.py) | Shared stop, segment and Census tables in outputs. See [data setup](../README.md) for raw inputs. |
+| [scoring](scoring/) | [score_bus_stops.py](src/score_bus_stops.py), then [overall_scores.py](src/overall_scores.py) | Original objective scores and combined priorities |
+| [weight_revision](weight_revision/) | [sensitivity_analysis.py](src/sensitivity_analysis.py) with `--revision` | Alternative weighting methods and stability checks. The models use [v2](weight_revision/v2/) and its [provisional weights](weight_revision/v2/weight_selection_report.md). |
+| [priority_thirds](priority_thirds/) | [Priority notebook](priority_thirds/optimization_results.ipynb) | Reads the saved [thirds table](priority_thirds/bus_stop_priority_thirds.csv), displays charts and runs statistical tests in R |
+| [optimization](optimization/) | [Evaluation notebook](optimization/optimization_evaluation.ipynb) | Runs the service studies below and compares the results |
+| [src](src/) | Python entry points below | Model logic, data processing and map renderers |
+| [config](config/) | Edit settings before rerunning | [Weights](config/weight_selection_config.json), [optimization constraints](config/optimization_config.json) and [service thresholds](config/wider_config.json) |
+| [tests](tests/) | Unit test command below | Checks scoring, optimization, equity and service accounting |
 
-The wider-impact study estimates potential beneficiaries using Census block populations. The additional departures account for the scheduled waiting improvements. Download the ZIP packages in [optimization](optimization/) and open the HTML maps locally.
+## Which service study should I open?
 
-## Running the analysis
+| Results folder inside optimization | Entry point | Purpose |
+| --- | --- | --- |
+| [wider_impact](optimization/wider_impact/) | Evaluation notebook → **Wider impact** | Final combined stop and frequency study. [Compare the two plans](optimization/wider_impact/portfolios.csv). |
+| [expanded_50](optimization/expanded_50/) | [expanded_equity.py](src/expanded_equity.py), then [map_expanded.py](src/map_expanded.py) | Screen 50 directional sites and compare [stop-only scenarios](optimization/expanded_50/scenarios.csv). |
+| [model_comparison](optimization/model_comparison/) | Evaluation notebook → **Before and after • which intervention is viable?** | Compare earlier pilot and access scenarios. For the final five models use [wider_impact/models.csv](optimization/wider_impact/models.csv). |
+| [mapped_equity](optimization/mapped_equity/) | [optimization.py](src/optimization.py) with `mapped` | Evaluate the first set of stop pairs using walking access and time limits. |
+| [access_map](optimization/access_map/) | [access_map.py](src/access_map.py), then [render_access_map.py](src/render_access_map.py) | Build the pedestrian network and screen locations. [Source files and rebuild instructions](optimization/access_map/README.md). |
+| [legacy_demo](optimization/legacy_demo/) | Saved archive | Original demonstration used for historical comparison. No rerun needed. |
 
-The shared data tables stay here because the [data preparation pipeline](../README.md) writes them here. Python modules live in [src](src/), model settings in [config](config/) and checks in [tests](tests/). Run these commands from the repository root in the project Python environment.
+## How to rerun
+
+**To view results**, open the saved notebooks or CSVs directly. **To refresh the complete report**, open the evaluation notebook in Jupyter and run all cells in order. This refreshes tables and figures on disk. Use a working copy to preserve the published run.
+
+Use a Python environment with Jupyter, NumPy, pandas, Matplotlib, SciPy, Shapely, Folium and licensed gurobipy. The priority notebook also calls Rscript. The saved geographic inputs and schedule extract are sufficient for the final study. See the [service data notes](optimization/wider_impact/README.md) before replacing them.
+
+### Run only the final numerical model
+
+From the repository root, run these commands. The second command prints both portfolios and refreshes the model tables.
 
 ```sh
 cd outputs
-PYTHONPATH=src python3 -m unittest discover -s tests
-python3 src/optimization.py --help
+python3 src/wider_impact.py
 ```
 
-Both notebooks can run from their own directories. The statistical analysis uses Rscript. Optimization requires a licensed Gurobi installation. See the [mapping instructions](optimization/access_map/README.md) and [service model instructions](optimization/wider_impact/README.md) for data sources and dependencies.
+[Wider service](src/wider_service.py) prepares schedule and walking comparisons. [Wider impact](src/wider_impact.py) selects projects. The notebook calls [wider_map.py](src/wider_map.py) and also writes the waiting comparison and target chart. Use the notebook to refresh those outputs together.
+
+### Run individual checks or earlier studies
+
+Run these commands individually from `outputs/`. Each study writes to its own results folder. The revision command uses a fresh destination to preserve the v2 weights.
+
+```sh
+# Check the project
+PYTHONPATH=src python3 -m unittest discover -s tests
+
+# Review the original weight selection under revised assumptions
+python3 src/sensitivity_analysis.py --revision --config weight_revision/v2/run_config.json --output-dir weight_revision/replay
+
+# Compare baseline, boarding pilot and mapped access
+python3 src/optimization.py baseline
+python3 src/optimization.py demo
+python3 src/optimization.py mapped
+
+# Evaluate the 50 locations and draw their map
+python3 src/expanded_equity.py
+python3 src/map_expanded.py
+```

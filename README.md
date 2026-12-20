@@ -1,6 +1,6 @@
 # Optimizing Tempe Bus Stops — EDA & Data Integration
 
-See the [analysis guide](outputs/README.md) for stop rankings, statistical tests, maps and [service optimization results](outputs/optimization/optimization_evaluation.ipynb).
+**[View final results](outputs/optimization/README.md)** · [Open the evaluation notebook](outputs/optimization/optimization_evaluation.ipynb) · [Find a folder or rerun a study](outputs/README.md)
 
 Data4Good project. The notebook covers:
 * exploratory analysis of Valley Metro GTFS schedules, MAG travel-time reliability, stop-level ridership, Tempe's city boundary, traffic counts and Census (ACS) commute data;
