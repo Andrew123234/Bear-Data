@@ -26,7 +26,6 @@ OUT = ROOT / "submission_packages"
 # demos, archives, raw data, virtual environments and notebook checkpoints are
 # intentionally excluded.
 FILES = [
-    "submission/Bear Data README.md",
     "submission/report-requirements.txt",
     "outputs/bus_stop_decisions_enriched.csv",
     "outputs/optimization/congestion_aware/consolidation_field_review.csv",
@@ -34,12 +33,8 @@ FILES = [
     "outputs/optimization/wider_impact/stops.csv",
     "outputs/optimization/wider_impact/map.html",
     "outputs/optimization/final_plan/final_implementation_summary.html",
-    "README.md",
     "submission/requirements.txt",
-    "submission/REPRODUCIBILITY.md",
-    "submission/PIPELINE.md",
     "tempe_bus_stops_eda.ipynb",
-    "outputs/README.md",
     "outputs/optimization/optimization_evaluation.ipynb",
     "outputs/priority_thirds/optimization_results.ipynb",
     "outputs/stop_master_demographics.csv",
@@ -58,14 +53,12 @@ FILES = [
     "outputs/priority_thirds/thirds_manova.csv",
     "outputs/priority_thirds/thirds_pairwise.csv",
     "outputs/priority_thirds/thirds_comparison.png",
-    "outputs/optimization/access_map/README.md",
     "outputs/optimization/access_map/boarding_points.geojson",
     "outputs/optimization/access_map/proposed_pairs.csv",
     "outputs/optimization/access_map/newly_reached_blocks.csv",
     "outputs/optimization/access_map/joint_hotspots.csv",
     "outputs/optimization/access_map/tempe_access.png",
     "outputs/optimization/access_map/tempe_access.html",
-    "outputs/optimization/expanded_50/README.md",
     "outputs/optimization/expanded_50/scenarios.csv",
     "outputs/optimization/expanded_50/sensitivity.csv",
     "outputs/optimization/expanded_50/shortlist.csv",
@@ -74,16 +67,12 @@ FILES = [
     "outputs/optimization/expanded_50/comparison.png",
     "outputs/optimization/expanded_50/map.html",
     "outputs/optimization/expanded_50/sites.geojson",
-    "outputs/optimization/final_comparison/README.md",
     "outputs/optimization/final_comparison/scenario_comparison.csv",
-    "outputs/optimization/consolidation_screen/README.md",
     "outputs/optimization/consolidation_screen/consolidation_field_review.csv",
-    "outputs/optimization/congestion_aware/README.md",
     "outputs/optimization/congestion_aware/stop_addition_interventions.csv",
     "outputs/optimization/congestion_aware/reliability_corridors.csv",
     "outputs/optimization/congestion_aware/stop_addition_interventions.geojson",
     "outputs/optimization/congestion_aware/reliability_corridors.geojson",
-    "outputs/optimization/final_plan/README.md",
     "outputs/optimization/final_plan/final_intervention_plan.csv",
     "outputs/optimization/final_plan/before_after_summary.csv",
     "outputs/optimization/final_plan/specific_stop_changes.csv",
@@ -91,7 +80,6 @@ FILES = [
     "outputs/optimization/final_plan/combined_service_stop_predictions.csv",
     "outputs/optimization/final_plan/stop_removal_prediction.csv",
     "outputs/optimization/final_plan/final_implementation_summary.ipynb",
-    "outputs/optimization/wider_impact/README.md",
     "outputs/optimization/wider_impact/models.csv",
     "outputs/optimization/wider_impact/portfolios.csv",
     "outputs/optimization/wider_impact/projects.csv",
@@ -142,7 +130,7 @@ def readme(args: argparse.Namespace, csv_name: str) -> str:
 
 ## Reproduction status
 
-The submitted prediction CSV is preserved exactly; its SHA-256 is recorded above. Full reruns require the raw source inputs, which are intentionally excluded from this ZIP and repository: Valley Metro GTFS and permissioned route/arrival data, Tempe ridership and traffic files, MAG reliability data, Census/TIGER downloads, and OpenStreetMap extracts. See `submission/REPRODUCIBILITY.md` for the complete run order and limitations. A licensed Gurobi environment is required for optimization reruns.
+The submitted prediction CSV is preserved exactly; its SHA-256 is recorded above. Full reruns require the raw source inputs, which are intentionally excluded from this ZIP and repository: Valley Metro GTFS and permissioned route/arrival data, Tempe ridership and traffic files, MAG reliability data, Census/TIGER downloads, and OpenStreetMap extracts. Follow the run instructions below. A licensed Gurobi environment is required for optimization reruns.
 
 ## Software and settings
 
@@ -191,7 +179,8 @@ def build(args: argparse.Namespace) -> Path:
         prediction_dir = stage / "predictions"
         prediction_dir.mkdir()
         shutil.copy2(prediction, prediction_dir / prediction.name)
-        (stage / "README.md").write_text(readme(args, prediction.name))
+        guide = (ROOT / "submission/README.md").read_text(encoding="utf-8")
+        (stage / "README.md").write_text(readme(args, prediction.name) + "\n\n" + guide, encoding="utf-8")
         with zipfile.ZipFile(archive, "w", compression=zipfile.ZIP_DEFLATED) as zf:
             for source in sorted(stage.rglob("*")):
                 if source.is_file():

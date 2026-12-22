@@ -18,6 +18,7 @@ def main():
             raise ValueError("Invalid path in layout.json")
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(source, target)
+    shutil.copy2(package.parent / "README.md", workspace / "submission/README.md")
     print("Restored report project in", workspace)
 
 

@@ -139,26 +139,10 @@ def main() -> None:
     ]:
         copy(source, destination, Path("notebooks") / source.name)
     for source, name in [
-        (ROOT / "submission/FINAL_RESULTS.md", "final_results.md"),
-        (ROOT / "outputs/optimization/access_map/README.md", "access_map.md"),
-        (ROOT / "outputs/optimization/expanded_50/README.md", "expanded_50.md"),
-        (ROOT / "outputs/optimization/wider_impact/README.md", "wider_impact.md"),
-        (ROOT / "outputs/optimization/final_plan/README.md", "final_plan.md"),
-        (ROOT / "submission/REPRODUCIBILITY.md", "reproducibility.md"),
-        (ROOT / "README.md", "project.md"),
         (ROOT / "submission/report-requirements.txt", "report-requirements.txt"),
         (ROOT / "submission/requirements.txt", "requirements.txt"),
     ]:
         copy(source, destination, Path("docs") / name)
-    guide = (ROOT / "submission/Bear Data README.md").read_text(encoding="utf-8")
-    guide = guide.replace("(consolidated/", "(../").replace("(PIPELINE.md)", "(pipeline.md)")
-    guide = guide.replace("(REPRODUCIBILITY.md)", "(reproducibility.md)")
-    (destination / "docs/Bear Data README.md").write_text(guide, encoding="utf-8")
-    pipeline = (ROOT / "submission/PIPELINE.md").read_text(encoding="utf-8")
-    pipeline = pipeline.replace("(../README.md)", "(project.md)").replace(
-        "(../outputs/optimization/access_map/README.md)", "(access_map.md)"
-    )
-    (destination / "docs/pipeline.md").write_text(pipeline, encoding="utf-8")
     for source in [
         ROOT / "outputs/optimization/access_map/tempe_access.png",
         ROOT / "outputs/optimization/access_map/tempe_access.html",
@@ -175,18 +159,6 @@ def main() -> None:
     copy(ROOT / "outputs/optimization/wider_impact/map.html", destination, Path("final_implementation/reserve_map.html"))
     write_data(destination)
     copy(ROOT / "outputs/bus_stop_decisions_enriched.csv", destination, Path("data/bus_stop_decisions_enriched.csv"))
-    (destination / "README.md").write_text(
-        "# Consolidated final project\n\n"
-        "Start with the [beginner guide](docs/Bear%20Data%20README.md). You can read this copy directly. Running the scripts requires the full repository.\n\n"
-        "Open the [HTML summary](final_implementation/final_implementation_summary.html) in a browser or the [notebook](notebooks/final_implementation_summary.ipynb) in Jupyter. Maps need internet access. PNGs work offline.\n\n"
-        "Filter [stop benefits](data/bus_stop_decisions_enriched.csv) by action. Count paired directions once per group. Follow the [pipeline](docs/pipeline.md) from the full repository root to rebuild and validate the plan.\n\n"
-        "`code/` contains editable Python; `data/` contains canonical final CSVs; "
-        "`final_implementation/` contains the browser summary, maps, figures and GIS layers; `notebooks/`, `tests/`, `config/`, "
-        "and `docs/` support reproduction. Raw/supplied data, historical duplicate "
-        "revisions, legacy demos, archives, credentials and local environments are excluded.\n\n"
-        "The Kaggle prediction CSV is not in this repository. Add the exact submitted "
-        "file only when building the verification ZIP with `code/scripts/build_verification_package.py`.\n"
-    )
     include_rebuild_inputs(destination)
     write_manifest(destination)
     print(destination)

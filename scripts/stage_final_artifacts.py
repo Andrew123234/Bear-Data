@@ -9,12 +9,14 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
+import json
 import shutil
 from pathlib import Path
 
 import pandas as pd
 
-from build_verification_package import ROOT
+from build_verification_package import FILES, GLOBS, ROOT
 
 
 DEFAULT = ROOT / "submission" / "consolidated"
@@ -79,6 +81,26 @@ def write_data(destination: Path) -> None:
         shutil.copy2(ROOT / source, data / name)
 
 
+def include_rebuild_inputs(destination: Path) -> None:
+    # Reuse byte-identical review files even when their display names differ.
+    def digest(path):
+        return hashlib.sha256(path.read_bytes()).digest()
+
+    available = {digest(path): path for path in sorted(destination.rglob("*")) if path.is_file()}
+    sources = {ROOT / name for name in FILES}
+    sources.update(path for pattern in GLOBS for path in ROOT.glob(pattern))
+    layout = {}
+    for source in sorted(sources):
+        relative = source.relative_to(ROOT)
+        key = digest(source)
+        if key not in available:
+            target = Path("rebuild") / relative
+            copy(source, destination, target)
+            available[key] = destination / target
+        layout[relative.as_posix()] = available[key].relative_to(destination).as_posix()
+    (destination / "layout.json").write_text(json.dumps(layout, indent=2), encoding="utf-8")
+
+
 def write_manifest(destination: Path) -> None:
     with (destination / "MANIFEST.csv").open("w", newline="") as handle:
         writer = csv.writer(handle)
@@ -117,13 +139,7 @@ def main() -> None:
     ]:
         copy(source, destination, Path("notebooks") / source.name)
     for source, name in [
-        (ROOT / "submission/FINAL_RESULTS.md", "final_results.md"),
-        (ROOT / "outputs/optimization/access_map/README.md", "access_map.md"),
-        (ROOT / "outputs/optimization/expanded_50/README.md", "expanded_50.md"),
-        (ROOT / "outputs/optimization/wider_impact/README.md", "wider_impact.md"),
-        (ROOT / "outputs/optimization/final_plan/README.md", "final_plan.md"),
-        (ROOT / "submission/REPRODUCIBILITY.md", "reproducibility.md"),
-        (ROOT / "submission/PIPELINE.md", "pipeline.md"),
+        (ROOT / "submission/report-requirements.txt", "report-requirements.txt"),
         (ROOT / "submission/requirements.txt", "requirements.txt"),
     ]:
         copy(source, destination, Path("docs") / name)
@@ -140,16 +156,10 @@ def main() -> None:
         ROOT / "outputs/optimization/congestion_aware/reliability_corridors.geojson",
     ]:
         copy(source, destination, Path("final_implementation") / source.name)
+    copy(ROOT / "outputs/optimization/wider_impact/map.html", destination, Path("final_implementation/reserve_map.html"))
     write_data(destination)
-    (destination / "README.md").write_text(
-        "# Consolidated final project\n\n"
-        "`code/` contains editable Python; `data/` contains canonical final CSVs; "
-        "`final_implementation/` contains the browser summary, maps, figures and GIS layers; `notebooks/`, `tests/`, `config/`, "
-        "and `docs/` support reproduction. Raw/supplied data, historical duplicate "
-        "revisions, legacy demos, archives, credentials and local environments are excluded.\n\n"
-        "The Kaggle prediction CSV is not in this repository. Add the exact submitted "
-        "file only when building the verification ZIP with `code/scripts/build_verification_package.py`.\n"
-    )
+    copy(ROOT / "outputs/bus_stop_decisions_enriched.csv", destination, Path("data/bus_stop_decisions_enriched.csv"))
+    include_rebuild_inputs(destination)
     write_manifest(destination)
     print(destination)
 
