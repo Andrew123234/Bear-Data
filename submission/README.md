@@ -2,7 +2,7 @@
 
 This project uses bus schedules, walking distances and neighborhood data to evaluate changes to bus service in Tempe, Arizona. The recommended plan adds nine boarding positions and nine weekday trips. No closures are approved.
 
-**Start here.** To see the finished work, open [the HTML report](consolidated/final_implementation/final_implementation_summary.html) in a browser. To regenerate it from the included model results, follow the next section. To recompute scores, solve the models or start with raw data, go to [Full analysis](#full-analysis).
+**Start here.** To see the finished work, open [the HTML report](finalized%20files%20and%20output/final_implementation/final_implementation_summary.html) in a browser. To regenerate it from the included model results, follow the next section. To recompute scores, solve the models or start with raw data, go to [Full analysis](#full-analysis).
 
 ## Run the report
 
@@ -153,13 +153,13 @@ Key planning outputs are in `outputs/optimization/final_plan/`. The two plan-spe
 
 ## 6. Stage the human-review folder
 
-Back up edits in `submission/consolidated/` first. This deletes and rebuilds that folder. Check the HTML report and CSV counts against the table above. For a normal project review, stop here.
+Back up edits in `submission/finalized files and output/` first. This deletes and rebuilds that folder. Check the HTML report and CSV counts against the table above. For a normal project review, stop here.
 
 ```sh
 .venv/bin/python scripts/stage_final_artifacts.py --replace
 ```
 
-This recreates `submission/consolidated/` with editable code, configuration, tests, canonical result tables, maps, the executed final notebook, and documentation. It excludes raw data, licenses, tokens, and virtual environments.
+This recreates `submission/finalized files and output/` with editable code, configuration, tests, canonical result tables, maps, the executed final notebook, and documentation. It excludes raw data, licenses, tokens, and virtual environments.
 
 ## 7. Build the Kaggle verification ZIP
 

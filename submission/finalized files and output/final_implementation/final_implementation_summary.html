@@ -7832,7 +7832,7 @@ a.anchor-link {
         <span class="n">curve_path</span> <span class="o">=</span> <span class="n">root</span> <span class="o">/</span> <span class="s1">'data'</span> <span class="o">/</span> <span class="s1">'access_diminishing_returns.csv'</span>
         <span class="k">break</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s1">'Open this notebook from the repository or submission/consolidated folder.'</span><span class="p">)</span>
+    <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s1">'Open this notebook from the repository or submission/finalized files and output folder.'</span><span class="p">)</span>
 <span class="n">comparison</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">comparison_path</span><span class="p">)</span>
 <span class="n">plan</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">plan_dir</span> <span class="o">/</span> <span class="s1">'final_intervention_plan.csv'</span><span class="p">)</span>
 <span class="n">before_after</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">plan_dir</span> <span class="o">/</span> <span class="s1">'before_after_summary.csv'</span><span class="p">)</span>

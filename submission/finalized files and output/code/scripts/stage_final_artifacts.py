@@ -19,7 +19,7 @@ import pandas as pd
 from build_verification_package import FILES, GLOBS, ROOT
 
 
-DEFAULT = ROOT / "submission" / "consolidated"
+DEFAULT = ROOT / "submission" / "finalized files and output"
 
 
 def copy(source: Path, destination: Path, relative: Path) -> None:
@@ -120,7 +120,7 @@ def main() -> None:
         if not args.replace:
             raise FileExistsError(f"{destination} already exists; use --replace after review")
         if destination != DEFAULT.resolve():
-            raise ValueError("--replace is allowed only for the default consolidated folder")
+            raise ValueError("--replace is allowed only for the default submission folder")
         shutil.rmtree(destination)
     destination.mkdir(parents=True)
     for source in sorted((ROOT / "outputs/src").glob("*.py")):
