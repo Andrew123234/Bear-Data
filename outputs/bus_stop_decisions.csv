@@ -1,0 +1,917 @@
+stop_id,action,stop_name,latitude,longitude,routes,status,reason
+3224,KEEP,48th St & Alta Vista Rd,33.389354,-111.978234,48,retain,Existing stop retained in reserve plan
+4936,KEEP,48th St & Baseline Rd,33.378846,-111.978231,48,retain,Existing stop retained in reserve plan
+5246,KEEP,48th St & Minton Dr,33.382173,-111.978226,48,retain,Existing stop retained in reserve plan
+30319,KEEP,Continental Dr & 70th St,33.458509,-111.930324,"68CM, EART",retain,Existing stop retained in reserve plan
+9643,KEEP,Continental Dr & Scottsdale Rd,33.458516,-111.927203,"68CM, EART",retain,Existing stop retained in reserve plan
+30558,KEEP,Bridalwreath St & Susan Ln,33.447047,-111.922173,EART,retain,Existing stop retained in reserve plan
+30559,KEEP,Bridalwreath St & Susan Ln,33.446754,-111.92229,EART,retain,Existing stop retained in reserve plan
+3063,KEEP,Scottsdale Rd & Hancock Av,33.447127,-111.926269,"72, EART",retain,Existing stop retained in reserve plan
+40248,KEEP,Bridalwreath & McKellips Rd (Flag Zone),33.450662,-111.922288,EART,retain,Existing stop retained in reserve plan
+40256,KEEP,Marigold ln & Lilac Dr (Flag Zone),33.448575,-111.924945,EART,retain,Existing stop retained in reserve plan
+4695,KEEP,Miller Rd & Marny Dr,33.444896,-111.918036,EART,retain,Existing stop retained in reserve plan
+532,KEEP,McKellips Rd & Scottsdale Rd,33.451063,-111.925589,EART,retain,Existing stop retained in reserve plan
+9496,KEEP,Scottsdale Rd & Lilac Dr,33.449073,-111.926259,"72, EART",retain,Existing stop retained in reserve plan
+3522,KEEP,Rural Rd & 6th St,33.424693,-111.926204,"72, FLSH",retain,Existing stop retained in reserve plan
+3546,KEEP,Rural Rd & University Dr,33.422799,-111.926081,72,retain,Existing stop retained in reserve plan
+3550,KEEP,Rural Rd & Rio Salado Pkwy,33.429224,-111.926101,"72, EART",retain,Existing stop retained in reserve plan
+5169,KEEP,McClintock Dr & Rio Salado Pkwy,33.42862,-111.909194,81,retain,Existing stop retained in reserve plan
+6089,KEEP,University Dr & Dorsey Ln,33.422136,-111.918052,"30, 62",retain,Existing stop retained in reserve plan
+6093,KEEP,University Dr & McClintock Dr,33.422125,-111.909736,"30, 62",retain,Existing stop retained in reserve plan
+6105,KEEP,University Dr & Athletes Pl,33.422141,-111.923234,"30, 62",retain,Existing stop retained in reserve plan
+9422,KEEP,McClintock Dr & 526 South,33.424498,-111.909227,81,retain,Existing stop retained in reserve plan
+9736,KEEP,Rio Salado Pkwy & Rural Rd,33.428689,-111.925653,48,retain,Existing stop retained in reserve plan
+9737,KEEP,Rio Salado Pkwy & McClintock Dr,33.429304,-111.909749,48,retain,Existing stop retained in reserve plan
+2999,KEEP,Miller Rd & Curry Rd,33.440687,-111.917841,EART,retain,Existing stop retained in reserve plan
+3014,KEEP,Miller Rd & Marny Dr,33.444999,-111.917837,EART,retain,Existing stop retained in reserve plan
+3042,KEEP,Rural Rd & Gilbert Dr,33.437278,-111.926067,"72, EART",retain,Existing stop retained in reserve plan
+30465,KEEP,Curry Rd & McClintock Dr,33.440506,-111.910323,EART,retain,Existing stop retained in reserve plan
+30466,KEEP,Curry Rd & Stadem Dr,33.440482,-111.913434,EART,retain,Existing stop retained in reserve plan
+30467,KEEP,Curry Rd & Miller Rd,33.440282,-111.917067,EART,retain,Existing stop retained in reserve plan
+30468,KEEP,Curry Rd & Stadem Dr,33.440286,-111.9134,EART,retain,Existing stop retained in reserve plan
+3056,KEEP,Scottsdale Rd & Curry Rd,33.440736,-111.926153,72,retain,Existing stop retained in reserve plan
+40250,KEEP,Harold St & Weber Dr (Flag Zone),33.443851,-111.922275,EART,retain,Existing stop retained in reserve plan
+40251,KEEP,Tempe Dr & Harold St (Flag Zone),33.44218,-111.921937,EART,retain,Existing stop retained in reserve plan
+40253,KEEP,Tempe Dr & Miller Rd (Flag Zone),33.442306,-111.91858,EART,retain,Existing stop retained in reserve plan
+40254,KEEP,Harold St & Tempe Dr (Flag Zone),33.442434,-111.922102,EART,retain,Existing stop retained in reserve plan
+40255,KEEP,Harold St & Weber Dr (Flag Zone),33.443776,-111.922113,EART,retain,Existing stop retained in reserve plan
+4655,KEEP,McClintock Dr & 1500 North,33.445965,-111.90958,81,retain,Existing stop retained in reserve plan
+4674,KEEP,McClintock Dr & Larkspur Ln,33.449342,-111.90951,81,retain,Existing stop retained in reserve plan
+4675,KEEP,McClintock Dr & Curry Rd,33.440027,-111.909768,"81, EART",retain,Existing stop retained in reserve plan
+4676,KEEP,McClintock Dr & Weber Dr,33.443559,-111.909651,81,retain,Existing stop retained in reserve plan
+7715,KEEP,Scottsdale Rd & Weber Dr,33.443752,-111.926259,72,retain,Existing stop retained in reserve plan
+6050,KEEP,University Dr & George Dr,33.422177,-111.888141,30,retain,Existing stop retained in reserve plan
+6090,KEEP,University Dr & Evergreen Rd,33.422238,-111.883377,"30, MERC",retain,Existing stop retained in reserve plan
+3041,KEEP,Rural Rd & Playa Del Norte Dr,33.434424,-111.92606,"72, EART",retain,Existing stop retained in reserve plan
+30363,KEEP,Smith Rd & University Dr,33.422536,-111.900394,62,retain,Existing stop retained in reserve plan
+30364,KEEP,Smith Rd & 5th St,33.426056,-111.900376,62,retain,Existing stop retained in reserve plan
+30365,KEEP,Rio Salado Pkwy & Smith Rd,33.429437,-111.90104,"48, 62",retain,Existing stop retained in reserve plan
+30366,KEEP,Rio Salado Pkwy & Perry Ln,33.429102,-111.904169,"48, 62",retain,Existing stop retained in reserve plan
+30367,KEEP,Smith Rd & 5th St,33.425467,-111.900576,62,retain,Existing stop retained in reserve plan
+30368,KEEP,Smith Rd & Rio Salado Pkwy,33.428732,-111.900543,62,retain,Existing stop retained in reserve plan
+30569,KEEP,Rio Salado Pkwy & Price Rd,33.429519,-111.892716,48,retain,Existing stop retained in reserve plan
+30570,KEEP,Rio Salado Pkwy & Rockford Dr,33.42949,-111.897421,48,retain,Existing stop retained in reserve plan
+30571,KEEP,Rio Salado Pkwy & Smith Rd,33.42915,-111.899764,48,retain,Existing stop retained in reserve plan
+30572,KEEP,Rio Salado Pkwy & River Dr,33.429209,-111.894798,48,retain,Existing stop retained in reserve plan
+30573,KEEP,Rio Salado Pkwy & Price Rd,33.429229,-111.892457,48,retain,Existing stop retained in reserve plan
+30577,KEEP,Tempe Marketplace,33.431256,-111.904634,"48, 81",retain,Existing stop retained in reserve plan
+3431,KEEP,McClintock Dr & University Dr,33.422668,-111.908884,"81, 81s",retain,Existing stop retained in reserve plan
+6094,KEEP,University Dr & Perry Ln,33.422156,-111.905426,"30, 62",retain,Existing stop retained in reserve plan
+6095,KEEP,University Dr & Price Rd,33.422215,-111.892593,30,retain,Existing stop retained in reserve plan
+6096,KEEP,University Dr & River Dr,33.422218,-111.895804,30,retain,Existing stop retained in reserve plan
+6098,KEEP,University Dr & Smith Rd,33.422233,-111.900872,"30, 62",retain,Existing stop retained in reserve plan
+9421,KEEP,McClintock Dr & 525 South,33.42495,-111.908952,"81, 81s",retain,Existing stop retained in reserve plan
+9423,KEEP,Rio Salado Pkwy & McClintock Dr,33.429162,-111.908468,"48, 62, 81, 81s, EART",retain,Existing stop retained in reserve plan
+9564,KEEP,Tempe Marketplace,33.430876,-111.904626,"62, 81s, EART",retain,Existing stop retained in reserve plan
+2850,KEEP,College Av & Fillmore St,33.454963,-111.935008,EART,retain,Existing stop retained in reserve plan
+40246,KEEP,College Av & Continental Dr (Flag Zone),33.45805,-111.934956,EART,retain,Existing stop retained in reserve plan
+4752,KEEP,Scottsdale Rd & Continental Dr,33.457972,-111.926538,"72, EART",retain,Existing stop retained in reserve plan
+4755,KEEP,Scottsdale Rd & Fillmore St,33.454392,-111.926586,"72, EART",retain,Existing stop retained in reserve plan
+9626,KEEP,Continental Dr & McAllister Av,33.45832,-111.930242,"68CM, EART",retain,Existing stop retained in reserve plan
+9627,KEEP,Continental Dr & Scottsdale Rd,33.458327,-111.92739,"68CM, EART",retain,Existing stop retained in reserve plan
+40245,KEEP,McKellips Rd & McAllister Av (Flag Zone),33.451274,-111.93066,EART,retain,Existing stop retained in reserve plan
+40343,KEEP,McKellips Rd & Scottsdale Rd (Flag Zone),33.451337,-111.926797,EART,retain,Existing stop retained in reserve plan
+9684,KEEP,College Av & McKellips Rd,33.451767,-111.935112,EART,retain,Existing stop retained in reserve plan
+4557,KEEP,College Av & Continental Dr,33.458142,-111.935124,EART,retain,Existing stop retained in reserve plan
+4560,KEEP,College Av & Fillmore St,33.455014,-111.935202,EART,retain,Existing stop retained in reserve plan
+30018,KEEP,Packard Dr & 6th St,33.425216,-111.92915,48,retain,Existing stop retained in reserve plan
+30362,KEEP,Rio Salado Pkwy & Hayden Ferry,33.430484,-111.937794,EART,retain,Existing stop retained in reserve plan
+3327,KEEP,College Av & University Dr,33.422948,-111.934875,"62, MARS, MARz, MERC, VENU",retain,Existing stop retained in reserve plan
+4731,KEEP,Rural Rd & Playa Del Norte Dr,33.43426,-111.926452,"72, EART",retain,Existing stop retained in reserve plan
+5260,KEEP,Rural Rd & 6th St,33.42401,-111.926458,72,retain,Existing stop retained in reserve plan
+5282,KEEP,Rural Rd & Rio Salado Pkwy,33.428334,-111.926434,72,retain,Existing stop retained in reserve plan
+6097,KEEP,University Dr & Rural Rd,33.422179,-111.926992,"30, 62",retain,Existing stop retained in reserve plan
+6099,KEEP,University Dr & Palo Verde Dorms,33.422089,-111.93112,"30, 62, MARS, MARz, MERC",retain,Existing stop retained in reserve plan
+7883,KEEP,Rio Salado Pkwy & Marina Heights East,33.4293,-111.931516,EART,retain,Existing stop retained in reserve plan
+7884,KEEP,Rio Salado Pkwy & Marina Heights West,33.43004,-111.934436,EART,retain,Existing stop retained in reserve plan
+9419,KEEP,Hayden Ferry/Rio Salado,33.430136,-111.938171,S,retain,Existing stop retained in reserve plan
+9735,KEEP,Rio Salado Pkwy & Packard Dr,33.428688,-111.928678,"48, EART",retain,Existing stop retained in reserve plan
+9738,KEEP,Rio Salado Pkwy & Rural Rd,33.429005,-111.926974,"48, EART, FLSH",retain,Existing stop retained in reserve plan
+9739,KEEP,Packard Dr & Lot 59 North,33.427606,-111.929094,48,retain,Existing stop retained in reserve plan
+11,KEEP,5th St & Myrtle Av,33.42537,-111.938817,"48, 62, 62s, 66, EART, JUPI, VENU",retain,Existing stop retained in reserve plan
+30152,KEEP,Rio Salado Pkwy & Hayden Ferry,33.430254,-111.937559,EART,retain,Existing stop retained in reserve plan
+30369,KEEP,Tempe TC,33.425719,-111.936317,EART,retain,Existing stop retained in reserve plan
+30370,KEEP,Tempe TC,33.42571,-111.936063,VENU,retain,Existing stop retained in reserve plan
+30371,KEEP,Tempe TC,33.425714,-111.935798,48,retain,Existing stop retained in reserve plan
+30372,KEEP,Tempe TC,33.42568,-111.935561,"62, 62s",retain,Existing stop retained in reserve plan
+30373,KEEP,Tempe TC,33.425629,-111.936284,VENU,retain,Existing stop retained in reserve plan
+30374,KEEP,Tempe TC,33.425628,-111.936082,MERC,retain,Existing stop retained in reserve plan
+30375,KEEP,Tempe TC,33.425629,-111.93589,48,retain,Existing stop retained in reserve plan
+30376,KEEP,Tempe TC,33.425625,-111.9357,62,retain,Existing stop retained in reserve plan
+30451,KEEP,Ash Av & 3rd St,33.427824,-111.942451,"48, 62",retain,Existing stop retained in reserve plan
+3449,KEEP,Mill Av & 5th St,33.425704,-111.939882,EART,retain,Existing stop retained in reserve plan
+3450,KEEP,Mill Av & 6th St,33.424638,-111.939869,"66, JUPI",retain,Existing stop retained in reserve plan
+3462,KEEP,Mill Av & University Dr,33.422569,-111.939859,"66, JUPI",retain,Existing stop retained in reserve plan
+3468,KEEP,Rio Salado Pkwy & Mill Av,33.429716,-111.938611,EART,retain,Existing stop retained in reserve plan
+3471,KEEP,Mill Av & 3rd St,33.427154,-111.939886,EART,retain,Existing stop retained in reserve plan
+5020,KEEP,Ash Av & 3rd St,33.428087,-111.942661,"48, 62, 62s",retain,Existing stop retained in reserve plan
+5194,KEEP,Mill Av & 3rd St,33.427112,-111.940142,EART,retain,Existing stop retained in reserve plan
+5196,KEEP,Mill Av & 5th St,33.425167,-111.940134,"66, JUPI, MERC",retain,Existing stop retained in reserve plan
+5197,KEEP,Mill Av & 6th St,33.423897,-111.940126,"66, JUPI, MERC",retain,Existing stop retained in reserve plan
+5198,KEEP,Mill Av & 7th St,33.422821,-111.940137,"66, JUPI, MERC",retain,Existing stop retained in reserve plan
+5213,KEEP,Packard Dr & Lot 59 South,33.426364,-111.929337,"48, FLSH",retain,Existing stop retained in reserve plan
+5214,KEEP,Packard Dr & 6th St,33.424717,-111.929318,"48, FLSH",retain,Existing stop retained in reserve plan
+5324,KEEP,5th St & Myrtle Av,33.425598,-111.938496,"48, 62, 66, EART, JUPI, MERC, VENU",retain,Existing stop retained in reserve plan
+6088,KEEP,University Dr & College Av,33.42204,-111.93535,"30, VENU",retain,Existing stop retained in reserve plan
+6091,KEEP,University Dr & Forest Av,33.422039,-111.937021,"30, VENU",retain,Existing stop retained in reserve plan
+6256,KEEP,5th St & Mill Av,33.425595,-111.940743,"48, 62, VENU",retain,Existing stop retained in reserve plan
+7112,KEEP,University Dr & Mill Av,33.42204,-111.940647,30,retain,Existing stop retained in reserve plan
+7626,KEEP,Packard Dr & Lot 59 North,33.427152,-111.929359,"48, FLSH",retain,Existing stop retained in reserve plan
+7757,KEEP,Mill Av & 7th St,33.423615,-111.939906,"66, JUPI",retain,Existing stop retained in reserve plan
+7987,KEEP,Rio Salado Pkwy & Marina Heights West,33.429294,-111.933751,EART,retain,Existing stop retained in reserve plan
+7988,KEEP,Rio Salado Pkwy & Marina Heights East,33.42886,-111.930986,EART,retain,Existing stop retained in reserve plan
+8756,KEEP,Tempe TC,33.425917,-111.935881,66,retain,Existing stop retained in reserve plan
+8757,KEEP,Tempe TC,33.425914,-111.936123,JUPI,retain,Existing stop retained in reserve plan
+8765,KEEP,Tempe TC,33.425885,-111.936425,"MARS, MARz",retain,Existing stop retained in reserve plan
+9016,KEEP,Mill Ave/3rd St,33.427452,-111.940697,A,retain,Existing stop retained in reserve plan
+9027,KEEP,Veterans Way/College Ave,33.426069,-111.935961,A,retain,Existing stop retained in reserve plan
+9043,KEEP,Mill Ave/3rd St,33.427559,-111.9407,A,retain,Existing stop retained in reserve plan
+9054,KEEP,Veterans Way/College Ave,33.426134,-111.935939,A,retain,Existing stop retained in reserve plan
+9469,KEEP,5th St & Ash Av,33.42559,-111.943139,"48, 62",retain,Existing stop retained in reserve plan
+9525,KEEP,Third St/Ash,33.427402,-111.943019,S,retain,Existing stop retained in reserve plan
+9545,KEEP,Fifth St/Ash,33.425103,-111.943457,S,retain,Existing stop retained in reserve plan
+9734,KEEP,Third St/Mill,33.427936,-111.939928,S,retain,Existing stop retained in reserve plan
+9742,KEEP,Sixth St/Mill,33.424832,-111.939919,S,retain,Existing stop retained in reserve plan
+9766,KEEP,Marina Heights/Rio Salado,33.429352,-111.932684,S,retain,Existing stop retained in reserve plan
+9767,KEEP,Tempe Beach Park/Rio Salado,33.429452,-111.941997,S,retain,Existing stop retained in reserve plan
+9768,KEEP,University Dr/Ash,33.422355,-111.942501,S,retain,Existing stop retained in reserve plan
+979,KEEP,Mill Av & Rio Salado Pkwy,33.429202,-111.940146,EART,retain,Existing stop retained in reserve plan
+996,KEEP,5th St & Ash Av,33.425392,-111.942948,"48, 62, 62s, VENU",retain,Existing stop retained in reserve plan
+997,KEEP,5th St & Maple Av,33.425404,-111.940698,"48, 62, 62s, VENU",retain,Existing stop retained in reserve plan
+3387,KEEP,Hardy Dr & University Dr,33.422228,-111.952095,"62, 62s",retain,Existing stop retained in reserve plan
+3393,KEEP,Hardy Dr & 5th St,33.425318,-111.952166,"62, 62s",retain,Existing stop retained in reserve plan
+40079,KEEP,5th St & Roosevelt St (Flag Zone),33.425433,-111.947415,VENU,retain,Existing stop retained in reserve plan
+40080,KEEP,5th St & Farmer Av (Flag Zone),33.425426,-111.944524,VENU,retain,Existing stop retained in reserve plan
+7108,KEEP,University Dr & Farmer Av,33.422013,-111.94468,30,retain,Existing stop retained in reserve plan
+7114,KEEP,University Dr & Roosevelt St,33.422015,-111.947615,30,retain,Existing stop retained in reserve plan
+3499,KEEP,Priest Dr & 5th St,33.425889,-111.960775,56,retain,Existing stop retained in reserve plan
+40073,KEEP,5th St & Terry Ln (Flag Zone),33.425555,-111.955724,VENU,retain,Existing stop retained in reserve plan
+5112,KEEP,Hardy Dr & 1st St,33.428885,-111.952415,62,retain,Existing stop retained in reserve plan
+3510,KEEP,Priest Dr & University Dr,33.422374,-111.960732,56,retain,Existing stop retained in reserve plan
+40077,KEEP,5th St & Beck Av (Flag Zone),33.425452,-111.956466,VENU,retain,Existing stop retained in reserve plan
+40078,KEEP,5th St & Hardy Dr (Flag Zone),33.425445,-111.952459,VENU,retain,Existing stop retained in reserve plan
+5114,KEEP,Hardy Dr & 5th St,33.425221,-111.952348,62,retain,Existing stop retained in reserve plan
+7106,KEEP,University Dr & Beck Av,33.422035,-111.95672,"30, VENU",retain,Existing stop retained in reserve plan
+7110,KEEP,University Dr & Hardy Dr,33.422034,-111.952566,30,retain,Existing stop retained in reserve plan
+30576,KEEP,Rio Salado Pkwy & Priest Dr,33.429643,-111.960267,48,retain,Existing stop retained in reserve plan
+3508,KEEP,Priest Dr & Rio Salado Pkwy,33.430259,-111.960761,56,retain,Existing stop retained in reserve plan
+40070,KEEP,5th St & Roosevelt St (Flag Zone),33.425524,-111.947147,VENU,retain,Existing stop retained in reserve plan
+40071,KEEP,5th St & Mitchell Dr (Flag Zone),33.425528,-111.948239,VENU,retain,Existing stop retained in reserve plan
+40072,KEEP,5th St & Hardy Dr (Flag Zone),33.425519,-111.952127,VENU,retain,Existing stop retained in reserve plan
+6252,KEEP,1st St & Farmer Av,33.429221,-111.944541,62,retain,Existing stop retained in reserve plan
+6253,KEEP,1st St & McKemy St,33.429197,-111.950341,62,retain,Existing stop retained in reserve plan
+6254,KEEP,1st St & Roosevelt St,33.429207,-111.947537,62,retain,Existing stop retained in reserve plan
+7720,KEEP,5th St & Farmer Av,33.425568,-111.944038,VENU,retain,Existing stop retained in reserve plan
+8918,KEEP,Rio Salado Pkwy & Hardy Dr,33.431095,-111.952038,48,retain,Existing stop retained in reserve plan
+8919,KEEP,Rio Salado Pkwy & Hardy Dr,33.430889,-111.951878,48,retain,Existing stop retained in reserve plan
+8920,KEEP,Rio Salado Pkwy & 400 West,33.431537,-111.945369,48,retain,Existing stop retained in reserve plan
+9565,KEEP,Rio Salado Pkwy & 700 West,33.430932,-111.949209,48,retain,Existing stop retained in reserve plan
+9566,KEEP,Rio Salado Pkwy & Lakeside Dr,33.430851,-111.946808,48,retain,Existing stop retained in reserve plan
+989,KEEP,1st St & Hardy Dr,33.429022,-111.951778,"62, 62s",retain,Existing stop retained in reserve plan
+990,KEEP,1st St & McKemy St,33.429029,-111.949814,"62, 62s",retain,Existing stop retained in reserve plan
+991,KEEP,1st St & Roosevelt St,33.42905,-111.947558,"62, 62s",retain,Existing stop retained in reserve plan
+992,KEEP,1st St & Farmer Av,33.429044,-111.944845,"62, 62s",retain,Existing stop retained in reserve plan
+1795,KEEP,University Dr & Priest Dr,33.421837,-111.960113,"30, VENU",retain,Existing stop retained in reserve plan
+3492,KEEP,Priest Dr & 17th St,33.409791,-111.960627,56,retain,Existing stop retained in reserve plan
+3497,KEEP,Priest Dr & 14th St,33.412669,-111.960684,56,retain,Existing stop retained in reserve plan
+3504,KEEP,Priest Dr & Broadway Rd,33.40818,-111.960632,56,retain,Existing stop retained in reserve plan
+3511,KEEP,Priest Dr & 11th St,33.417025,-111.960691,56,retain,Existing stop retained in reserve plan
+40065,KEEP,Beck Av & University Dr (Flag Zone),33.421705,-111.956557,VENU,retain,Existing stop retained in reserve plan
+40066,KEEP,Beck Av & 13th St (Flag Zone),33.414827,-111.956507,VENU,retain,Existing stop retained in reserve plan
+6365,KEEP,Broadway Rd & Cutler Dr,33.40752,-111.958888,45,retain,Existing stop retained in reserve plan
+7657,KEEP,Priest Dr & 13th St,33.415038,-111.960655,56,retain,Existing stop retained in reserve plan
+7658,KEEP,Priest Dr & Elna Rae St,33.419343,-111.960715,56,retain,Existing stop retained in reserve plan
+1790,KEEP,University Dr & Beck Av,33.421811,-111.956166,30,retain,Existing stop retained in reserve plan
+40085,KEEP,Beck Av & Broadway Rd (Flag Zone),33.408343,-111.95507,VENU,retain,Existing stop retained in reserve plan
+40086,KEEP,Beck Av & 13th St (Flag Zone),33.414887,-111.956435,VENU,retain,Existing stop retained in reserve plan
+5108,KEEP,Hardy Dr & 11th St,33.417674,-111.952268,62,retain,Existing stop retained in reserve plan
+5110,KEEP,Hardy Dr & 13th St,33.41444,-111.952273,62,retain,Existing stop retained in reserve plan
+5111,KEEP,Hardy Dr & 16th St,33.412115,-111.952256,62,retain,Existing stop retained in reserve plan
+5124,KEEP,Hardy Dr & University Dr,33.421528,-111.952303,62,retain,Existing stop retained in reserve plan
+5133,KEEP,Hardy Dr & Elna Rae St,33.419893,-111.952268,62,retain,Existing stop retained in reserve plan
+6362,KEEP,Broadway Rd & Beck Av,33.407516,-111.955108,"45, VENU",retain,Existing stop retained in reserve plan
+6370,KEEP,Broadway Rd & Hardy Dr,33.407518,-111.952848,"45, VENU",retain,Existing stop retained in reserve plan
+1793,KEEP,University Dr & Hardy Dr,33.421782,-111.951519,30,retain,Existing stop retained in reserve plan
+1794,KEEP,University Dr & Mitchell Dr,33.421789,-111.94762,30,retain,Existing stop retained in reserve plan
+3376,KEEP,Hardy Dr & Romo Jones St,33.41989,-111.952123,"62, 62s",retain,Existing stop retained in reserve plan
+3377,KEEP,Hardy Dr & 14th St,33.414272,-111.952065,"62, 62s",retain,Existing stop retained in reserve plan
+3381,KEEP,Hardy Dr & Broadway Rd,33.40778,-111.952026,"62, 62s",retain,Existing stop retained in reserve plan
+3384,KEEP,Hardy Dr & 11th St,33.41751,-111.952093,"62, 62s",retain,Existing stop retained in reserve plan
+3389,KEEP,Hardy Dr & 16th St,33.412078,-111.95207,"62, 62s",retain,Existing stop retained in reserve plan
+40084,KEEP,Roosevelt St & 13th St (Flag Zone),33.414417,-111.947952,VENU,retain,Existing stop retained in reserve plan
+6376,KEEP,Broadway Rd & Roosevelt St,33.407494,-111.948331,"45, VENU",retain,Existing stop retained in reserve plan
+1792,KEEP,University Dr & Farmer Av,33.421757,-111.944605,30,retain,Existing stop retained in reserve plan
+40067,KEEP,Roosevelt St & Broadway Rd (Flag Zone),33.408211,-111.947824,VENU,retain,Existing stop retained in reserve plan
+40068,KEEP,Roosevelt St & 13th St (Flag Zone),33.41458,-111.94783,VENU,retain,Existing stop retained in reserve plan
+40069,KEEP,10th St & Farmer Av (Flag Zone),33.418884,-111.943938,VENU,retain,Existing stop retained in reserve plan
+40082,KEEP,10th St & Farmer Av (Flag Zone),33.41895,-111.944114,VENU,retain,Existing stop retained in reserve plan
+40083,KEEP,Farmer Av & 13th St (Flag Zone),33.414778,-111.944296,VENU,retain,Existing stop retained in reserve plan
+6369,KEEP,Broadway Rd & Farmer Av,33.407474,-111.944193,45,retain,Existing stop retained in reserve plan
+3353,KEEP,Forest Av & Gammage Pkwy,33.41758,-111.936524,JUPI,retain,Existing stop retained in reserve plan
+3354,KEEP,Forest Av & Lemon St,33.415915,-111.936503,JUPI,retain,Existing stop retained in reserve plan
+3412,KEEP,McAllister Av & Apache Bl,33.416274,-111.929577,FLSH,retain,Existing stop retained in reserve plan
+3414,KEEP,McAllister Av & Orange St,33.418814,-111.928699,FLSH,retain,Existing stop retained in reserve plan
+3456,KEEP,Mill Av & Gammage Pkwy,33.417859,-111.939785,"66, JUPI",retain,Existing stop retained in reserve plan
+5,KEEP,Gammage Pkwy & Forest Av,33.417393,-111.937842,"FLSH, JUPI",retain,Existing stop retained in reserve plan
+5087,KEEP,Forest Av & Lemon St,33.416382,-111.936703,"FLSH, JUPI",retain,Existing stop retained in reserve plan
+5153,KEEP,McAllister Av & Apache Bl,33.415427,-111.930582,FLSH,retain,Existing stop retained in reserve plan
+5263,KEEP,Rural Rd & Apache Bl,33.415134,-111.926445,72,retain,Existing stop retained in reserve plan
+5287,KEEP,Rural Rd & Terrace Mall,33.418279,-111.926478,72,retain,Existing stop retained in reserve plan
+5288,KEEP,Rural Rd & Tyler St,33.420671,-111.926521,72,retain,Existing stop retained in reserve plan
+5317,KEEP,Gammage Pkwy & Forest Av,33.417711,-111.938315,JUPI,retain,Existing stop retained in reserve plan
+5332,KEEP,Apache Bl & College Av,33.414837,-111.935189,"FLSH, JUPI",retain,Existing stop retained in reserve plan
+5335,KEEP,Apache Bl & McAllister Av,33.414872,-111.931127,FLSH,retain,Existing stop retained in reserve plan
+7607,KEEP,McAllister Av & Tyler St,33.420742,-111.92904,FLSH,retain,Existing stop retained in reserve plan
+7608,KEEP,McAllister Av & Orange St,33.418184,-111.928947,FLSH,retain,Existing stop retained in reserve plan
+7609,KEEP,McAllister Av & Lemon St,33.416975,-111.929209,FLSH,retain,Existing stop retained in reserve plan
+7736,KEEP,McAllister Av & Tyler St,33.420126,-111.928772,FLSH,retain,Existing stop retained in reserve plan
+825,KEEP,University Dr & College Av,33.421823,-111.934432,"30, 62, MARS, MERC",retain,Existing stop retained in reserve plan
+860,KEEP,University Dr & Myrtle Av,33.421847,-111.937421,"30, MERC, VENU",retain,Existing stop retained in reserve plan
+867,KEEP,University Dr & Palo Verde Dorms,33.421877,-111.93263,"30, 62, MARS, MERC",retain,Existing stop retained in reserve plan
+9025,KEEP,University Dr/Rural Rd,33.420732,-111.92697,A,retain,Existing stop retained in reserve plan
+9052,KEEP,University Dr/Rural Rd,33.420815,-111.926894,A,retain,Existing stop retained in reserve plan
+9339,KEEP,University/Rural TC,33.420879,-111.927252,MERC,retain,Existing stop retained in reserve plan
+9341,KEEP,University/Rural TC,33.420784,-111.92714,"MARS, MARz",retain,Existing stop retained in reserve plan
+9342,KEEP,University/Rural TC,33.420477,-111.927056,MARS,retain,Existing stop retained in reserve plan
+9344,KEEP,University/Rural TC,33.420387,-111.926965,MERC,retain,Existing stop retained in reserve plan
+9546,KEEP,Eleventh St/Mill,33.418088,-111.939923,S,retain,Existing stop retained in reserve plan
+9731,KEEP,Eleventh St/Mill,33.418088,-111.939923,S,retain,Existing stop retained in reserve plan
+9732,KEEP,Forest Av & Gammage Pkwy,33.417187,-111.936715,"FLSH, JUPI",retain,Existing stop retained in reserve plan
+5258,KEEP,Rural Rd & Spence Av,33.412672,-111.926443,"72, MARS",retain,Existing stop retained in reserve plan
+8954,KEEP,Paseo Del Saber/Apache,33.414734,-111.929371,S,retain,Existing stop retained in reserve plan
+9666,KEEP,Paseo Del Saber/Apache,33.414734,-111.929371,S,retain,Existing stop retained in reserve plan
+1789,KEEP,University Dr & Maple Av,33.421813,-111.941515,30,retain,Existing stop retained in reserve plan
+24,KEEP,Apache Bl & College Av,33.414547,-111.934651,FLSH,retain,Existing stop retained in reserve plan
+3447,KEEP,Mill Av & 9th St,33.420803,-111.939811,"66, JUPI, VENU",retain,Existing stop retained in reserve plan
+3448,KEEP,Mill Av & 10th St,33.419474,-111.939778,"66, JUPI, VENU",retain,Existing stop retained in reserve plan
+3453,KEEP,Mill Av & Broadway Rd,33.407893,-111.939658,66,retain,Existing stop retained in reserve plan
+3466,KEEP,Mill Av & 13th St,33.414537,-111.93974,66,retain,Existing stop retained in reserve plan
+40081,KEEP,10th St & Mill Av (Flag Zone),33.419115,-111.940702,VENU,retain,Existing stop retained in reserve plan
+40228,KEEP,College Av & Apache Bl (Flag Zone),33.414222,-111.935026,JUPI,retain,Existing stop retained in reserve plan
+40229,KEEP,College Av & Encanto Dr (Flag Zone),33.409924,-111.935004,JUPI,retain,Existing stop retained in reserve plan
+40242,KEEP,College Av & Broadway Rd (Flag Zone),33.407713,-111.934819,JUPI,retain,Existing stop retained in reserve plan
+40243,KEEP,College Av & Encanto Dr (Flag Zone),33.41123,-111.934857,JUPI,retain,Existing stop retained in reserve plan
+5191,KEEP,Mill Av & 10th St,33.41888,-111.940101,66,retain,Existing stop retained in reserve plan
+5193,KEEP,Mill Av & 13th St,33.414148,-111.940015,66,retain,Existing stop retained in reserve plan
+5210,KEEP,Mill Av & University Dr,33.421085,-111.94014,"66, JUPI, VENU",retain,Existing stop retained in reserve plan
+5211,KEEP,Mill Av & Broadway Rd,33.407995,-111.939978,66,retain,Existing stop retained in reserve plan
+5274,KEEP,Rural Rd & Broadway Rd,33.408007,-111.926384,72,retain,Existing stop retained in reserve plan
+5474,KEEP,Broadway Rd & Rural Rd,33.407654,-111.926658,45,retain,Existing stop retained in reserve plan
+5481,KEEP,Broadway Rd & Ventura Dr,33.40758,-111.930667,45,retain,Existing stop retained in reserve plan
+5489,KEEP,Broadway Rd & College Av,33.407538,-111.934714,45,retain,Existing stop retained in reserve plan
+6372,KEEP,Broadway Rd & Mill Av,33.407492,-111.940285,45,retain,Existing stop retained in reserve plan
+859,KEEP,University Dr & Mill Av,33.421847,-111.939307,"30, MERC, VENU",retain,Existing stop retained in reserve plan
+9468,KEEP,Rural Rd & Vista Del Cerro Dr,33.410229,-111.926414,72,retain,Existing stop retained in reserve plan
+9551,KEEP,Ninth St/Mill,33.420922,-111.939933,S,retain,Existing stop retained in reserve plan
+9769,KEEP,College Ave/Apache,33.414678,-111.935271,S,retain,Existing stop retained in reserve plan
+9771,KEEP,College Ave/Apache,33.414678,-111.935271,S,retain,Existing stop retained in reserve plan
+9772,KEEP,Ninth St/Mill,33.420922,-111.939933,S,retain,Existing stop retained in reserve plan
+30357,KEEP,Lemon St & Dorsey Ln,33.41672,-111.917965,MERC,retain,Existing stop retained in reserve plan
+30358,KEEP,Lemon St & Terrace Rd,33.416806,-111.921942,MERC,retain,Existing stop retained in reserve plan
+40227,KEEP,Terrace Rd & Lemon St (Flag Zone),33.416937,-111.922458,"MARS, MARz",retain,Existing stop retained in reserve plan
+30350,KEEP,Lemon St & Terrace Rd,33.41669,-111.921852,MERC,retain,Existing stop retained in reserve plan
+3525,KEEP,Rural Rd & Apache Bl,33.41507,-111.926053,72,retain,Existing stop retained in reserve plan
+40205,KEEP,Terrace Rd & Lemon St (Flag Zone),33.41633,-111.922118,MARS,retain,Existing stop retained in reserve plan
+40226,KEEP,Terrace Rd & Apache Bl (Flag Zone),33.415229,-111.920564,"MARS, MARz",retain,Existing stop retained in reserve plan
+30356,KEEP,Dorsey Ln & 8th St,33.419324,-111.917735,MERC,retain,Existing stop retained in reserve plan
+3545,KEEP,Rural Rd & Terrace Rd,33.420481,-111.926139,72,retain,Existing stop retained in reserve plan
+40182,KEEP,Terrace Rd & Rural Rd (Flag Zone),33.419449,-111.925653,"MARS, MERC",retain,Existing stop retained in reserve plan
+863,KEEP,University Dr & Rural Rd,33.421882,-111.925963,"30, 62",retain,Existing stop retained in reserve plan
+864,KEEP,University Dr & Athletes Pl,33.421906,-111.922113,"30, 62",retain,Existing stop retained in reserve plan
+30351,KEEP,Dorsey Ln & Lemon St,33.416846,-111.917663,MERC,retain,Existing stop retained in reserve plan
+5163,KEEP,McClintock Dr & Don Carlos Av,33.417029,-111.909234,81,retain,Existing stop retained in reserve plan
+15,KEEP,8th St & Una Av,33.419432,-111.912607,MERC,retain,Existing stop retained in reserve plan
+30578,KEEP,8th St & McClintock Dr,33.419587,-111.909403,MERC,retain,Existing stop retained in reserve plan
+30579,KEEP,8th St & McClintock Dr,33.419464,-111.909388,MERC,retain,Existing stop retained in reserve plan
+40185,KEEP,8th St & Dorsey Ln (Flag Zone),33.419328,-111.917453,MERC,retain,Existing stop retained in reserve plan
+5172,KEEP,McClintock Dr & University Dr,33.421489,-111.909304,81,retain,Existing stop retained in reserve plan
+5177,KEEP,McClintock Dr & 8th St,33.419749,-111.909235,81,retain,Existing stop retained in reserve plan
+5325,KEEP,8th St & Una Av,33.419576,-111.912965,MERC,retain,Existing stop retained in reserve plan
+854,KEEP,University Dr & Dorsey Ln,33.421899,-111.917305,"30, 62",retain,Existing stop retained in reserve plan
+9418,KEEP,University Dr & 1655 East,33.421843,-111.913035,"30, 62",retain,Existing stop retained in reserve plan
+3543,KEEP,Rural Rd & Spence Av,33.413173,-111.926113,72,retain,Existing stop retained in reserve plan
+40206,KEEP,Terrace Rd & Apache Bl (Flag Zone),33.414232,-111.920503,MARS,retain,Existing stop retained in reserve plan
+40207,KEEP,Spence Av & Terrace Rd (Flag Zone),33.41292,-111.920589,MARS,retain,Existing stop retained in reserve plan
+40225,KEEP,Terrace Rd & Spence Av (Flag Zone),33.41306,-111.920385,"MARS, MARz",retain,Existing stop retained in reserve plan
+40278,KEEP,Spence Av & Rural Rd (Flag Zone),33.412822,-111.926032,"MARS, MARz",retain,Existing stop retained in reserve plan
+9099,KEEP,Rural/Apache,33.41476,-111.92525,S,retain,Existing stop retained in reserve plan
+9669,KEEP,Rural Rd & 1500 South,33.411818,-111.926118,72,retain,Existing stop retained in reserve plan
+9721,KEEP,Rural/Apache,33.41476,-111.92525,S,retain,Existing stop retained in reserve plan
+3547,KEEP,Rural Rd & Vista Del Cerro Dr,33.410684,-111.926123,"72, MARS, MARz",retain,Existing stop retained in reserve plan
+40223,KEEP,Vista Del Cerro & Dorsey Ln (Flag Zone),33.40958,-111.917952,"MARS, MARz",retain,Existing stop retained in reserve plan
+5455,KEEP,Broadway Rd & Elm St,33.407656,-111.913927,45,retain,Existing stop retained in reserve plan
+5466,KEEP,Broadway Rd & McClintock Dr,33.407654,-111.909715,45,retain,Existing stop retained in reserve plan
+9424,KEEP,Dorsey Ln & Broadway Rd,33.40798,-111.917589,"MARS, MARz",retain,Existing stop retained in reserve plan
+5156,KEEP,McClintock Dr & Apache Bl,33.414339,-111.909267,81,retain,Existing stop retained in reserve plan
+9010,KEEP,Dorsey Ln/Apache Blvd,33.414759,-111.916899,A,retain,Existing stop retained in reserve plan
+9038,KEEP,Dorsey Ln/Apache Blvd,33.414759,-111.916899,A,retain,Existing stop retained in reserve plan
+9694,KEEP,Dorsey Ln/Apache,33.414653,-111.916981,S,retain,Existing stop retained in reserve plan
+3529,KEEP,Rural Rd & Broadway Rd,33.408049,-111.926092,72,retain,Existing stop retained in reserve plan
+40209,KEEP,Vista Del Cerro & Rural Rd (Flag Zone),33.410059,-111.92525,MARS,retain,Existing stop retained in reserve plan
+40210,KEEP,Dorsey & Vista Del Cero Dr (Flag Zone),33.409303,-111.917786,MARS,retain,Existing stop retained in reserve plan
+5454,KEEP,Broadway Rd & Dorsey Ln,33.407648,-111.918008,"45, MARS",retain,Existing stop retained in reserve plan
+5461,KEEP,Broadway Rd & Jentilly Ln,33.407652,-111.924061,45,retain,Existing stop retained in reserve plan
+5485,KEEP,Broadway Rd & 1208 East,33.40764,-111.920702,45,retain,Existing stop retained in reserve plan
+30433,KEEP,Escalante Center,33.418695,-111.893944,MERC,retain,Existing stop retained in reserve plan
+5809,KEEP,Orange St & Lola Ln,33.418501,-111.893555,MERC,retain,Existing stop retained in reserve plan
+862,KEEP,University Dr & River Dr,33.421941,-111.895876,30,retain,Existing stop retained in reserve plan
+870,KEEP,University Dr & Price Rd,33.421812,-111.892335,30,retain,Existing stop retained in reserve plan
+871,KEEP,University Dr & Smith Rd,33.421947,-111.899981,30,retain,Existing stop retained in reserve plan
+3421,KEEP,McClintock Dr & Don Carlos Av,33.417807,-111.908988,"81, 81s",retain,Existing stop retained in reserve plan
+40187,KEEP,Hayden Ln & McClintock Dr (Flag Zone),33.418924,-111.908745,MERC,retain,Existing stop retained in reserve plan
+40188,KEEP,Smith Rd & Don Carlos Av (Flag Zone),33.417331,-111.900565,MERC,retain,Existing stop retained in reserve plan
+9022,KEEP,Smith-Martin/Apache Blvd,33.414783,-111.900799,A,retain,Existing stop retained in reserve plan
+9049,KEEP,Smith-Martin/Apache Blvd,33.414783,-111.900799,A,retain,Existing stop retained in reserve plan
+40189,KEEP,Lemon St & Smith Rd (Flag Zone),33.415759,-111.900162,MERC,retain,Existing stop retained in reserve plan
+40190,KEEP,Lemon St & River Dr (Flag Zone),33.415758,-111.895952,MERC,retain,Existing stop retained in reserve plan
+40191,KEEP,Orange St & Price Rd (Flag Zone),33.418362,-111.892446,MERC,retain,Existing stop retained in reserve plan
+40197,KEEP,Lemon St & River Dr (Flag Zone),33.415851,-111.896501,MERC,retain,Existing stop retained in reserve plan
+40198,KEEP,Smith Rd & Lemon St (Flag Zone),33.416255,-111.900442,MERC,retain,Existing stop retained in reserve plan
+3425,KEEP,McClintock Dr & Hayden Ln,33.419369,-111.908962,"81, 81s",retain,Existing stop retained in reserve plan
+40199,KEEP,10th St & Smith Rd (Flag Zone),33.419241,-111.900752,MERC,retain,Existing stop retained in reserve plan
+40200,KEEP,Hayden Ln & McClintock Dr (Flag Zone),33.419038,-111.908815,MERC,retain,Existing stop retained in reserve plan
+857,KEEP,University Dr & McClintock Dr,33.421844,-111.908184,"30, 62",retain,Existing stop retained in reserve plan
+858,KEEP,University Dr & Perry Ln,33.421952,-111.903332,"30, 62",retain,Existing stop retained in reserve plan
+3417,KEEP,McClintock Dr & Apache Bl,33.414277,-111.908954,"81, 81s",retain,Existing stop retained in reserve plan
+9014,KEEP,McClintock Dr/Apache Blvd,33.414727,-111.908268,A,retain,Existing stop retained in reserve plan
+9041,KEEP,McClintock Dr/Apache Blvd,33.414727,-111.908268,A,retain,Existing stop retained in reserve plan
+3420,KEEP,McClintock Dr & Broadway Rd,33.408077,-111.908899,"81, 81s",retain,Existing stop retained in reserve plan
+5453,KEEP,Broadway Rd & Country Club Wy,33.407631,-111.901101,45,retain,Existing stop retained in reserve plan
+5464,KEEP,Broadway Rd & Los Feliz Dr,33.407638,-111.904503,45,retain,Existing stop retained in reserve plan
+5470,KEEP,Broadway Rd & 2100 East,33.407635,-111.892354,45,retain,Existing stop retained in reserve plan
+5488,KEEP,Broadway Rd & River Dr,33.407629,-111.897433,45,retain,Existing stop retained in reserve plan
+40192,KEEP,Victory Dr & George Dr (Flag Zone),33.418388,-111.887149,MERC,retain,Existing stop retained in reserve plan
+40193,KEEP,Evergreen Rd & 10th St (Flag Zone),33.418693,-111.882987,MERC,retain,Existing stop retained in reserve plan
+855,KEEP,University Dr & Evergreen Rd,33.421969,-111.882498,30,retain,Existing stop retained in reserve plan
+869,KEEP,University Dr & May,33.422002,-111.879955,30,retain,Existing stop retained in reserve plan
+872,KEEP,University Dr & George Dr,33.421964,-111.887128,30,retain,Existing stop retained in reserve plan
+3485,KEEP,Price Rd & Broadway Rd,33.408009,-111.89025,45,retain,Existing stop retained in reserve plan
+40194,KEEP,George Dr & University Dr (Flag Zone),33.421806,-111.887495,MERC,retain,Existing stop retained in reserve plan
+40195,KEEP,Victory Dr & George Dr (Flag Zone),33.418492,-111.887673,MERC,retain,Existing stop retained in reserve plan
+861,KEEP,University Dr & 2300 East,33.421866,-111.889424,30,retain,Existing stop retained in reserve plan
+9019,KEEP,Price-101/Apache Blvd,33.414821,-111.888114,A,retain,Existing stop retained in reserve plan
+9046,KEEP,Price-101/Apache Blvd,33.414821,-111.888114,A,retain,Existing stop retained in reserve plan
+9682,KEEP,Broadway Rd & Price Rd,33.407646,-111.889933,45,retain,Existing stop retained in reserve plan
+5164,KEEP,McClintock Dr & Dunbar Dr,33.37981,-111.909423,81,retain,Existing stop retained in reserve plan
+8047,KEEP,Baseline Rd & McClintock Dr,33.378575,-111.909796,"77, STRN",retain,Existing stop retained in reserve plan
+3536,KEEP,Rural Rd & Hermosa Dr,33.38804,-111.926272,"72, STRN",retain,Existing stop retained in reserve plan
+3538,KEEP,Rural Rd & La Jolla Dr,33.389595,-111.926239,"72, STRN",retain,Existing stop retained in reserve plan
+40234,KEEP,Malibu Dr & Terrace Rd (Flag Zone),33.391196,-111.92265,JUPI,retain,Existing stop retained in reserve plan
+40235,KEEP,Malibu Dr & Oak St (Flag Zone),33.391524,-111.916,JUPI,retain,Existing stop retained in reserve plan
+716,KEEP,Southern Av & Rural Rd,33.3928,-111.925887,"61, JUPI",retain,Existing stop retained in reserve plan
+720,KEEP,Southern Av & Terrace Rd,33.392839,-111.922628,61,retain,Existing stop retained in reserve plan
+40236,KEEP,Butte Av & Laguna Dr (Flag Zone),33.391039,-111.911338,JUPI,retain,Existing stop retained in reserve plan
+40237,KEEP,Butte Av & Southern Av (Flag Zone),33.392537,-111.911507,JUPI,retain,Existing stop retained in reserve plan
+40238,KEEP,Oak St & Laguna Dr (Flag Zone),33.390773,-111.915561,JUPI,retain,Existing stop retained in reserve plan
+5166,KEEP,McClintock Dr & Laguna Dr,33.390525,-111.909319,81,retain,Existing stop retained in reserve plan
+5170,KEEP,McClintock Dr & Southern Av,33.392539,-111.909308,81,retain,Existing stop retained in reserve plan
+5176,KEEP,McClintock Dr & Hermosa Dr,33.387397,-111.909343,81,retain,Existing stop retained in reserve plan
+690,KEEP,Southern Av & Butte Av,33.392815,-111.911017,"61, JUPI",retain,Existing stop retained in reserve plan
+696,KEEP,Southern Av & Dorsey Ln,33.392833,-111.917255,61,retain,Existing stop retained in reserve plan
+711,KEEP,Southern Av & Oak St,33.392861,-111.914844,61,retain,Existing stop retained in reserve plan
+3553,KEEP,Rural Rd & Superstition Fwy,33.384203,-111.926274,"72, STRN",retain,Existing stop retained in reserve plan
+5161,KEEP,McClintock Dr & Carson Dr,33.383583,-111.909373,81,retain,Existing stop retained in reserve plan
+5175,KEEP,McClintock Dr & Minton Dr,33.382152,-111.909387,81,retain,Existing stop retained in reserve plan
+6285,KEEP,Baseline Rd & Elm St,33.378519,-111.914068,"77, STRN",retain,Existing stop retained in reserve plan
+3526,KEEP,Rural Rd & Baseline Rd,33.378852,-111.928488,72,retain,Existing stop retained in reserve plan
+3530,KEEP,Rural Rd & Lakeshore Dr,33.381518,-111.927102,72,retain,Existing stop retained in reserve plan
+40163,KEEP,Lakeshore Dr & Rural Rd (Flag Zone),33.382012,-111.926249,STRN,retain,Existing stop retained in reserve plan
+40177,KEEP,Lakeshore Dr & Baseline Rd (Flag Zone),33.378623,-111.920389,STRN,retain,Existing stop retained in reserve plan
+6280,KEEP,Baseline Rd & Dorsey Ln,33.378479,-111.918224,"77, STRN",retain,Existing stop retained in reserve plan
+6284,KEEP,Baseline Rd & Lakeshore Dr,33.378459,-111.920868,77,retain,Existing stop retained in reserve plan
+6292,KEEP,Baseline Rd & 950 East,33.378397,-111.926073,77,retain,Existing stop retained in reserve plan
+3426,KEEP,McClintock Dr & La Jolla Dr,33.39057,-111.90901,81,retain,Existing stop retained in reserve plan
+3433,KEEP,McClintock Dr & Hermosa Dr,33.387148,-111.908992,81,retain,Existing stop retained in reserve plan
+694,KEEP,Southern Av & Country Club Wy,33.392854,-111.900847,61,retain,Existing stop retained in reserve plan
+707,KEEP,Southern Av & McClintock Dr,33.392802,-111.90859,61,retain,Existing stop retained in reserve plan
+715,KEEP,Southern Av & River Dr,33.392844,-111.895912,"61, MARS",retain,Existing stop retained in reserve plan
+730,KEEP,Southern Av & Los Feliz Dr,33.392845,-111.904434,61,retain,Existing stop retained in reserve plan
+731,KEEP,Southern Av & Price Rd,33.39274,-111.892882,"61, MARS",retain,Existing stop retained in reserve plan
+3418,KEEP,McClintock Dr & Baseline Rd,33.378925,-111.909087,81,retain,Existing stop retained in reserve plan
+3423,KEEP,McClintock Dr & Ellis Dr,33.380935,-111.909071,81,retain,Existing stop retained in reserve plan
+3434,KEEP,McClintock Dr & Carson Dr,33.384083,-111.909,81,retain,Existing stop retained in reserve plan
+5358,KEEP,Baseline Rd & Hazelton Ln,33.378581,-111.904208,77,retain,Existing stop retained in reserve plan
+5372,KEEP,Baseline Rd & Country Club Wy,33.378596,-111.900993,77,retain,Existing stop retained in reserve plan
+5373,KEEP,Baseline Rd & Price Rd,33.37859,-111.89432,77,retain,Existing stop retained in reserve plan
+5374,KEEP,Baseline Rd & River Dr,33.378579,-111.897511,77,retain,Existing stop retained in reserve plan
+5381,KEEP,Baseline Rd & 1800 East,33.378575,-111.906764,77,retain,Existing stop retained in reserve plan
+171,KEEP,Broadway Rd & McClintock Dr,33.407342,-111.908317,45,retain,Existing stop retained in reserve plan
+3415,KEEP,McClintock Dr & Alameda Dr,33.400453,-111.90897,"81, 81s",retain,Existing stop retained in reserve plan
+3429,KEEP,McClintock Dr & Palmcroft Dr,33.405033,-111.908983,"81, 81s",retain,Existing stop retained in reserve plan
+40217,KEEP,Country Club & Southern Av (Flag Zone),33.393296,-111.900445,MARS,retain,Existing stop retained in reserve plan
+5950,KEEP,Southern Av & Price Rd,33.393104,-111.892531,"61, MARS",retain,Existing stop retained in reserve plan
+5951,KEEP,Southern Av & River Dr,33.393095,-111.896509,"61, MARS",retain,Existing stop retained in reserve plan
+3430,KEEP,McClintock Dr & Southern Av,33.393238,-111.908911,"81, 81s, JUPI",retain,Existing stop retained in reserve plan
+3435,KEEP,McClintock Dr & Campus Dr,33.398101,-111.908934,"81, 81s, MARS, MARz",retain,Existing stop retained in reserve plan
+40213,KEEP,Los Feliz Dr & Alameda Dr (Flag Zone),33.399971,-111.904058,MARS,retain,Existing stop retained in reserve plan
+40214,KEEP,Country Club & Alameda Dr (Flag Zone),33.40001,-111.900654,MARS,retain,Existing stop retained in reserve plan
+40219,KEEP,Los Feliz Dr & Alameda Dr (Flag Zone),33.399826,-111.904214,"MARS, MARz",retain,Existing stop retained in reserve plan
+5936,KEEP,Southern Av & Country Club Wy,33.393094,-111.901107,61,retain,Existing stop retained in reserve plan
+5946,KEEP,Southern Av & Los Feliz Dr,33.393094,-111.905165,"61, JUPI",retain,Existing stop retained in reserve plan
+9361,KEEP,Del Rio Dr & McClintock Dr,33.396531,-111.906916,"JUPI, MARS",retain,Existing stop retained in reserve plan
+9362,KEEP,Del Rio Dr & McClintock Dr,33.396675,-111.906932,"MARS, MARz",retain,Existing stop retained in reserve plan
+9363,KEEP,Del Rio Dr & Los Feliz Dr,33.39652,-111.904433,"JUPI, MARS",retain,Existing stop retained in reserve plan
+9364,KEEP,Del Rio Dr & Los Feliz Dr,33.39668,-111.90443,"MARS, MARz",retain,Existing stop retained in reserve plan
+158,KEEP,Broadway Rd & Country Club Wy,33.407365,-111.899867,45,retain,Existing stop retained in reserve plan
+169,KEEP,Broadway Rd & Los Feliz Dr,33.407353,-111.903879,45,retain,Existing stop retained in reserve plan
+178,KEEP,Broadway Rd & River Dr,33.407353,-111.897352,45,retain,Existing stop retained in reserve plan
+193,KEEP,Broadway Rd & Price Rd,33.407255,-111.892588,45,retain,Existing stop retained in reserve plan
+30557,KEEP,Concorda Dr & River Dr,33.403936,-111.897903,MARz,retain,Existing stop retained in reserve plan
+40218,KEEP,Alameda Dr & Country Club Wy (Flag Zone),33.400301,-111.900737,"MARS, MARz",retain,Existing stop retained in reserve plan
+157,KEEP,Broadway Rd & Cottonwood Dr,33.407337,-111.888946,45,retain,Existing stop retained in reserve plan
+5938,KEEP,Southern Av & Evergreen Rd,33.393138,-111.883674,"61, 61s, MARS",retain,Existing stop retained in reserve plan
+5939,KEEP,Southern Av & George Dr,33.39311,-111.887941,"61, 61s, MARS",retain,Existing stop retained in reserve plan
+40215,KEEP,George Dr & Southern Av (Flag Zone),33.392641,-111.88777,MARS,retain,Existing stop retained in reserve plan
+40216,KEEP,Evergreen Rd & Southern Av (Flag Zone),33.392288,-111.883195,MARS,retain,Existing stop retained in reserve plan
+697,KEEP,Southern Av & Evergreen Rd,33.392862,-111.882534,61,retain,Existing stop retained in reserve plan
+698,KEEP,Southern Av & George Dr,33.39286,-111.887402,61,retain,Existing stop retained in reserve plan
+714,KEEP,Southern Av & 2300 East,33.392738,-111.88978,"61, MARS",retain,Existing stop retained in reserve plan
+187,KEEP,Broadway Rd & Terrace Rd,33.407375,-111.92215,45,retain,Existing stop retained in reserve plan
+192,KEEP,Broadway Rd & 1221 East,33.407376,-111.919842,45,retain,Existing stop retained in reserve plan
+40211,KEEP,Dorsey Ln & Broadway Rd (Flag Zone),33.407013,-111.917841,MARS,retain,Existing stop retained in reserve plan
+40212,KEEP,Dorsey Ln & Alameda Dr (Flag Zone),33.401317,-111.915555,MARS,retain,Existing stop retained in reserve plan
+40373,KEEP,Dorsey Ln & Meyer Park (Flag Zone),33.399806,-111.915942,MARS,retain,Existing stop retained in reserve plan
+5937,KEEP,Southern Av & Dorsey Ln,33.393083,-111.918193,"61, 61s",retain,Existing stop retained in reserve plan
+180,KEEP,Broadway Rd & Rural Rd,33.407376,-111.925562,45,retain,Existing stop retained in reserve plan
+3523,KEEP,Rural Rd & Alameda Dr,33.400644,-111.926121,72,retain,Existing stop retained in reserve plan
+3528,KEEP,Rural Rd & Broadmor Dr,33.403756,-111.926139,72,retain,Existing stop retained in reserve plan
+3540,KEEP,Rural Rd & Loyola Dr,33.397249,-111.926169,72,retain,Existing stop retained in reserve plan
+3541,KEEP,Rural Rd & Southern Av,33.394061,-111.926096,72,retain,Existing stop retained in reserve plan
+5962,KEEP,Southern Av & Terrace Rd,33.393074,-111.923239,"61, 61s, JUPI",retain,Existing stop retained in reserve plan
+159,KEEP,Broadway Rd & Dorsey Ln,33.407372,-111.91734,"45, MARS",retain,Existing stop retained in reserve plan
+161,KEEP,Broadway Rd & Elm St,33.407371,-111.912703,45,retain,Existing stop retained in reserve plan
+5159,KEEP,McClintock Dr & Broadway Rd,33.407084,-111.909266,81,retain,Existing stop retained in reserve plan
+40220,KEEP,Alameda Dr & McClintock Dr (Flag Zone),33.40021,-111.909437,"MARS, MARz",retain,Existing stop retained in reserve plan
+40221,KEEP,Alameda Dr & Dorsey Ln (Flag Zone),33.399117,-111.915765,"MARS, MARz",retain,Existing stop retained in reserve plan
+5155,KEEP,McClintock Dr & Alameda Dr,33.399917,-111.90926,"81, MARS",retain,Existing stop retained in reserve plan
+5160,KEEP,McClintock Dr & Campus Dr,33.398063,-111.90926,"61s, 81, MARS",retain,Existing stop retained in reserve plan
+5168,KEEP,McClintock Dr & Palmcroft Dr,33.403889,-111.909251,81,retain,Existing stop retained in reserve plan
+5174,KEEP,McClintock Dr & 3200 South,33.394956,-111.909276,"61s, 81",retain,Existing stop retained in reserve plan
+5912,KEEP,Southern Av & Juniper St,33.393093,-111.911766,"61, 61s",retain,Existing stop retained in reserve plan
+5948,KEEP,Southern Av & McClintock Dr,33.393088,-111.90986,"61, 61s, JUPI",retain,Existing stop retained in reserve plan
+9674,KEEP,Southern Av & 1470 East,33.393084,-111.914364,"61, 61s",retain,Existing stop retained in reserve plan
+181,KEEP,Broadway Rd & Sierra Vista Dr,33.407366,-111.930418,45,retain,Existing stop retained in reserve plan
+40241,KEEP,College Av & Alameda Dr (Flag Zone),33.400343,-111.934836,JUPI,retain,Existing stop retained in reserve plan
+5266,KEEP,Rural Rd & Broadmor Dr,33.403157,-111.926453,72,retain,Existing stop retained in reserve plan
+5261,KEEP,Rural Rd & Alameda Dr,33.399678,-111.926459,72,retain,Existing stop retained in reserve plan
+5275,KEEP,Rural Rd & Geneva Dr,33.394835,-111.926474,72,retain,Existing stop retained in reserve plan
+5291,KEEP,Rural Rd & Wesleyan Dr,33.397431,-111.926469,72,retain,Existing stop retained in reserve plan
+5947,KEEP,Southern Av & McAllister Av,33.393043,-111.930874,"61, 61s",retain,Existing stop retained in reserve plan
+5955,KEEP,Southern Av & Rural Rd,33.393104,-111.926758,"61, 61s",retain,Existing stop retained in reserve plan
+3454,KEEP,Mill Av & Del Rio Dr,33.397967,-111.939534,66,retain,Existing stop retained in reserve plan
+3457,KEEP,Mill Av & Geneva Dr,33.395657,-111.939503,66,retain,Existing stop retained in reserve plan
+3461,KEEP,Mill Av & Southern Av,33.393214,-111.939421,66,retain,Existing stop retained in reserve plan
+5199,KEEP,Mill Av & Alameda Dr,33.399552,-111.93982,66,retain,Existing stop retained in reserve plan
+5202,KEEP,Mill Av & Del Rio Dr,33.397628,-111.939788,66,retain,Existing stop retained in reserve plan
+5204,KEEP,Mill Av & Geneva Dr,33.394825,-111.939739,66,retain,Existing stop retained in reserve plan
+5935,KEEP,Southern Av & College Av,33.393021,-111.935524,"61, 61s",retain,Existing stop retained in reserve plan
+6970,KEEP,Southern Av & Mill Av,33.392969,-111.940414,"61, 61s",retain,Existing stop retained in reserve plan
+173,KEEP,Broadway Rd & Mill Av,33.4073,-111.939195,45,retain,Existing stop retained in reserve plan
+3451,KEEP,Mill Av & Alameda Dr,33.400362,-111.939542,66,retain,Existing stop retained in reserve plan
+3464,KEEP,Mill Av & Broadmor Dr,33.402894,-111.939587,66,retain,Existing stop retained in reserve plan
+40230,KEEP,College Av & Broadway Rd (Flag Zone),33.406905,-111.934993,JUPI,retain,Existing stop retained in reserve plan
+40231,KEEP,College Av & Alameda Dr (Flag Zone),33.400316,-111.934987,JUPI,retain,Existing stop retained in reserve plan
+40342,KEEP,College Av & McKemy Academy (Flag Zone),33.403729,-111.935006,JUPI,retain,Existing stop retained in reserve plan
+5188,KEEP,Mill Av & Broadmor Dr,33.402887,-111.939862,66,retain,Existing stop retained in reserve plan
+7868,KEEP,Broadway Rd & College Av,33.407342,-111.935112,45,retain,Existing stop retained in reserve plan
+1086,KEEP,Broadway Rd & Farmer Av,33.407246,-111.944269,45,retain,Existing stop retained in reserve plan
+1093,KEEP,Broadway Rd & Cutler Dr,33.407288,-111.958065,45,retain,Existing stop retained in reserve plan
+1098,KEEP,Broadway Rd & Hardy Dr,33.40726,-111.95175,"45, VENU",retain,Existing stop retained in reserve plan
+1099,KEEP,Broadway Rd & Industrial Park Av,33.407288,-111.954521,"45, VENU",retain,Existing stop retained in reserve plan
+1103,KEEP,Broadway Rd & Priest Dr,33.40732,-111.960292,45,retain,Existing stop retained in reserve plan
+1105,KEEP,Broadway Rd & Roosevelt St,33.407258,-111.947428,45,retain,Existing stop retained in reserve plan
+1650,KEEP,Southern Av & Priest Dr,33.392707,-111.960072,61,retain,Existing stop retained in reserve plan
+1655,KEEP,Southern Av & Westfall Av,33.392731,-111.955352,61,retain,Existing stop retained in reserve plan
+3378,KEEP,Hardy Dr & 24th St,33.403041,-111.952031,"62, 62s",retain,Existing stop retained in reserve plan
+3379,KEEP,Hardy Dr & Alameda Dr,33.400395,-111.952025,"62, 62s",retain,Existing stop retained in reserve plan
+3383,KEEP,Hardy Dr & Fairmont Dr,33.396686,-111.952014,"62, 62s",retain,Existing stop retained in reserve plan
+3386,KEEP,Hardy Dr & Southern Av,33.393274,-111.951856,"62, 62s",retain,Existing stop retained in reserve plan
+3498,KEEP,Priest Dr & 23rd St,33.40401,-111.960623,56,retain,Existing stop retained in reserve plan
+3500,KEEP,Priest Dr & Alameda Dr,33.400994,-111.960582,56,retain,Existing stop retained in reserve plan
+3506,KEEP,Priest Dr & Fairmont Dr,33.396727,-111.960607,56,retain,Existing stop retained in reserve plan
+3507,KEEP,Priest Dr & Manhatton Dr,33.388978,-111.96066,56,retain,Existing stop retained in reserve plan
+3509,KEEP,Priest Dr & Southern Av,33.393503,-111.960527,56,retain,Existing stop retained in reserve plan
+5113,REVIEW,Hardy Dr & 23rd St,33.403565,-111.952229,62,retain_pending_field_review,Possible consolidation/relocation only: 0.85 recent weekday boardings and a compatible alternative 391 m away.
+5115,KEEP,Hardy Dr & Alameda Dr,33.399855,-111.952223,62,retain,Existing stop retained in reserve plan
+5117,KEEP,Hardy Dr & Broadway Rd,33.407081,-111.952287,62,retain,Existing stop retained in reserve plan
+5120,KEEP,Hardy Dr & Fairmont Dr,33.396283,-111.952212,62,retain,Existing stop retained in reserve plan
+5122,KEEP,Hardy Dr & Manhatton Dr,33.389117,-111.952645,62,retain,Existing stop retained in reserve plan
+5913,KEEP,Southern Av & Kyrene Rd,33.392947,-111.943991,"61, 61s",retain,Existing stop retained in reserve plan
+6952,KEEP,Southern Av & Westfall Av,33.392957,-111.955873,"61, 61s",retain,Existing stop retained in reserve plan
+6967,KEEP,Southern Av & Hardy Dr,33.392972,-111.952651,"61, 61s",retain,Existing stop retained in reserve plan
+6974,KEEP,Southern Av & Roosevelt St,33.392949,-111.948132,"61, 61s",retain,Existing stop retained in reserve plan
+7653,KEEP,Priest Dr & La Jolla Dr,33.391082,-111.960605,56,retain,Existing stop retained in reserve plan
+7695,KEEP,Hardy Dr & Southern Av,33.392553,-111.952102,62,retain,Existing stop retained in reserve plan
+1646,KEEP,Southern Av & Hardy Dr,33.392727,-111.951558,61,retain,Existing stop retained in reserve plan
+3395,KEEP,Hardy Dr & Manhatton Dr,33.389145,-111.952473,"62, 62s",retain,Existing stop retained in reserve plan
+1651,KEEP,Southern Av & Roosevelt St,33.392719,-111.947424,61,retain,Existing stop retained in reserve plan
+1661,KEEP,Southern Av & Kyrene Rd,33.392729,-111.944361,61,retain,Existing stop retained in reserve plan
+3391,KEEP,Hardy Dr & Greenway Dr,33.384174,-111.952239,"62, 62s",retain,Existing stop retained in reserve plan
+3380,KEEP,Hardy Dr & Baseline Rd,33.37854,-111.952366,"62, 62s",retain,Existing stop retained in reserve plan
+6283,KEEP,Baseline Rd & Kyrene Rd,33.378323,-111.946248,77,retain,Existing stop retained in reserve plan
+6289,KEEP,Baseline Rd & Roosevelt St,33.378343,-111.948125,77,retain,Existing stop retained in reserve plan
+7729,KEEP,Hardy Dr & Minton Dr,33.38069,-111.952354,"62, 62s",retain,Existing stop retained in reserve plan
+3495,KEEP,Priest Dr & Darrow Dr,33.380837,-111.961228,56,retain,Existing stop retained in reserve plan
+3502,KEEP,Priest Dr & AZ Mills East,33.385033,-111.960737,56,retain,Existing stop retained in reserve plan
+5123,KEEP,Hardy Dr & Minton Dr,33.380356,-111.952525,62,retain,Existing stop retained in reserve plan
+5128,KEEP,Hardy Dr & 4502 South,33.384116,-111.95242,62,retain,Existing stop retained in reserve plan
+6271,KEEP,Baseline Rd & Darrow Dr,33.378396,-111.960592,77,retain,Existing stop retained in reserve plan
+6282,KEEP,Baseline Rd & Hardy Dr,33.37836,-111.952958,77,retain,Existing stop retained in reserve plan
+6293,KEEP,Baseline Rd & 1222 West,33.37838,-111.957628,77,retain,Existing stop retained in reserve plan
+6295,KEEP,Baseline Rd & Terry Ln,33.378365,-111.955132,77,retain,Existing stop retained in reserve plan
+3503,KEEP,Priest Dr & Baseline Rd,33.378839,-111.962885,"48, 56",retain,Existing stop retained in reserve plan
+5231,KEEP,Priest Dr & Darrow Dr,33.380405,-111.962039,56,retain,Existing stop retained in reserve plan
+5236,KEEP,Priest Dr & AZ Mills East,33.384066,-111.961137,56,retain,Existing stop retained in reserve plan
+6288,KEEP,Baseline Rd & Priest Dr,33.378464,-111.963863,"48, 77",retain,Existing stop retained in reserve plan
+9558,KEEP,Baseline Rd & AZ Mills South,33.378095,-111.964887,77,retain,Existing stop retained in reserve plan
+1642,KEEP,Southern Av & Clementine Dr,33.392731,-111.963061,61,retain,Existing stop retained in reserve plan
+5245,KEEP,Priest Dr & La Jolla Dr,33.389967,-111.960982,56,retain,Existing stop retained in reserve plan
+5248,KEEP,Priest Dr & Southern Av,33.392157,-111.960961,56,retain,Existing stop retained in reserve plan
+7654,KEEP,Priest Dr & US 60,33.388417,-111.961083,56,retain,Existing stop retained in reserve plan
+1627,KEEP,Southern Av & Fair Ln,33.392649,-111.975632,61,retain,Existing stop retained in reserve plan
+1639,KEEP,Southern Av & 48th St,33.392622,-111.977849,61,retain,Existing stop retained in reserve plan
+1649,KEEP,Southern Av & Potter Rd,33.392659,-111.971796,61,retain,Existing stop retained in reserve plan
+1012,KEEP,Baseline Rd & 48th St,33.378033,-111.977727,"48, 77",retain,Existing stop retained in reserve plan
+3233,KEEP,48th St & Vineyard Rd,33.38592,-111.978228,48,retain,Existing stop retained in reserve plan
+6287,KEEP,Baseline Rd & Arizona Grand Pkwy,33.378403,-111.972391,"48, 77",retain,Existing stop retained in reserve plan
+7679,KEEP,Baseline Rd & Calle Los Cerros,33.378371,-111.975619,"48, 77",retain,Existing stop retained in reserve plan
+7681,KEEP,Baseline Rd & Arizona Grand Pkwy,33.37806,-111.972327,"48, 77",retain,Existing stop retained in reserve plan
+9466,KEEP,Baseline Rd & Calle Los Cerros Dr,33.378125,-111.973761,"48, 77",retain,Existing stop retained in reserve plan
+1088,KEEP,Broadway Rd & 48th St,33.40719,-111.977504,"45, 48",retain,Existing stop retained in reserve plan
+3235,KEEP,48th St & Alameda Dr,33.40034,-111.978123,"48, 52, 52s",retain,Existing stop retained in reserve plan
+3236,KEEP,48th St & Fairmont Dr,33.396773,-111.97819,48,retain,Existing stop retained in reserve plan
+3237,KEEP,48th St & Southern Av,33.393125,-111.978157,48,retain,Existing stop retained in reserve plan
+6972,KEEP,Southern Av & Potter Rd,33.392917,-111.972821,"61, 61s",retain,Existing stop retained in reserve plan
+6983,KEEP,Southern Av & Fair Ln,33.392889,-111.975721,"61, 61s",retain,Existing stop retained in reserve plan
+8909,KEEP,48th St & Westcourt Wy,33.403379,-111.978123,48,retain,Existing stop retained in reserve plan
+1091,KEEP,Broadway Rd & 55th St,33.407347,-111.965345,45,retain,Existing stop retained in reserve plan
+1787,KEEP,University Dr & 48th St,33.421771,-111.975727,30,retain,Existing stop retained in reserve plan
+1788,KEEP,University Dr & 52nd St,33.421812,-111.969109,30,retain,Existing stop retained in reserve plan
+1791,KEEP,University Dr & Edward Dr,33.421837,-111.965485,30,retain,Existing stop retained in reserve plan
+30016,KEEP,Rio Salado Pkwy & 1721 West,33.431203,-111.966312,48,retain,Existing stop retained in reserve plan
+30017,KEEP,Rio Salado Pkwy & 1910 West,33.431419,-111.96687,48,retain,Existing stop retained in reserve plan
+3247,KEEP,52nd St & 10th Pl,33.417978,-111.969425,48,retain,Existing stop retained in reserve plan
+40074,KEEP,Lindon Ln & University Dr (Flag Zone),33.422207,-111.965172,VENU,retain,Existing stop retained in reserve plan
+40075,KEEP,5th St & Albert Av (Flag Zone),33.425662,-111.962567,VENU,retain,Existing stop retained in reserve plan
+40076,KEEP,5th St & Priest Dr (Flag Zone),33.425592,-111.961205,VENU,retain,Existing stop retained in reserve plan
+5229,KEEP,Priest Dr & 18th St,33.410139,-111.960954,56,retain,Existing stop retained in reserve plan
+5230,KEEP,Priest Dr & 11th St,33.417373,-111.960994,56,retain,Existing stop retained in reserve plan
+5232,KEEP,Priest Dr & 14th St,33.412855,-111.960954,56,retain,Existing stop retained in reserve plan
+5233,KEEP,Priest Dr & 5th St,33.425327,-111.961156,"56, VENU",retain,Existing stop retained in reserve plan
+5235,KEEP,Priest Dr & Alameda Dr,33.399857,-111.960901,56,retain,Existing stop retained in reserve plan
+5240,KEEP,Priest Dr & Broadway Rd,33.406995,-111.960901,56,retain,Existing stop retained in reserve plan
+5243,KEEP,Priest Dr & Fairmont Dr,33.396169,-111.960956,56,retain,Existing stop retained in reserve plan
+5247,KEEP,Priest Dr & Rio Salado Pkwy,33.428959,-111.961147,56,retain,Existing stop retained in reserve plan
+5250,KEEP,Priest Dr & University Dr,33.421266,-111.961069,56,retain,Existing stop retained in reserve plan
+6373,KEEP,Broadway Rd & Priest Dr,33.407561,-111.961209,45,retain,Existing stop retained in reserve plan
+6386,KEEP,Broadway Rd & 55th St,33.40764,-111.965301,45,retain,Existing stop retained in reserve plan
+6962,KEEP,Southern Av & Clementine Dr,33.392949,-111.964062,"61, 61s",retain,Existing stop retained in reserve plan
+6973,KEEP,Southern Av & Priest Dr,33.393032,-111.961321,"61, 61s",retain,Existing stop retained in reserve plan
+7105,KEEP,University Dr & 52nd St,33.422053,-111.969928,30,retain,Existing stop retained in reserve plan
+7111,KEEP,University Dr & Lindon Ln,33.422073,-111.965521,30,retain,Existing stop retained in reserve plan
+7113,KEEP,University Dr & Priest Dr,33.422092,-111.961319,"30, VENU",retain,Existing stop retained in reserve plan
+7116,KEEP,University Dr & 48th St,33.42204,-111.975897,30,retain,Existing stop retained in reserve plan
+7651,KEEP,Priest Dr & 13th St,33.414957,-111.960987,56,retain,Existing stop retained in reserve plan
+7652,KEEP,Priest Dr & Fountainhead Pkwy,33.404003,-111.9609,56,retain,Existing stop retained in reserve plan
+7812,KEEP,52nd St & Medtronic Wy,33.417685,-111.969626,48,retain,Existing stop retained in reserve plan
+7814,KEEP,52nd St & 14th St,33.413833,-111.969391,48,retain,Existing stop retained in reserve plan
+7816,KEEP,52nd St & 14th St,33.413263,-111.969587,48,retain,Existing stop retained in reserve plan
+7817,KEEP,52nd St & University Dr,33.421609,-111.969683,48,retain,Existing stop retained in reserve plan
+8911,KEEP,Rio Salado Pkwy & 2050 West,33.43013,-111.969781,48,retain,Existing stop retained in reserve plan
+8912,KEEP,52nd St & 16th St,33.411329,-111.969587,48,retain,Existing stop retained in reserve plan
+8913,KEEP,52nd St & 4th St,33.426644,-111.969539,48,retain,Existing stop retained in reserve plan
+8914,KEEP,52nd St & 16th St,33.411796,-111.969397,48,retain,Existing stop retained in reserve plan
+8915,KEEP,Rio Salado Pkwy & 2021 West,33.430336,-111.969391,48,retain,Existing stop retained in reserve plan
+8916,KEEP,Rio Salado Pkwy & Priest Dr,33.429542,-111.961552,48,retain,Existing stop retained in reserve plan
+9420,KEEP,52nd St & 4th St,33.426564,-111.969724,48,retain,Existing stop retained in reserve plan
+9563,KEEP,52nd St & University Dr,33.422371,-111.969444,48,retain,Existing stop retained in reserve plan
+3452,KEEP,Mill Av & Baseline Rd,33.37884,-111.939211,66,retain,Existing stop retained in reserve plan
+3455,KEEP,Mill Av & Ellis Dr,33.380864,-111.939246,66,retain,Existing stop retained in reserve plan
+5371,KEEP,Baseline Rd & College Av,33.378368,-111.935947,77,retain,Existing stop retained in reserve plan
+5201,KEEP,Mill Av & Carter Dr,33.382786,-111.939568,66,retain,Existing stop retained in reserve plan
+5203,KEEP,Mill Av & Ellis Dr,33.380387,-111.939538,66,retain,Existing stop retained in reserve plan
+6275,KEEP,Baseline Rd & Ash Av,33.378356,-111.941859,"66, 77",retain,Existing stop retained in reserve plan
+6286,KEEP,Baseline Rd & Mill Av,33.378372,-111.939811,"66, 77",retain,Existing stop retained in reserve plan
+3465,KEEP,Mill Av & Carter Dr,33.383537,-111.939297,66,retain,Existing stop retained in reserve plan
+5268,KEEP,Rural Rd & Carter Dr,33.380897,-111.927959,72,retain,Existing stop retained in reserve plan
+5279,KEEP,Rural Rd & Minton Dr,33.379601,-111.928685,72,retain,Existing stop retained in reserve plan
+5286,KEEP,Rural Rd & Superstition Fwy,33.384372,-111.926697,"72, STRN",retain,Existing stop retained in reserve plan
+5375,KEEP,Baseline Rd & Rural Rd,33.378399,-111.929441,77,retain,Existing stop retained in reserve plan
+3458,KEEP,Mill Av & Hermosa Dr,33.388501,-111.939364,66,retain,Existing stop retained in reserve plan
+3460,KEEP,Mill Av & Pebble Beach Dr,33.390987,-111.93942,66,retain,Existing stop retained in reserve plan
+40232,KEEP,College Av & Southern Av (Flag Zone),33.391946,-111.93503,JUPI,retain,Existing stop retained in reserve plan
+709,KEEP,Southern Av & Mill Av,33.392719,-111.939165,61,retain,Existing stop retained in reserve plan
+5187,KEEP,Mill Av & Pebble Beach Dr,33.390422,-111.939673,66,retain,Existing stop retained in reserve plan
+5206,KEEP,Mill Av & Hermosa Dr,33.38793,-111.939638,66,retain,Existing stop retained in reserve plan
+5209,KEEP,Mill Av & Southern Av,33.392545,-111.939731,66,retain,Existing stop retained in reserve plan
+40162,KEEP,Pyle Center (Flag Zone),33.391775,-111.928884,"JUPI, STRN",retain,Existing stop retained in reserve plan
+40233,KEEP,McAllister Av & La Jolla Dr (Flag Zone),33.389041,-111.930617,JUPI,retain,Existing stop retained in reserve plan
+40239,KEEP,College Av & La Jolla Dr (Flag Zone),33.389875,-111.934905,JUPI,retain,Existing stop retained in reserve plan
+40240,KEEP,College Av & Southern Av (Flag Zone),33.392395,-111.93482,JUPI,retain,Existing stop retained in reserve plan
+5277,KEEP,Rural Rd & Hermosa Dr,33.387443,-111.926594,"72, STRN",retain,Existing stop retained in reserve plan
+5278,KEEP,Rural Rd & Tempe Library PNR,33.389975,-111.926586,"521, 72, JUPI, STRN",retain,Existing stop retained in reserve plan
+5284,KEEP,Rural Rd & Southern Av,33.392446,-111.926546,"72, JUPI, STRN",retain,Existing stop retained in reserve plan
+693,KEEP,Southern Av & College Av,33.392776,-111.934223,61,retain,Existing stop retained in reserve plan
+724,KEEP,Southern Av & McAllister Av,33.392831,-111.930137,"61, JUPI",retain,Existing stop retained in reserve plan
+9733,KEEP,Tempe Library,33.390759,-111.927981,"JUPI, STRN",retain,Existing stop retained in reserve plan
+3446,KEEP,Mill Av & Forest Av,33.371548,-111.935147,STRN,retain,Existing stop retained in reserve plan
+40277,KEEP,Cornell Dr & Rural Rd (Flag Zone),33.372179,-111.928961,STRN,retain,Existing stop retained in reserve plan
+5264,KEEP,Rural Rd & Baseline Rd,33.377645,-111.928895,72,retain,Existing stop retained in reserve plan
+5280,KEEP,Rural Rd & Oxford Dr,33.374933,-111.928795,72,retain,Existing stop retained in reserve plan
+63,KEEP,Baseline Rd & College Av,33.378094,-111.934845,77,retain,Existing stop retained in reserve plan
+73,KEEP,Baseline Rd & Mill Av,33.378081,-111.938888,77,retain,Existing stop retained in reserve plan
+1016,KEEP,Baseline Rd & Kyrene Rd,33.378007,-111.945454,"66, 77",retain,Existing stop retained in reserve plan
+3397,KEEP,Kyrene Rd & Colgate Dr,33.374361,-111.945805,66,retain,Existing stop retained in reserve plan
+3399,KEEP,Kyrene Rd & Cornell Dr,33.371335,-111.94579,66,retain,Existing stop retained in reserve plan
+3402,KEEP,Kyrene Rd & Gemini Dr,33.367581,-111.945767,66,retain,Existing stop retained in reserve plan
+3404,KEEP,Kyrene Rd & Guadalupe Rd,33.364001,-111.945715,66,retain,Existing stop retained in reserve plan
+40161,KEEP,All America & Guadalupe Rd (Flag Zone),33.364083,-111.936487,STRN,retain,Existing stop retained in reserve plan
+40178,KEEP,All America Wy & 5992 South (Flag Zone),33.370848,-111.938095,STRN,retain,Existing stop retained in reserve plan
+47,KEEP,Baseline Rd & Ash Av,33.378075,-111.942139,77,retain,Existing stop retained in reserve plan
+5190,KEEP,Mill Av & All American Wy,33.371448,-111.935417,STRN,retain,Existing stop retained in reserve plan
+5270,KEEP,Rural Rd & Cornell Dr,33.371817,-111.928788,"72, STRN",retain,Existing stop retained in reserve plan
+5292,KEEP,Rural Rd & Westchester Dr,33.367085,-111.928779,"72, STRN",retain,Existing stop retained in reserve plan
+5664,KEEP,Guadalupe Rd & Maple Av,33.363816,-111.937772,"62s, STRN",retain,Existing stop retained in reserve plan
+5665,KEEP,Guadalupe Rd & College Av,33.363842,-111.934004,62s,retain,Existing stop retained in reserve plan
+5672,KEEP,Guadalupe Rd & Rural Rd,33.363887,-111.928941,62s,retain,Existing stop retained in reserve plan
+5673,KEEP,Guadalupe Rd & Ash Av,33.363775,-111.941162,"62s, STRN",retain,Existing stop retained in reserve plan
+3521,KEEP,Rural Rd & Oxford Dr,33.374235,-111.928538,72,retain,Existing stop retained in reserve plan
+3542,KEEP,Rural Rd & Southshore Dr,33.37256,-111.928507,72,retain,Existing stop retained in reserve plan
+77,KEEP,Baseline Rd & Rural Rd,33.37812,-111.927748,77,retain,Existing stop retained in reserve plan
+80,KEEP,Baseline Rd & 999 East,33.378114,-111.925724,77,retain,Existing stop retained in reserve plan
+5167,KEEP,McClintock Dr & Libra Dr,33.365365,-111.911369,81,retain,Existing stop retained in reserve plan
+5171,KEEP,McClintock Dr & Southshore Dr,33.371996,-111.911425,81,retain,Existing stop retained in reserve plan
+5173,KEEP,McClintock Dr & Watson Dr,33.369195,-111.9114,81,retain,Existing stop retained in reserve plan
+5668,KEEP,Guadalupe Rd & Juniper St,33.363869,-111.915754,STRN,retain,Existing stop retained in reserve plan
+5670,KEEP,Guadalupe Rd & McClintock Dr,33.363893,-111.911785,STRN,retain,Existing stop retained in reserve plan
+3535,KEEP,Rural Rd & Guadalupe Rd,33.364245,-111.928422,"72, STRN",retain,Existing stop retained in reserve plan
+3549,KEEP,Rural Rd & Westchester Dr,33.367715,-111.92846,"72, STRN",retain,Existing stop retained in reserve plan
+5654,KEEP,Guadalupe Rd & Terrace Rd,33.363873,-111.924433,"62s, STRN",retain,Existing stop retained in reserve plan
+5669,KEEP,Guadalupe Rd & Lakeshore Dr,33.363886,-111.920314,"62s, STRN",retain,Existing stop retained in reserve plan
+43,KEEP,Baseline Rd & Dorsey Ln,33.378232,-111.917246,"77, STRN",retain,Existing stop retained in reserve plan
+5154,KEEP,McClintock Dr & Oxford Dr,33.375842,-111.910263,81,retain,Existing stop retained in reserve plan
+5157,KEEP,McClintock Dr & Baseline Rd,33.378088,-111.909422,81,retain,Existing stop retained in reserve plan
+70,KEEP,Baseline Rd & Lakeshore Dr,33.378183,-111.920051,"77, STRN",retain,Existing stop retained in reserve plan
+71,KEEP,Baseline Rd & Marine Dr,33.378257,-111.913442,"77, STRN",retain,Existing stop retained in reserve plan
+3424,KEEP,McClintock Dr & Guadalupe Rd,33.364194,-111.911019,81,retain,Existing stop retained in reserve plan
+3428,KEEP,McClintock Dr & Oxford Dr,33.375704,-111.910012,"81, STRN",retain,Existing stop retained in reserve plan
+3432,KEEP,McClintock Dr & Watson Dr,33.369858,-111.91112,81,retain,Existing stop retained in reserve plan
+3436,KEEP,McClintock Dr & Cornell Dr,33.37184,-111.911173,81,retain,Existing stop retained in reserve plan
+40169,KEEP,Oxford Dr & Hazelton Ln (Flag Zone),33.374785,-111.905109,STRN,retain,Existing stop retained in reserve plan
+40171,KEEP,Kenwood Ln & Baseline Rd (Flag Zone),33.378171,-111.902869,STRN,retain,Existing stop retained in reserve plan
+40173,KEEP,Kenwood Ln & Cornell Dr (Flag Zone),33.372127,-111.903259,STRN,retain,Existing stop retained in reserve plan
+40174,KEEP,Country Club Wy & Watson Dr (Flag Zone),33.367182,-111.902714,STRN,retain,Existing stop retained in reserve plan
+44,KEEP,Baseline Rd & Hazelton Ln,33.378314,-111.904629,"77, STRN",retain,Existing stop retained in reserve plan
+5666,KEEP,Guadalupe Rd & Country Club Wy,33.363903,-111.903019,STRN,retain,Existing stop retained in reserve plan
+5667,KEEP,Guadalupe Rd & Hazelton Ln,33.363906,-111.906972,STRN,retain,Existing stop retained in reserve plan
+72,KEEP,Baseline Rd & McClintock Dr,33.378306,-111.908769,"77, STRN",retain,Existing stop retained in reserve plan
+40166,KEEP,Country Club & Guadalupe Rd (Flag Zone),33.364082,-111.902536,STRN,retain,Existing stop retained in reserve plan
+40167,KEEP,Watson Dr & Kenwood Ln (Flag Zone),33.367527,-111.903033,STRN,retain,Existing stop retained in reserve plan
+40168,KEEP,Kenwood Ln & Cornell Dr (Flag Zone),33.372298,-111.903122,STRN,retain,Existing stop retained in reserve plan
+40172,KEEP,Kenwood Ln & Oxford Dr (Flag Zone),33.374978,-111.902873,STRN,retain,Existing stop retained in reserve plan
+64,KEEP,Baseline Rd & Country Club Wy,33.378321,-111.900322,77,retain,Existing stop retained in reserve plan
+76,KEEP,Baseline Rd & River Dr,33.378315,-111.896951,77,retain,Existing stop retained in reserve plan
+81,KEEP,Baseline Rd & Price Rd,33.378245,-111.894405,77,retain,Existing stop retained in reserve plan
+3527,KEEP,Rural Rd & Bell De Mar Dr,33.358209,-111.928388,72,retain,Existing stop retained in reserve plan
+3544,KEEP,Rural Rd & Vaughn Dr,33.361175,-111.928441,72,retain,Existing stop retained in reserve plan
+387,KEEP,Guadalupe Rd & Rural Rd,33.363636,-111.9281,STRN,retain,Existing stop retained in reserve plan
+388,KEEP,Guadalupe Rd & Terrace Rd,33.363644,-111.924157,STRN,retain,Existing stop retained in reserve plan
+383,KEEP,Guadalupe Rd & Juniper St,33.363643,-111.914547,STRN,retain,Existing stop retained in reserve plan
+384,KEEP,Guadalupe Rd & Lakeshore Dr,33.36362,-111.919483,STRN,retain,Existing stop retained in reserve plan
+5158,KEEP,McClintock Dr & Bell De Mar Dr,33.359468,-111.911359,81,retain,Existing stop retained in reserve plan
+5165,KEEP,McClintock Dr & Guadalupe Rd,33.363325,-111.911417,81,retain,Existing stop retained in reserve plan
+5162,KEEP,McClintock Dr & Dava Dr,33.354074,-111.91134,81,retain,Existing stop retained in reserve plan
+5625,KEEP,Elliot Rd & McClintock Dr,33.349245,-111.911932,108,retain,Existing stop retained in reserve plan
+5630,KEEP,Elliot Rd & Willow Dr,33.349257,-111.915241,108,retain,Existing stop retained in reserve plan
+3533,KEEP,Rural Rd & Elliot Rd,33.34964,-111.928285,72,retain,Existing stop retained in reserve plan
+3552,KEEP,Rural Rd & Stephens Dr,33.354124,-111.92835,72,retain,Existing stop retained in reserve plan
+5623,KEEP,Elliot Rd & Lakeshore Dr,33.349296,-111.92006,108,retain,Existing stop retained in reserve plan
+5627,KEEP,Elliot Rd & Rita Ln,33.349295,-111.923749,108,retain,Existing stop retained in reserve plan
+3419,KEEP,McClintock Dr & Bell De Mar Dr,33.360106,-111.911056,81,retain,Existing stop retained in reserve plan
+382,KEEP,Guadalupe Rd & Hazelton Ln,33.36367,-111.906195,STRN,retain,Existing stop retained in reserve plan
+385,KEEP,Guadalupe Rd & McClintock Dr,33.363591,-111.910533,STRN,retain,Existing stop retained in reserve plan
+3416,KEEP,McClintock Dr & Anozira Pkwy,33.353958,-111.911016,81,retain,Existing stop retained in reserve plan
+3422,KEEP,McClintock Dr & Elliot Rd,33.349517,-111.91103,81,retain,Existing stop retained in reserve plan
+5621,KEEP,Elliot Rd & Shutterfly Wy,33.349346,-111.903251,108,retain,Existing stop retained in reserve plan
+5624,KEEP,Elliot Rd & Los Feliz Dr,33.34932,-111.907196,108,retain,Existing stop retained in reserve plan
+5626,KEEP,Elliot Rd & Price Rd,33.349524,-111.895368,108,retain,Existing stop retained in reserve plan
+5628,KEEP,Elliot Rd & River Pkwy,33.349394,-111.898266,108,retain,Existing stop retained in reserve plan
+322,KEEP,Elliot Rd & Rita Ln,33.349035,-111.923789,108,retain,Existing stop retained in reserve plan
+340,KEEP,Elliot Rd & Rural Rd,33.349033,-111.927668,108,retain,Existing stop retained in reserve plan
+3519,KEEP,Rural Rd & Vinedo Ln,33.346348,-111.928306,72,retain,Existing stop retained in reserve plan
+3531,KEEP,Rural Rd & Carver Rd,33.342255,-111.92829,72,retain,Existing stop retained in reserve plan
+3551,KEEP,Rural Rd & Secretariat Dr,33.343891,-111.928289,72,retain,Existing stop retained in reserve plan
+334,KEEP,Elliot Rd & Lakeshore Dr,33.349021,-111.919567,108,retain,Existing stop retained in reserve plan
+342,KEEP,Elliot Rd & Willow Dr,33.348998,-111.915389,108,retain,Existing stop retained in reserve plan
+343,KEEP,Elliot Rd & 1515 East,33.348941,-111.913403,108,retain,Existing stop retained in reserve plan
+3532,KEEP,Rural Rd & El Freda Dr,33.338503,-111.928252,72,retain,Existing stop retained in reserve plan
+3548,KEEP,Rural Rd & Warner Rd,33.335096,-111.928239,72,retain,Existing stop retained in reserve plan
+8988,KEEP,McClintock Dr & Elliot Rd,33.348295,-111.911403,81,retain,Existing stop retained in reserve plan
+8989,KEEP,McClintock Dr & Secretariat Dr,33.34425,-111.911309,81,retain,Existing stop retained in reserve plan
+8990,KEEP,McClintock Dr & Calle De Caballos,33.339318,-111.911287,81,retain,Existing stop retained in reserve plan
+1393,KEEP,Guadalupe Rd & Ash Av,33.363555,-111.940575,STRN,retain,Existing stop retained in reserve plan
+1394,KEEP,Guadalupe Rd & Kyrene Rd,33.363545,-111.945391,STRN,retain,Existing stop retained in reserve plan
+1395,KEEP,Guadalupe Rd & Maple Av,33.363557,-111.938072,STRN,retain,Existing stop retained in reserve plan
+2960,KEEP,Kyrene Rd & Elliot Rd,33.35012,-111.945587,66,retain,Existing stop retained in reserve plan
+3398,KEEP,Kyrene Rd & Bell De Mar Dr,33.358014,-111.945682,"62, 66",retain,Existing stop retained in reserve plan
+3400,KEEP,Kyrene Rd & Vaughn St,33.361025,-111.9457,"62, 66",retain,Existing stop retained in reserve plan
+3403,KEEP,Kyrene Rd & Grove Pkwy,33.355426,-111.945704,"62, 66, STRN",retain,Existing stop retained in reserve plan
+5265,KEEP,Rural Rd & Bell De Mar Dr,33.357462,-111.928683,72,retain,Existing stop retained in reserve plan
+5271,KEEP,Rural Rd & Divot Dr,33.355387,-111.928695,72,retain,Existing stop retained in reserve plan
+5276,KEEP,Rural Rd & Guadalupe Rd,33.363316,-111.92876,72,retain,Existing stop retained in reserve plan
+5285,KEEP,Rural Rd & Strahan Dr,33.360534,-111.928686,72,retain,Existing stop retained in reserve plan
+5294,KEEP,Rural Rd & Todd Dr,33.353098,-111.928675,72,retain,Existing stop retained in reserve plan
+5629,KEEP,Elliot Rd & Rural Rd,33.349323,-111.928887,108,retain,Existing stop retained in reserve plan
+5632,KEEP,Elliot Rd & College Av,33.349314,-111.933572,108,retain,Existing stop retained in reserve plan
+6548,KEEP,Elliot Rd & Kyrene Canal Path,33.349335,-111.939419,108,retain,Existing stop retained in reserve plan
+6571,KEEP,Elliot Rd & Mill Av,33.34931,-111.937404,108,retain,Existing stop retained in reserve plan
+323,KEEP,Elliot Rd & Shutterfly Wy,33.349069,-111.903073,108,retain,Existing stop retained in reserve plan
+337,KEEP,Elliot Rd & Los Feliz Dr,33.349031,-111.906464,108,retain,Existing stop retained in reserve plan
+338,KEEP,Elliot Rd & McClintock Dr,33.348965,-111.910696,108,retain,Existing stop retained in reserve plan
+345,KEEP,Elliot Rd & River Pkwy,33.349112,-111.898589,108,retain,Existing stop retained in reserve plan
+5255,KEEP,River Pkwy & Technology Cir,33.345115,-111.897417,108,retain,Existing stop retained in reserve plan
+6167,KEEP,Warner Rd & Fairfield Dr,33.334834,-111.901102,81,retain,Existing stop retained in reserve plan
+6173,KEEP,Warner Rd & Los Feliz Dr,33.334779,-111.906922,81,retain,Existing stop retained in reserve plan
+7735,KEEP,Warner Rd & Kenwood Ln,33.334805,-111.903785,81,retain,Existing stop retained in reserve plan
+8985,KEEP,McClintock Dr & Warner Rd,33.335116,-111.91102,81,retain,Existing stop retained in reserve plan
+8986,KEEP,McClintock Dr & Calle De Caballos,33.339799,-111.911026,81,retain,Existing stop retained in reserve plan
+8987,KEEP,McClintock Dr & Secretariat Dr,33.344868,-111.911028,81,retain,Existing stop retained in reserve plan
+9345,KEEP,Centennial Cir & River Pkwy,33.339849,-111.899131,81,retain,Existing stop retained in reserve plan
+329,KEEP,Elliot Rd & College Av,33.349061,-111.933511,108,retain,Existing stop retained in reserve plan
+339,KEEP,Elliot Rd & Mill Av,33.349039,-111.936776,108,retain,Existing stop retained in reserve plan
+5269,KEEP,Rural Rd & Carver Rd,33.341626,-111.92861,72,retain,Existing stop retained in reserve plan
+5272,KEEP,Rural Rd & El Freda Dr,33.338067,-111.92856,72,retain,Existing stop retained in reserve plan
+5273,KEEP,Rural Rd & Elliot Rd,33.348702,-111.928694,72,retain,Existing stop retained in reserve plan
+5283,KEEP,Rural Rd & Secretariat Dr,33.344003,-111.9286,72,retain,Existing stop retained in reserve plan
+5289,KEEP,Rural Rd & Vinedo Ln,33.345954,-111.928632,72,retain,Existing stop retained in reserve plan
+1263,KEEP,Elliot Rd & Roosevelt St,33.349035,-111.949475,108,retain,Existing stop retained in reserve plan
+1275,KEEP,Elliot Rd & Hardy Dr,33.348963,-111.953708,108,retain,Existing stop retained in reserve plan
+1280,KEEP,Elliot Rd & Priest Dr,33.348941,-111.962534,"108, 522, 56",retain,Existing stop retained in reserve plan
+1281,KEEP,Elliot Rd & Beck Av,33.348994,-111.957863,108,retain,Existing stop retained in reserve plan
+30597,KEEP,Emerald Dr & Jewel St,33.336824,-111.968314,62,retain,Existing stop retained in reserve plan
+3373,KEEP,Hardy Dr & Auto Dr,33.343953,-111.954307,62,retain,Existing stop retained in reserve plan
+3388,KEEP,Hardy Dr & Warner Rd,33.334922,-111.954211,62,retain,Existing stop retained in reserve plan
+3390,KEEP,Hardy Dr & 7805 South,33.346307,-111.954351,62,retain,Existing stop retained in reserve plan
+3392,KEEP,Hardy Dr & 8320 South,33.339084,-111.954255,62,retain,Existing stop retained in reserve plan
+5119,KEEP,Hardy Dr & Elliot Rd,33.348673,-111.954602,62,retain,Existing stop retained in reserve plan
+5125,KEEP,Hardy Dr & Carver Rd,33.34205,-111.9545,62,retain,Existing stop retained in reserve plan
+5126,KEEP,Hardy Dr & 8320 South,33.338827,-111.954461,62,retain,Existing stop retained in reserve plan
+5127,KEEP,Hardy Dr & 7850 South,33.346108,-111.954538,62,retain,Existing stop retained in reserve plan
+5130,KEEP,Hardy Dr & Auto Dr,33.344083,-111.954542,62,retain,Existing stop retained in reserve plan
+5139,KEEP,Kyrene Rd & Calle Monte Vista,33.336474,-111.945788,66,retain,Existing stop retained in reserve plan
+5145,KEEP,Kyrene Rd & Palomino Dr,33.339099,-111.945835,66,retain,Existing stop retained in reserve plan
+5149,KEEP,Kyrene Rd & Pecan Pl,33.341361,-111.945867,66,retain,Existing stop retained in reserve plan
+5151,KEEP,Kyrene Rd & Verde St,33.345154,-111.945901,66,retain,Existing stop retained in reserve plan
+7154,KEEP,Warner Rd & Beck Av,33.33466,-111.958988,62,retain,Existing stop retained in reserve plan
+7158,KEEP,Warner Rd & Hardy Dr,33.334686,-111.954732,62,retain,Existing stop retained in reserve plan
+7656,KEEP,Kyrene Rd & Elliot Rd,33.348292,-111.945884,66,retain,Existing stop retained in reserve plan
+7725,KEEP,Hardy Dr & Carver Rd,33.342214,-111.954297,62,retain,Existing stop retained in reserve plan
+7986,KEEP,Ruby Dr & IKEA,33.339955,-111.969146,62,retain,Existing stop retained in reserve plan
+7993,KEEP,Priest Dr & Warner Rd,33.335112,-111.962925,"56, 62",retain,Existing stop retained in reserve plan
+7994,KEEP,Ruby Dr & Priest Dr,33.340261,-111.964248,62,retain,Existing stop retained in reserve plan
+9127,KEEP,Hardy Dr & Tempe Sports Complex,33.336632,-111.954243,"522, 62",retain,Existing stop retained in reserve plan
+9128,KEEP,Hardy Dr & Tempe Sports Complex,33.335807,-111.954443,"522, 62",retain,Existing stop retained in reserve plan
+9447,KEEP,Priest Dr & Ruby Dr,33.340888,-111.962933,56,retain,Existing stop retained in reserve plan
+9448,KEEP,Priest Dr & Auto Dr,33.345818,-111.962965,56,retain,Existing stop retained in reserve plan
+9449,KEEP,Priest Dr & Elliot Rd,33.348624,-111.963313,56,retain,Existing stop retained in reserve plan
+9450,KEEP,Priest Dr & Auto Dr,33.345145,-111.963295,56,retain,Existing stop retained in reserve plan
+9451,KEEP,Priest Dr & Ruby Dr,33.339674,-111.963355,56,retain,Existing stop retained in reserve plan
+9453,KEEP,Elliot Rd & Autoplex Lp,33.34894,-111.965279,108,retain,Existing stop retained in reserve plan
+2959,KEEP,Kyrene Rd & Palomino Dr,33.339313,-111.945571,66,retain,Existing stop retained in reserve plan
+330,KEEP,Elliot Rd & Kyrene Canal Path,33.349063,-111.93923,108,retain,Existing stop retained in reserve plan
+333,KEEP,Elliot Rd & Kyrene Rd,33.349012,-111.944965,108,retain,Existing stop retained in reserve plan
+3401,KEEP,Kyrene Rd & Calle Monte Vista,33.337038,-111.945541,66,retain,Existing stop retained in reserve plan
+3405,KEEP,Kyrene Rd & Pecan Pl,33.341693,-111.945578,66,retain,Existing stop retained in reserve plan
+3406,KEEP,Kyrene Rd & Verde Ln,33.344926,-111.945608,66,retain,Existing stop retained in reserve plan
+3407,KEEP,Kyrene Rd & Warner Rd,33.335075,-111.945467,66,retain,Existing stop retained in reserve plan
+40181,KEEP,Bell De Mar Dr & Kyrene Rd (Flag Zone),33.358146,-111.946185,STRN,retain,Existing stop retained in reserve plan
+6685,KEEP,Grove Pkwy & 600 West,33.354905,-111.952467,"62, STRN",retain,Existing stop retained in reserve plan
+9672,KEEP,Grove Pkwy & Kyrene Rd,33.354935,-111.948708,"62, STRN",retain,Existing stop retained in reserve plan
+3490,KEEP,Priest Dr & Bell De Mar Dr,33.357644,-111.963008,56,retain,Existing stop retained in reserve plan
+3491,KEEP,Priest Dr & Drake Dr,33.355568,-111.962959,56,retain,Existing stop retained in reserve plan
+3493,KEEP,Priest Dr & Todd Dr,33.352671,-111.962998,56,retain,Existing stop retained in reserve plan
+4946,KEEP,Priest Dr & Carmen St,33.359784,-111.963307,56,retain,Existing stop retained in reserve plan
+5239,KEEP,Priest Dr & Bell De Mar Dr,33.357773,-111.963296,56,retain,Existing stop retained in reserve plan
+5242,KEEP,Priest Dr & Drake Dr,33.355341,-111.963271,56,retain,Existing stop retained in reserve plan
+5244,KEEP,Priest Dr & Grove Pkwy,33.351177,-111.962928,56,retain,Existing stop retained in reserve plan
+5249,KEEP,Priest Dr & Todd Dr,33.352524,-111.963313,56,retain,Existing stop retained in reserve plan
+6566,KEEP,Elliot Rd & Harl Av,33.34924,-111.966469,108,retain,Existing stop retained in reserve plan
+6568,KEEP,Elliot Rd & Priest Dr,33.349259,-111.963922,"108, 522, 56",retain,Existing stop retained in reserve plan
+40159,KEEP,Bell De Mar Dr & Kyrene Rd (Flag Zone),33.358307,-111.94627,STRN,retain,Existing stop retained in reserve plan
+40160,KEEP,Roosevelt St & Vaughn St (Flag Zone),33.360946,-111.949301,STRN,retain,Existing stop retained in reserve plan
+40179,KEEP,Roosevelt St & Woodman Dr (Flag Zone),33.362811,-111.949458,STRN,retain,Existing stop retained in reserve plan
+40180,KEEP,Roosevelt St & Vaughn St (Flag Zone),33.360763,-111.949437,STRN,retain,Existing stop retained in reserve plan
+5143,KEEP,Kyrene Rd & Guadalupe Rd,33.363298,-111.946039,"62, 66",retain,Existing stop retained in reserve plan
+5146,KEEP,Kyrene Rd & Vaughn St,33.360848,-111.945997,"62, 66",retain,Existing stop retained in reserve plan
+6692,KEEP,Guadalupe Rd & Hardy Dr,33.363558,-111.954191,62,retain,Existing stop retained in reserve plan
+7659,KEEP,Kyrene Rd & Bell De Mar Dr,33.358573,-111.945997,"62, 66",retain,Existing stop retained in reserve plan
+7723,KEEP,Guadalupe Rd & Roosevelt St,33.363554,-111.949711,62,retain,Existing stop retained in reserve plan
+1387,KEEP,Grove Pkwy & Hardy Dr,33.354681,-111.953862,"62, STRN",retain,Existing stop retained in reserve plan
+1388,KEEP,Grove Pkwy & 701 West,33.354693,-111.948265,"62, STRN",retain,Existing stop retained in reserve plan
+3382,KEEP,Hardy Dr & Elliot Rd,33.349524,-111.954343,62,retain,Existing stop retained in reserve plan
+3394,KEEP,Hardy Dr & Chilton Av,33.351451,-111.954369,62,retain,Existing stop retained in reserve plan
+5141,KEEP,Kyrene Rd & Grove Pkwy,33.354464,-111.945991,66,retain,Existing stop retained in reserve plan
+6567,KEEP,Elliot Rd & Kyrene Rd,33.349371,-111.946457,"108, 66",retain,Existing stop retained in reserve plan
+6569,KEEP,Elliot Rd & Roosevelt St,33.349305,-111.95085,108,retain,Existing stop retained in reserve plan
+7655,KEEP,Kyrene Rd & 7400 South,33.350604,-111.945924,66,retain,Existing stop retained in reserve plan
+3505,KEEP,Priest Dr & Elliot Rd,33.349532,-111.962917,"108, 56, STRN",retain,Existing stop retained in reserve plan
+5118,KEEP,Hardy Dr & Chilton Dr,33.3515,-111.954575,"62, STRN",retain,Existing stop retained in reserve plan
+5121,KEEP,Hardy Dr & Grove Pkwy,33.354484,-111.954598,"62, STRN",retain,Existing stop retained in reserve plan
+6565,KEEP,Elliot Rd & Hardy Dr,33.349297,-111.955018,"108, STRN",retain,Existing stop retained in reserve plan
+6570,KEEP,Elliot Rd & Beck Av,33.349286,-111.958891,"108, STRN",retain,Existing stop retained in reserve plan
+5237,KEEP,Priest Dr & Baseline Rd,33.377245,-111.963307,56,retain,Existing stop retained in reserve plan
+1020,KEEP,Baseline Rd & Priest Dr,33.378057,-111.962472,77,retain,Existing stop retained in reserve plan
+6699,KEEP,Guadalupe Rd & Hardy Dr,33.363781,-111.954078,"62, 62s",retain,Existing stop retained in reserve plan
+7722,KEEP,Hardy Dr & Ladonna Dr,33.367677,-111.954676,62,retain,Existing stop retained in reserve plan
+8046,KEEP,Baseline Rd & Darrow Dr,33.378125,-111.960684,77,retain,Existing stop retained in reserve plan
+5137,KEEP,Kyrene Rd & Baseline Rd,33.377672,-111.946148,66,retain,Existing stop retained in reserve plan
+5150,KEEP,Kyrene Rd & Oxford Dr,33.373737,-111.946086,66,retain,Existing stop retained in reserve plan
+67,KEEP,Baseline Rd & Hardy Dr,33.378052,-111.952163,77,retain,Existing stop retained in reserve plan
+7680,KEEP,Baseline Rd & 647 West,33.378063,-111.948987,77,retain,Existing stop retained in reserve plan
+1007,KEEP,Baseline Rd & Terry Ln,33.378079,-111.955421,77,retain,Existing stop retained in reserve plan
+1013,KEEP,Baseline Rd & Beck Av,33.378097,-111.958156,77,retain,Existing stop retained in reserve plan
+5116,KEEP,Hardy Dr & Baseline Rd,33.37788,-111.952617,62,retain,Existing stop retained in reserve plan
+5129,KEEP,Hardy Dr & Oxford Dr,33.373815,-111.954535,62,retain,Existing stop retained in reserve plan
+5134,KEEP,Hardy Dr & Cornell Dr,33.371037,-111.954642,62,retain,Existing stop retained in reserve plan
+7721,KEEP,Hardy Dr & McKemy St,33.375592,-111.953043,62,retain,Existing stop retained in reserve plan
+3375,KEEP,Hardy Dr & Oxford Dr,33.373196,-111.954464,"62, 62s",retain,Existing stop retained in reserve plan
+5140,KEEP,Kyrene Rd & Cornell Dr,33.371417,-111.946068,66,retain,Existing stop retained in reserve plan
+5144,KEEP,Kyrene Rd & La Donna Dr,33.367797,-111.94603,66,retain,Existing stop retained in reserve plan
+6693,KEEP,Guadalupe Rd & Kyrene Rd,33.363793,-111.946232,"62, 62s, STRN",retain,Existing stop retained in reserve plan
+6698,KEEP,Guadalupe Rd & Roosevelt St,33.363797,-111.950037,"62, 62s",retain,Existing stop retained in reserve plan
+7726,KEEP,Hardy Dr & Julie Dr,33.367681,-111.954471,"62, 62s",retain,Existing stop retained in reserve plan
+7727,KEEP,Hardy Dr & Cornell Dr,33.371101,-111.954456,"62, 62s",retain,Existing stop retained in reserve plan
+7728,KEEP,Hardy Dr & McKemy St,33.375377,-111.952961,"62, 62s",retain,Existing stop retained in reserve plan
+1845,KEEP,Washington St & 56th St,33.445022,-111.960418,1,retain,Existing stop retained in reserve plan
+3033,KEEP,Priest Dr & Washington St,33.442861,-111.955814,"1, 56",retain,Existing stop retained in reserve plan
+40257,KEEP,Mckellips Rd & College Av (Flag Zone),33.450988,-111.93457,EART,retain,Existing stop retained in reserve plan
+40258,KEEP,Mckellips Rd & McAllister Av (Flag Zone),33.451072,-111.93092,EART,retain,Existing stop retained in reserve plan
+40260,KEEP,Weber Dr & College Av (Flag Zone),33.442657,-111.931265,EART,retain,Existing stop retained in reserve plan
+4726,KEEP,Priest Dr & Center Pkwy,33.444219,-111.955212,56,retain,Existing stop retained in reserve plan
+4729,KEEP,Priest Dr & Washington St,33.442329,-111.957457,"1, 56",retain,Existing stop retained in reserve plan
+7170,KEEP,Washington St & Desert Dr,33.445097,-111.959284,1,retain,Existing stop retained in reserve plan
+7172,KEEP,Washington St & Priest Dr,33.443078,-111.956688,1,retain,Existing stop retained in reserve plan
+9008,KEEP,Center Pkwy/Washington,33.438047,-111.946605,A,retain,Existing stop retained in reserve plan
+9020,KEEP,Priest Dr/Washington St,33.442008,-111.956107,A,retain,Existing stop retained in reserve plan
+9036,KEEP,Center Pkwy/Washington,33.438047,-111.946605,A,retain,Existing stop retained in reserve plan
+9047,KEEP,Priest Dr/Washington St,33.442008,-111.956107,A,retain,Existing stop retained in reserve plan
+9559,KEEP,Priest Dr & Center Pkwy,33.445055,-111.954678,56,retain,Existing stop retained in reserve plan
+2849,KEEP,College Av & Curry Rd,33.440932,-111.930706,EART,retain,Existing stop retained in reserve plan
+313,KEEP,Curry Rd & College Av,33.440098,-111.930402,EART,retain,Existing stop retained in reserve plan
+40244,KEEP,Weber Dr & College Av (Flag Zone),33.442649,-111.930927,EART,retain,Existing stop retained in reserve plan
+40259,KEEP,Weber Dr & Scottsdale Rd (Flag Zone),33.444037,-111.926932,EART,retain,Existing stop retained in reserve plan
+4733,KEEP,Rural Rd & Gilbert Dr,33.438082,-111.926456,"72, EART",retain,Existing stop retained in reserve plan
+4749,KEEP,Scottsdale Rd & Cavalier Dr,33.44866,-111.926628,"72, EART",retain,Existing stop retained in reserve plan
+4770,KEEP,Scottsdale Rd & McKellips Rd,33.450906,-111.926638,"72, EART",retain,Existing stop retained in reserve plan
+4790,KEEP,Scottsdale Rd & Curry Rd,33.439966,-111.926504,"72, EART",retain,Existing stop retained in reserve plan
+5604,KEEP,Curry Rd & Scottsdale Rd,33.440416,-111.926832,EART,retain,Existing stop retained in reserve plan
+7712,KEEP,Scottsdale Rd & Hancock Dr,33.44635,-111.926618,"72, EART",retain,Existing stop retained in reserve plan
+7713,KEEP,Scottsdale Rd & Weber Dr,33.443227,-111.926568,72,retain,Existing stop retained in reserve plan
+30574,KEEP,Rio Salado Pkwy & 2325 East,33.429177,-111.888853,48,retain,Existing stop retained in reserve plan
+30575,KEEP,Rio Salado Pkwy & 2401 East,33.429186,-111.886967,48,retain,Existing stop retained in reserve plan
+1837,KEEP,Warner Rd & Beck Av,33.334412,-111.957966,62,retain,Existing stop retained in reserve plan
+1840,KEEP,Warner Rd & Harl Av,33.334359,-111.965884,62,retain,Existing stop retained in reserve plan
+1844,KEEP,Warner Rd & Priest Dr,33.33439,-111.962411,62,retain,Existing stop retained in reserve plan
+30582,KEEP,Priest Dr & Caroline Ln,33.329691,-111.963258,56,retain,Existing stop retained in reserve plan
+5147,KEEP,Kyrene Rd & Warner Rd,33.334153,-111.945809,66,retain,Existing stop retained in reserve plan
+8623,KEEP,Kyrene Rd & La Vieve Ln,33.331767,-111.945547,66,retain,Existing stop retained in reserve plan
+8624,KEEP,Kyrene Rd & Knox Rd,33.328344,-111.945503,66,retain,Existing stop retained in reserve plan
+8626,KEEP,Kyrene Rd & 8800 South,33.333022,-111.945472,66,retain,Existing stop retained in reserve plan
+8629,KEEP,Kyrene Rd & Knox Rd,33.328477,-111.945765,66,retain,Existing stop retained in reserve plan
+8630,KEEP,Kyrene Rd & La Vieve Ln,33.331137,-111.9458,66,retain,Existing stop retained in reserve plan
+9444,KEEP,Priest Dr & Ray Rd,33.320681,-111.962962,56,retain,Existing stop retained in reserve plan
+9445,KEEP,Priest Dr & Knox Rd,33.327024,-111.96297,56,retain,Existing stop retained in reserve plan
+9446,KEEP,Priest Dr & Greentree Dr,33.331836,-111.962975,56,retain,Existing stop retained in reserve plan
+9452,KEEP,Priest Dr & Warner Rd,33.334126,-111.963296,56,retain,Existing stop retained in reserve plan
+9462,KEEP,Priest Dr & Orchid Ln,33.323267,-111.963258,56,retain,Existing stop retained in reserve plan
+9463,KEEP,Priest Dr & Stacey Ln,33.323788,-111.962967,56,retain,Existing stop retained in reserve plan
+30096,KEEP,Ray Rd & Rural Rd,33.32017,-111.92885,140,retain,Existing stop retained in reserve plan
+5259,KEEP,Rural Rd & La Vieve Ln,33.331137,-111.928499,72,retain,Existing stop retained in reserve plan
+5262,KEEP,Rural Rd & Alexander Bl,33.323482,-111.928381,72,retain,Existing stop retained in reserve plan
+5290,KEEP,Rural Rd & Warner Rd,33.33432,-111.928594,72,retain,Existing stop retained in reserve plan
+5293,KEEP,Rural Rd & Knox Rd,33.327606,-111.928451,72,retain,Existing stop retained in reserve plan
+8625,KEEP,Kyrene Rd & Warner Ranch Rd,33.32523,-111.94543,66,retain,Existing stop retained in reserve plan
+3524,KEEP,Rural Rd & Alexander Bl,33.324065,-111.928059,72,retain,Existing stop retained in reserve plan
+3537,KEEP,Rural Rd & Knox Rd,33.327774,-111.928128,72,retain,Existing stop retained in reserve plan
+3539,KEEP,Rural Rd & La Vieve Ln,33.331185,-111.928218,72,retain,Existing stop retained in reserve plan
+8631,KEEP,McClintock Dr & Jeanine Dr,33.328583,-111.91126,81,retain,Existing stop retained in reserve plan
+8632,KEEP,McClintock Dr & La Vieve Ln,33.331212,-111.911269,81,retain,Existing stop retained in reserve plan
+8633,KEEP,McClintock Dr & Warner Rd,33.333737,-111.911279,81,retain,Existing stop retained in reserve plan
+8627,KEEP,McClintock Dr & La Vieve Ln,33.33194,-111.911039,81,retain,Existing stop retained in reserve plan
+8628,KEEP,McClintock Dr & Jeanine Dr,33.328607,-111.911048,81,retain,Existing stop retained in reserve plan
+940,KEEP,Warner Rd & Fairfield Dr,33.334621,-111.900192,81,retain,Existing stop retained in reserve plan
+945,KEEP,Warner Rd & Los Feliz Dr,33.334586,-111.905918,81,retain,Existing stop retained in reserve plan
+946,KEEP,Warner Rd & McClintock Dr,33.334515,-111.910628,81,retain,Existing stop retained in reserve plan
+951,KEEP,Warner Rd & Kenwood Ln,33.334623,-111.903227,81,retain,Existing stop retained in reserve plan
+30014,KEEP,Priest Dr & Lisa Ln,33.325544,-111.963282,56,retain,Existing stop retained in reserve plan
+30082,KEEP,Ray Rd & Beck Av,33.3201,-111.9591,140,retain,Existing stop retained in reserve plan
+30094,KEEP,Ray Rd & Ponderosa Av,33.320122,-111.933074,140,retain,Existing stop retained in reserve plan
+X01-0,ADD,South McClintock Drive / East Diamond Drive,33.3567729,-111.9110776,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X01-1,ADD,South McClintock Drive / East Diamond Drive,33.357257,-111.9113826,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X02-0,ADD,South McClintock Drive / East Citation Lane,33.342707,-111.9110464,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X02-1,ADD,South McClintock Drive / East Citation Lane,33.3423712,-111.9113329,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X03-0,ADD,South McClintock Drive / East Julie Drive,33.3679812,-111.911142,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X03-1,ADD,South McClintock Drive / East Julie Drive,33.3672893,-111.9114213,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X08-0,ADD,South Rural Road / East Lemon Street,33.4171272,-111.9261516,72,proposed_field_verification_required,Proposed boarding position in reserve plan
+X12-1,ADD,South McClintock Drive / East Louis Way,33.3464052,-111.9113406,81,proposed_field_verification_required,Proposed boarding position in reserve plan
+X17-0,ADD,West 2nd Street / South Hardy Drive,33.4277127,-111.952222,62,proposed_field_verification_required,Proposed boarding position in reserve plan
