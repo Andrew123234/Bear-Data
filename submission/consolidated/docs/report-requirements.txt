@@ -1,0 +1,9 @@
+numpy==1.26.4
+pandas==2.3.3
+scipy==1.13.1
+matplotlib==3.9.2
+nbconvert==7.16.4
+mistune==3.0.2
+ipykernel==6.28.0
+ipython<9
+matplotlib-inline<0.2

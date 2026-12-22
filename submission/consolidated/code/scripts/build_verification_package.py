@@ -26,6 +26,14 @@ OUT = ROOT / "submission_packages"
 # demos, archives, raw data, virtual environments and notebook checkpoints are
 # intentionally excluded.
 FILES = [
+    "submission/Bear Data README.md",
+    "submission/report-requirements.txt",
+    "outputs/bus_stop_decisions_enriched.csv",
+    "outputs/optimization/congestion_aware/consolidation_field_review.csv",
+    "outputs/optimization/wider_impact/blocks.csv",
+    "outputs/optimization/wider_impact/stops.csv",
+    "outputs/optimization/wider_impact/map.html",
+    "outputs/optimization/final_plan/final_implementation_summary.html",
     "README.md",
     "submission/requirements.txt",
     "submission/REPRODUCIBILITY.md",
@@ -64,6 +72,7 @@ FILES = [
     "outputs/optimization/expanded_50/locations.csv",
     "outputs/optimization/expanded_50/decisions.csv",
     "outputs/optimization/expanded_50/comparison.png",
+    "outputs/optimization/expanded_50/map.html",
     "outputs/optimization/expanded_50/sites.geojson",
     "outputs/optimization/final_comparison/README.md",
     "outputs/optimization/final_comparison/scenario_comparison.csv",

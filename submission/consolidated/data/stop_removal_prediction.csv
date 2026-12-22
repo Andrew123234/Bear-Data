@@ -1,2 +1,2 @@
 predicted_action,stop_id,nearby_streets,compatible_alternative_stop_id,explanation,removal_status
-retain_pending_field_review,5113,Hardy Dr & 23rd St,5117.0,Possible consolidation/relocation only: 0.85 recent weekday boardings and a compatible alternative 391 m away.,"Retain unless ADA, access, safety, demand, transfer and operations checks all pass"
+retain_pending_field_review,5113,Hardy Dr & 23rd St,5117.0,Potential dwell savings unquantified. Retain pending review of 0.85 recent weekday boardings and a compatible alternative 391 m away.,"Retain unless ADA, access, safety, demand, transfer and operations checks all pass"
