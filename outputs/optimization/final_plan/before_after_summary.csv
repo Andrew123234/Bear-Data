@@ -1,0 +1,6 @@
+metric,unit,before,after,change,scope,interpretation
+Residents with a stop within 400 m,residents,90738.0,91222.0,484.0,All modeled Tempe Census-block representative points,"Total modeled bus access, not actual ridership."
+Share of residents with a stop within 400 m,percent,50.24614174885235,50.514156611494734,0.2680148626423829,All modeled Tempe Census-block representative points,Percentage-point change in modeled access.
+Average scheduled wait,minutes,14.088905662611372,8.292969836900216,-5.795935825711156,"11,261 residents near the two modeled frequency improvements",Scheduled-wait estimate; not observed rider waiting time.
+Additional weekday bus operating time,bus-minutes per weekday,0.0,399.4,399.4,Recommended reserve plan: 9 added stops and 9 added trips,Incremental service time; citywide passenger time onboard is not modeled.
+Residents with any modeled benefit,residents,0.0,14201.0,14201.0,"Deduplicated union of qualifying first-access, walk, and wait benefits","Potential reach, not predicted riders or car trips removed."

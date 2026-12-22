@@ -401,8 +401,11 @@ def evaluate():
                 )
             )
     curves = []
+    # Evaluate every cap from zero through the full 50-site candidate library.
+    # Some consecutive caps produce the same portfolio because paired stops must
+    # be added together; retaining those rows makes the plateau explicit.
     for label, settings in [("30_min", alt), ("access_only", wide)]:
-        for cap in [0, 2, 4, 6, 8, 10, 12, 20, 30, 40, 50]:
+        for cap in range(51):
             solution, status = solve_equity(p, settings, cap)
             curves.append(
                 dict(
@@ -449,6 +452,14 @@ def evaluate():
     tables["shortlist"] = c.join(sites[list(plans) + ["reason"]])
     for key, table in tables.items():
         table.to_csv(OUT / (key + ".csv"))
+    # Build the accompanying reliability and consolidation screen from this
+    # freshly written 50-site shortlist. These are field-review outputs, not
+    # additional solver decisions or automatic closures.
+    from consolidation_screen import run as consolidation_screen
+    from congestion_aware_interventions import run as congestion_interventions
+
+    consolidation_screen()
+    congestion_interventions()
     return tables
 
 

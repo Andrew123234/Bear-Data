@@ -3,6 +3,9 @@
 /data/
 /.venv/
 
+# Locally generated verification archives; rebuild from the tracked package script.
+/submission_packages/
+
 # Python / Jupyter
 __pycache__/
 .ipynb_checkpoints/

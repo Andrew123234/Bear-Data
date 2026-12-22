@@ -1,0 +1,32 @@
+{
+  "random_seed": 20261217,
+  "candidate_draws": 10000,
+  "screened_candidates": 100,
+  "perturbations_per_candidate": 10,
+  "perturbation_magnitudes": [
+    0.02,
+    0.05
+  ],
+  "dirichlet_concentration": 80,
+  "ahp_judgments": {
+    "equity_access": [
+      [1, 1.25, 2.0833333333, 2.5, 1.6666666667, 3.125, 6.25, 8.3333333333, 8.3333333333],
+      [0.8, 1, 1.6666666667, 2, 1.3333333333, 2.5, 5, 6.6666666667, 6.6666666667],
+      [0.48, 0.6, 1, 1.2, 0.8, 1.5, 3, 4, 4],
+      [0.4, 0.5, 0.8333333333, 1, 0.6666666667, 1.25, 2.5, 3.3333333333, 3.3333333333],
+      [0.6, 0.75, 1.25, 1.5, 1, 1.875, 3.75, 5, 5],
+      [0.32, 0.4, 0.6666666667, 0.8, 0.5333333333, 1, 2, 2.6666666667, 2.6666666667],
+      [0.16, 0.2, 0.3333333333, 0.4, 0.2666666667, 0.5, 1, 1.3333333333, 1.3333333333],
+      [0.12, 0.15, 0.25, 0.3, 0.2, 0.375, 0.75, 1, 1],
+      [0.12, 0.15, 0.25, 0.3, 0.2, 0.375, 0.75, 1, 1]
+    ],
+    "congestion_reliability": [[1, 1.1666666667, 1.75, 2.3333333333], [0.8571428571, 1, 1.5, 2], [0.5714285714, 0.6666666667, 1, 1.3333333333], [0.4285714286, 0.5, 0.75, 1]],
+    "ridership_impact": [[1, 4, 1.6, 2.6666666667, 4], [0.25, 1, 0.4, 0.6666666667, 1], [0.625, 2.5, 1, 1.6666666667, 2.5], [0.375, 1.5, 0.6, 1, 1.5], [0.25, 1, 0.4, 0.6666666667, 1]],
+    "placement_efficiency": [[1, 1, 1.25, 1.6666666667, 2.5, 5], [1, 1, 1.25, 1.6666666667, 2.5, 5], [0.8, 0.8, 1, 1.3333333333, 2, 4], [0.6, 0.6, 0.75, 1, 1.5, 3], [0.4, 0.4, 0.5, 0.6666666667, 1, 2], [0.2, 0.2, 0.25, 0.3333333333, 0.5, 1]],
+    "overall": [[1, 1, 1.2, 2], [1, 1, 1.2, 2], [0.8333333333, 0.8333333333, 1, 1.6666666667], [0.5, 0.5, 0.6, 1]]
+  },
+  "policy_constraints": {
+    "overall": {"equity_access": {"min": 0.25, "max": 0.35}, "congestion_reliability": {"min": 0.25, "max": 0.35}, "ridership_impact": {"min": 0.2, "max": 0.3}, "placement_efficiency": {"min": 0.1, "max": 0.2}}
+  },
+  "selection_criteria": "Approved priorities are encoded in reciprocal AHP comparisons. Require AHP consistency ratio <= 0.10; feasible nonnegative weights summing to one; and stability review. High scores mean priority for improvement or potential new-stop-location review. The top 20% is the high-priority review group. Low ridership triggers service improvement or relocation review, never automatic removal."
+}

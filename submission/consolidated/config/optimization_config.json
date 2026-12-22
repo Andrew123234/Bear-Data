@@ -1,0 +1,96 @@
+{
+  "seed": 20261218,
+  "draws": 1000,
+  "caps": [
+    0,
+    10,
+    20,
+    30,
+    40,
+    50
+  ],
+  "project_limit": 50,
+  "route_cap": 8,
+  "tau": 35,
+  "walk_m": 1609.344,
+  "weights": {
+    "E": 1,
+    "C": 1,
+    "R": 1,
+    "P": 1
+  },
+  "scales": {
+    "E": 1,
+    "C": 60,
+    "R": 1,
+    "P": 1
+  },
+  "units": {
+    "E": "dependent demand points gaining coverage",
+    "C": "peak weekday bus seconds saved",
+    "R": "weekday boardings spared displacement relative to unchanged",
+    "P": "redundant sites resolved"
+  },
+  "minimum_totals": {
+    "E": 0,
+    "C": 0,
+    "R": 0,
+    "P": 0
+  },
+  "seconds_per_peak_trip": [
+    -3,
+    2,
+    5
+  ],
+  "shock_shares": [
+    0.4,
+    0.4,
+    0.2
+  ],
+  "provenance": "Hypothetical boarding-process pilot. Negative / nominal / optimistic seconds per scheduled peak trip, including non-stops in the average. No dwell observations. Equal scenario chances, shared city, road and local shocks. No measured effects.",
+  "policy": "Exploratory project count, route concentration cap and mean rank SD in places. One mile is the prior planning assumption, not a validated standard. Protect upper-third equity and flagged stops. Equal points per scale are illustrative only; only time varies in the demo.",
+  "sources": [
+    "weight_revision/v2/final_weights.json",
+    "stop_master_demographics.csv",
+    "segment_master.csv",
+    "weight_revision/v2/stop_sensitivity_metrics.csv",
+    "weight_revision/v2/bus_stop_overall_scores_final.csv",
+    "../README.md"
+  ],
+  "equity": {
+    "walk_m": 400,
+    "transfer_m": 400,
+    "spacing_m": 200,
+    "max_gap_m": 800,
+    "max_loss": 0,
+    "max_seconds": 0,
+    "tolerance": 1e-07,
+    "max_disparity": null,
+    "stress_fraction": 0.2,
+    "need_weights": [
+      0.5,
+      0.5
+    ],
+    "disparity_test": 0.1
+  },
+  "mapped": {
+    "seconds_per_scheduled_trip": 10,
+    "alternative_seconds": 1800,
+    "hold_pairs": [
+      1
+    ],
+    "caps": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      20,
+      30,
+      40,
+      50
+    ],
+    "status": "Exploratory time allowance only. No verified removal or field clearance."
+  }
+}

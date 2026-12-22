@@ -1,0 +1,13 @@
+predicted_action,site,group,route,nearby_streets,direction_id,lat,lon,new_residents_group,closer_group,explanation
+proposed_add,X01-0,1,81,South McClintock Drive / East Diamond Drive,0,33.3567729,-111.9110776,213,245,New screened boarding position; group provides 213 residents with first-time access and/or a shorter walk.
+proposed_add,X01-1,1,81,South McClintock Drive / East Diamond Drive,1,33.357257,-111.9113826,213,245,New screened boarding position; group provides 213 residents with first-time access and/or a shorter walk.
+proposed_add,X02-0,2,81,South McClintock Drive / East Citation Lane,0,33.342707,-111.9110464,166,166,New screened boarding position; group provides 166 residents with first-time access and/or a shorter walk.
+proposed_add,X02-1,2,81,South McClintock Drive / East Citation Lane,1,33.3423712,-111.9113329,166,166,New screened boarding position; group provides 166 residents with first-time access and/or a shorter walk.
+proposed_add,X03-0,3,81,South McClintock Drive / East Julie Drive,0,33.3679812,-111.911142,105,368,New screened boarding position; group provides 105 residents with first-time access and/or a shorter walk.
+proposed_add,X03-1,3,81,South McClintock Drive / East Julie Drive,1,33.3672893,-111.9114213,105,368,New screened boarding position; group provides 105 residents with first-time access and/or a shorter walk.
+proposed_add,X04-0,4,66,South Mill Avenue / West Hu Esta Drive,0,33.4048996,-111.9396669,40,496,New screened boarding position; group provides 40 residents with first-time access and/or a shorter walk.
+proposed_add,X04-1,4,66,South Mill Avenue / West Hu Esta Drive,1,33.4049213,-111.9398938,40,496,New screened boarding position; group provides 40 residents with first-time access and/or a shorter walk.
+proposed_add,X05-0,5,108,West Elliot Road / South Dateland Drive,0,33.3490581,-111.9424316,34,34,New screened boarding position; group provides 34 residents with first-time access and/or a shorter walk.
+proposed_add,X05-1,5,108,West Elliot Road / South Dateland Drive,1,33.3493371,-111.942718,34,34,New screened boarding position; group provides 34 residents with first-time access and/or a shorter walk.
+proposed_add,X06-0,6,48,South Pier Drive / East Rio Salado Parkway,0,33.4291714,-111.9185952,3,3,New screened boarding position; group provides 3 residents with first-time access and/or a shorter walk.
+proposed_add,X06-1,6,48,South Pier Drive / East Rio Salado Parkway,1,33.4293982,-111.9172139,3,3,New screened boarding position; group provides 3 residents with first-time access and/or a shorter walk.
