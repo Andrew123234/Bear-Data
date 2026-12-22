@@ -1,0 +1,305 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.95224,
+          33.386661
+        ]
+      },
+      "properties": {
+        "pair": 1,
+        "route": "62",
+        "direction_id": 0,
+        "shape_id": "620032",
+        "lat": 33.386661,
+        "lon": -111.95224,
+        "nearby_reference": "Hardy Dr & Manhatton Dr",
+        "shape_trips": 36,
+        "route_offset_m": 6.5,
+        "spacing_m": 276,
+        "between_sides_m": 100,
+        "pair_population": 404,
+        "incremental_pair_population": 278,
+        "blocks": 2,
+        "max_new_walk_m": 262.3,
+        "status": "Screened only. Field verification required",
+        "intersection": "Hardy & Riviera",
+        "review": "Hold for US 60 structure and curb review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.952384,
+          33.385938
+        ]
+      },
+      "properties": {
+        "pair": 1,
+        "route": "62",
+        "direction_id": 1,
+        "shape_id": "620033",
+        "lat": 33.385938,
+        "lon": -111.952384,
+        "nearby_reference": "Hardy Dr & Greenway Dr",
+        "shape_trips": 35,
+        "route_offset_m": 4.5,
+        "spacing_m": 203,
+        "between_sides_m": 100,
+        "pair_population": 404,
+        "incremental_pair_population": 278,
+        "blocks": 2,
+        "max_new_walk_m": 361.9,
+        "status": "Screened only. Field verification required",
+        "intersection": "Hardy & Riviera",
+        "review": "Hold for US 60 structure and curb review"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.911074,
+          33.357749
+        ]
+      },
+      "properties": {
+        "pair": 2,
+        "route": "81",
+        "direction_id": 0,
+        "shape_id": "810054",
+        "lat": 33.357749,
+        "lon": -111.911074,
+        "nearby_reference": "McClintock Dr & Bell De Mar Dr",
+        "shape_trips": 30,
+        "route_offset_m": 13.3,
+        "spacing_m": 262,
+        "between_sides_m": 160,
+        "pair_population": 416,
+        "incremental_pair_population": 213,
+        "blocks": 1,
+        "max_new_walk_m": 264.5,
+        "status": "Screened only. Field verification required",
+        "intersection": "McClintock & Diamond",
+        "review": "First field visit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.911368,
+          33.356993
+        ]
+      },
+      "properties": {
+        "pair": 2,
+        "route": "81",
+        "direction_id": 1,
+        "shape_id": "810058",
+        "lat": 33.356993,
+        "lon": -111.911368,
+        "nearby_reference": "McClintock Dr & Bell De Mar Dr",
+        "shape_trips": 28,
+        "route_offset_m": 14.9,
+        "spacing_m": 275,
+        "between_sides_m": 160,
+        "pair_population": 416,
+        "incremental_pair_population": 213,
+        "blocks": 1,
+        "max_new_walk_m": 236.9,
+        "status": "Screened only. Field verification required",
+        "intersection": "McClintock & Diamond",
+        "review": "First field visit"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.911043,
+          33.342992
+        ]
+      },
+      "properties": {
+        "pair": 3,
+        "route": "81",
+        "direction_id": 0,
+        "shape_id": "810054",
+        "lat": 33.342992,
+        "lon": -111.911043,
+        "nearby_reference": "McClintock Dr & Secretariat Dr",
+        "shape_trips": 30,
+        "route_offset_m": 13.0,
+        "spacing_m": 208,
+        "between_sides_m": 94,
+        "pair_population": 190,
+        "incremental_pair_population": 166,
+        "blocks": 2,
+        "max_new_walk_m": 385.7,
+        "status": "Screened only. Field verification required",
+        "intersection": "McClintock & Citation",
+        "review": "Check 82 m block connector"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.911333,
+          33.342371
+        ]
+      },
+      "properties": {
+        "pair": 3,
+        "route": "81",
+        "direction_id": 1,
+        "shape_id": "810058",
+        "lat": 33.342371,
+        "lon": -111.911333,
+        "nearby_reference": "McClintock Dr & Secretariat Dr",
+        "shape_trips": 28,
+        "route_offset_m": 17.1,
+        "spacing_m": 207,
+        "between_sides_m": 94,
+        "pair_population": 190,
+        "incremental_pair_population": 166,
+        "blocks": 2,
+        "max_new_walk_m": 379.9,
+        "status": "Screened only. Field verification required",
+        "intersection": "McClintock & Citation",
+        "review": "Check 82 m block connector"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.911142,
+          33.367981
+        ]
+      },
+      "properties": {
+        "pair": 4,
+        "route": "81",
+        "direction_id": 0,
+        "shape_id": "810054",
+        "lat": 33.367981,
+        "lon": -111.911142,
+        "nearby_reference": "McClintock Dr & Watson Dr",
+        "shape_trips": 30,
+        "route_offset_m": 13.3,
+        "spacing_m": 208,
+        "between_sides_m": 105,
+        "pair_population": 498,
+        "incremental_pair_population": 105,
+        "blocks": 2,
+        "max_new_walk_m": 244.9,
+        "status": "Screened only. Field verification required",
+        "intersection": "McClintock & Julie",
+        "review": "Check sensitivity to 400 m cutoff"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.911421,
+          33.367289
+        ]
+      },
+      "properties": {
+        "pair": 4,
+        "route": "81",
+        "direction_id": 1,
+        "shape_id": "810058",
+        "lat": 33.367289,
+        "lon": -111.911421,
+        "nearby_reference": "McClintock Dr & Watson Dr",
+        "shape_trips": 28,
+        "route_offset_m": 14.2,
+        "spacing_m": 211,
+        "between_sides_m": 105,
+        "pair_population": 498,
+        "incremental_pair_population": 105,
+        "blocks": 2,
+        "max_new_walk_m": 322.5,
+        "status": "Screened only. Field verification required",
+        "intersection": "McClintock & Julie",
+        "review": "Check sensitivity to 400 m cutoff"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.939675,
+          33.405511
+        ]
+      },
+      "properties": {
+        "pair": 5,
+        "route": "66",
+        "direction_id": 0,
+        "shape_id": "660055",
+        "lat": 33.405511,
+        "lon": -111.939675,
+        "nearby_reference": "Broadway Rd & Mill Av",
+        "shape_trips": 32,
+        "route_offset_m": 11.1,
+        "spacing_m": 264,
+        "between_sides_m": 199,
+        "pair_population": 542,
+        "incremental_pair_population": 40,
+        "blocks": 1,
+        "max_new_walk_m": 319.7,
+        "status": "Screened only. Field verification required",
+        "intersection": "Mill & Palmcroft",
+        "review": "Check 199 m crossing path"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -111.939889,
+          33.404712
+        ]
+      },
+      "properties": {
+        "pair": 5,
+        "route": "66",
+        "direction_id": 1,
+        "shape_id": "660063",
+        "lat": 33.404712,
+        "lon": -111.939889,
+        "nearby_reference": "Mill Av & Broadmor Dr",
+        "shape_trips": 30,
+        "route_offset_m": 9.6,
+        "spacing_m": 202,
+        "between_sides_m": 199,
+        "pair_population": 542,
+        "incremental_pair_population": 40,
+        "blocks": 1,
+        "max_new_walk_m": 386.3,
+        "status": "Screened only. Field verification required",
+        "intersection": "Mill & Palmcroft",
+        "review": "Check 199 m crossing path"
+      }
+    }
+  ]
+}
