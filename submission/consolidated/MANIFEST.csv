@@ -1,5 +1,4 @@
 path,bytes
-README.md,1134
 code/access_helpers.py,81
 code/access_map.py,16982
 code/compare_final_scenarios.py,3483
@@ -21,12 +20,12 @@ code/score_bus_stops.py,8167
 code/scripts/build_demographic_join.py,7683
 code/scripts/build_final_summary_notebook.py,9462
 code/scripts/build_notebook.py,93467
-code/scripts/build_verification_package.py,10093
+code/scripts/build_verification_package.py,9644
 code/scripts/create_data_dictionary.py,12128
 code/scripts/enrich_stop_decisions.py,3168
 code/scripts/generate_stop_decisions.py,2021
 code/scripts/run_report.py,2642
-code/scripts/stage_final_artifacts.py,11283
+code/scripts/stage_final_artifacts.py,8827
 code/sensitivity_analysis.py,36634
 code/simulation.py,2136
 code/wider_impact.py,13070
@@ -58,17 +57,8 @@ data/stop_addition_candidates.csv,15776
 data/stop_addition_interventions.csv,8613
 data/stop_priorities.csv,519873
 data/stop_removal_prediction.csv,376
-docs/Bear Data README.md,5829
-docs/access_map.md,5735
-docs/expanded_50.md,3443
-docs/final_plan.md,1132
-docs/final_results.md,2310
-docs/pipeline.md,8348
-docs/project.md,6307
 docs/report-requirements.txt,143
-docs/reproducibility.md,1693
 docs/requirements.txt,332
-docs/wider_impact.md,4806
 final_implementation/comparison.png,273978
 final_implementation/final_implementation_summary.html,5532811
 final_implementation/map.html,747498
@@ -80,23 +70,19 @@ final_implementation/stop_addition_interventions.geojson,25388
 final_implementation/targets.png,113100
 final_implementation/tempe_access.html,1895276
 final_implementation/tempe_access.png,415170
-layout.json,10113
+layout.json,9213
 notebooks/final_implementation_summary.ipynb,5962326
 notebooks/optimization_evaluation.ipynb,1722964
 notebooks/optimization_results.ipynb,1211821
 notebooks/tempe_bus_stops_eda.ipynb,6472419
-rebuild/outputs/README.md,5677
 rebuild/outputs/optimization/access_map/boarding_points.geojson,8213
 rebuild/outputs/optimization/access_map/joint_hotspots.csv,2220
 rebuild/outputs/optimization/access_map/newly_reached_blocks.csv,1007
 rebuild/outputs/optimization/access_map/proposed_pairs.csv,2055
-rebuild/outputs/optimization/congestion_aware/README.md,523
 rebuild/outputs/optimization/congestion_aware/consolidation_field_review.csv,740
-rebuild/outputs/optimization/consolidation_screen/README.md,442
 rebuild/outputs/optimization/expanded_50/decisions.csv,139591
 rebuild/outputs/optimization/expanded_50/locations.csv,11438
 rebuild/outputs/optimization/expanded_50/sensitivity.csv,10015
-rebuild/outputs/optimization/final_comparison/README.md,209
 rebuild/outputs/optimization/wider_impact/areas.csv,5181
 rebuild/outputs/optimization/wider_impact/blocks.csv,190846
 rebuild/outputs/optimization/wider_impact/models.csv,8301
@@ -115,8 +101,7 @@ rebuild/outputs/weight_revision/v2/final_weights.json,1572
 rebuild/outputs/weight_revision/v2/run_config.json,4166
 rebuild/outputs/weight_revision/v2/stop_sensitivity_metrics.csv,79519
 rebuild/outputs/weight_revision/v2/weight_selection_report.md,6064
-rebuild/submission/Bear Data README.md,5859
-rebuild/submission/PIPELINE.md,8381
+rebuild/submission/FINAL_RESULTS.md,2310
 tests/test_equity.py,3987
 tests/test_optimization.py,2913
 tests/test_weight_revision.py,1786

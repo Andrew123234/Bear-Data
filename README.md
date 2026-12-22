@@ -4,7 +4,7 @@
 
 With eight additional bus-hours per weekday, where could Tempe make the biggest difference for residents? We compared adding stops, changing timetables and combining both. **We recommend piloting nine new boarding locations and nine extra weekday trips.** The model estimates that **14,201 residents (7.86% of the study population) across 35 Census block groups** could gain nearby service, walk less or spend less time waiting for a scheduled bus.
 
-[Review the submission](submission/consolidated/) · [Final findings](submission/FINAL_RESULTS.md) · [End-to-end pipeline](submission/PIPELINE.md)
+[Run the project](submission/README.md) · [Review the submission](submission/consolidated/) · [Final findings](submission/FINAL_RESULTS.md)
 
 [View the proposed service map](outputs/optimization/wider_impact/reach.png) · [Explore the evaluation notebook](outputs/optimization/optimization_evaluation.ipynb) · [Check the results](outputs/optimization/wider_impact/portfolios.csv) · [Reproduce the analysis](#reproduce-the-analysis)
 
@@ -516,128 +516,14 @@ The model measures scheduled waiting and walking opportunities. It cannot establ
 
 **Route and arrival data provided by permission of Valley Metro.** Walking paths derive from © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright). See the [data and assumptions guide](outputs/optimization/wider_impact/README.md) for geographic sources and interpretation.
 
-## Reproduce the analysis
+## Run the project
 
-| Run order | File or command | What to verify |
-|---|---|---|
-| 1 | `submission/requirements.txt` | Install the dependencies in Python 3.12 and configure Gurobi |
-| 2 | `outputs/src/wider_impact.py` | Five model runs and both operating plans |
-| 3 | `outputs/optimization/optimization_evaluation.ipynb` | Maps, waiting times and scenario figures |
-| 4 | `outputs/src/compare_final_scenarios.py` | Cross-model comparison table |
-| 5 | `outputs/src/final_intervention_plan.py` | Stop decisions and before-and-after results |
-| 6 | `scripts/build_final_summary_notebook.py` | Generate the final report notebook |
-| 7 | `outputs/optimization/final_plan/final_implementation_summary.ipynb` | Execute and export the HTML report |
-| 8 | `outputs/tests/` | Run the three validation suites listed below |
+Follow the [Bear Data run guide](submission/README.md) for setup, report generation, the full analysis, validation and competition packaging.
 
-**To review the results without installing anything**, open the [executed final notebook](outputs/optimization/final_plan/final_implementation_summary.ipynb), then compare the [before-and-after table](outputs/optimization/final_plan/before_after_summary.csv) and [scenario comparison](outputs/optimization/final_comparison/scenario_comparison.csv). The [consolidated submission](submission/consolidated/) groups the files for review.
-
-**To rerun the analysis**, use a fresh copy of the full repository. The commands below use a macOS or Linux shell and start in the repository root, the folder containing `outputs/`, `scripts/` and `submission/`. Work in the same terminal throughout. A rerun replaces generated tables and notebooks, so keep the original copy for comparison.
-
-### 1. Prepare the environment
-
-Use Python 3.12 and the [project dependencies](submission/requirements.txt). The optimizer requires a valid Gurobi license. If Gurobi cannot discover your license, set `GRB_LICENSE_FILE` to its location outside the repository.
-
-```sh
-python3.12 -m venv .venv
-source .venv/bin/activate
-python -m pip install -r submission/requirements.txt
-python -m ipykernel install --prefix "$VIRTUAL_ENV" --name tempe --display-name "Python (Tempe)"
-```
-
-### 2. Recompute the five models and the reserve plan
-
-This is the shortest route to the headline results. Use the saved walking network, candidate locations, revision 2 weights and weekday timetable. Skip the raw-data rebuild unless you need to regenerate those inputs.
-
-```sh
-(cd outputs && python src/wider_impact.py)
-```
-
-[The optimizer](outputs/src/wider_impact.py) calls the service calculations and runs the stress tests. Check [models.csv](outputs/optimization/wider_impact/models.csv) at `cap = 480` and [portfolios.csv](outputs/optimization/wider_impact/portfolios.csv) at `plan = with reserve`. **Stop here if you only need to verify the service recommendation.**
-
-### 3. Refresh the maps and waiting-time comparison
-
-The final report reads `wait_comparison.csv`. The repository includes this table for the published scenario. To regenerate it and the figures, open [optimization_evaluation.ipynb](outputs/optimization/optimization_evaluation.ipynb) in Jupyter or VS Code, select **Python (Tempe)** and run the notebook from top to bottom in its original folder. The **Wider impact** section reruns the service study and generates the [wait comparison](outputs/optimization/wider_impact/wait_comparison.csv) and [map](outputs/optimization/wider_impact/reach.png). If you changed any service inputs, complete this step before building the report.
-
-### 4–7. Build the final tables and report
-
-Run these files in order from the repository root. The first two scripts assemble the scenario comparison and detailed recommendations. The third creates the notebook. The last two commands execute it and export a readable HTML report.
-
-```sh
-python outputs/src/compare_final_scenarios.py
-python outputs/src/final_intervention_plan.py
-python scripts/build_final_summary_notebook.py
-REPORT=outputs/optimization/final_plan/final_implementation_summary.ipynb
-python -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=tempe --ExecutePreprocessor.timeout=600 "$REPORT"
-python -m jupyter nbconvert --to html "$REPORT"
-```
-
-Open `outputs/optimization/final_plan/final_implementation_summary.html`. The **12-stop maximum-access** file describes a separate stop-only scenario. The **nine-stop combined-service** file belongs to the recommended plan, with the nine extra trips listed separately in [trips.csv](outputs/optimization/wider_impact/trips.csv). Do not add the two plans together.
-
-### 8. Check the results
-
-```sh
-(
-  cd outputs || exit 1
-  export PYTHONPATH=src
-  python -m unittest discover -s tests -p 'test_optimization.py'
-  python -m unittest discover -s tests -p 'test_equity.py'
-  python -m unittest discover -s tests -p 'test_wider_impact.py'
-)
-```
-
-| Check | Expected result with the published inputs |
-|---|---|
-| Full allowance | 23 stops, 9 trips, 479.6 bus-minutes, 16,240 potential beneficiaries |
-| With reserve | 9 stops, 9 trips, 399.4 bus-minutes, 14,201 potential beneficiaries |
-| Unique reach | 484 + 2,456 + 11,261 = 14,201 residents, or 7.86% of 180,587 |
-| Stress tests | 52% over budget for the full plan and 0% for the reserve plan across 1,000 trials |
-
-If results differ, check the December 16, 2026 service date, the [service thresholds](outputs/config/wider_config.json), the [simulation seed and limits](outputs/config/optimization_config.json) and the saved revision 2 weights. Newer transit feeds or street networks may produce different results.
+To review the results without installing software, open the [executed notebook](submission/consolidated/notebooks/final_implementation_summary.ipynb) or [stop decisions](submission/consolidated/data/bus_stop_decisions_enriched.csv).
 
 <details>
-<summary><strong>Optional full rebuild from source data · Run after step 1 and before step 2</strong></summary>
-
-The repository excludes raw competition inputs. Use the file list below and the [geographic input guide](outputs/optimization/access_map/README.md). Set `CENSUS_API_KEY` in your shell, put the Arizona block-group ZIP in `data/census/`, and set `INPUT_DIRECTORY` to the absolute path of a fresh folder containing `gtfs.zip`, `blocks.zip`, `place.zip` and `az.osm.pbf`. Match the original source versions. The workflow below intentionally retains the published revision 2 weights for the final comparison.
-
-| Order | Files to run | Outputs |
-|---|---|---|
-| A | EDA notebook → demographic join | Stop and segment masters with Census attributes |
-| B | Stop scores → overall scores → weight sensitivity | Baseline scores and a separate weight replay |
-| C | Access map → map renderer → timetable extract | Pedestrian access, service schedules and route shapes |
-| D | Baseline → demo → mapped → expanded equity → expanded map | Earlier comparisons, 50 candidate sites, consolidation and congestion screens |
-
-```sh
-# A. Use the existing EDA notebook. To regenerate its source first, run scripts/build_notebook.py.
-python -m jupyter nbconvert --to notebook --execute --inplace --ExecutePreprocessor.kernel_name=tempe --ExecutePreprocessor.timeout=1200 tempe_bus_stops_eda.ipynb
-python scripts/build_demographic_join.py
-
-# B–D. Run in a subshell so the next step starts back at the repository root.
-(
-  set -e
-  cd outputs
-  python src/score_bus_stops.py
-  python src/overall_scores.py
-  python src/sensitivity_analysis.py --revision --config weight_revision/v2/run_config.json --output-dir weight_revision/replay
-  python src/access_map.py "${INPUT_DIRECTORY:?Set INPUT_DIRECTORY first}"
-  python src/render_access_map.py
-  python src/wider_service.py "$INPUT_DIRECTORY/gtfs.zip"
-  python src/optimization.py baseline
-  python src/optimization.py demo
-  python src/optimization.py mapped
-  python src/expanded_equity.py "$INPUT_DIRECTORY"
-  python src/map_expanded.py
-)
-```
-
-Use a fresh replay directory each time. The sensitivity script refuses to overwrite an existing `final_weights.json`. Compare the replay with `outputs/weight_revision/v2/`, which the optimizer reads. For the separate descriptive statistics, install base R with `Rscript` on PATH and run [optimization_results.ipynb](outputs/priority_thirds/optimization_results.ipynb) from its own folder using the saved thirds table. This notebook does not select the service plan.
-
-**Return to step 2** to optimize, build the report and validate. See the [pipeline](submission/PIPELINE.md) for optional submission packaging and the [reproduction notes](submission/REPRODUCIBILITY.md) for excluded inputs.
-
-</details>
-
-
-<details>
-<summary><strong>Rebuild the original data tables from raw sources</strong></summary>
+<summary><strong>Source data and table definitions</strong></summary>
 
 
 
@@ -669,10 +555,6 @@ Put the raw CSVs in the repo root, next to the notebook.
 ### Block-group demographics and spatial joins
 
 The project now supports neighborhood-level population, median household income, zero-vehicle households, and transit commuters.
-
-1. For an isolated demographic-only run, install the geospatial environment: `python -m venv .venv && .venv/bin/pip install 'numpy<2' pandas geopandas 'pyarrow<20'`.
-2. Download [`tl_2024_04_bg.zip`](https://www2.census.gov/geo/tiger/TIGER2024/BG/tl_2024_04_bg.zip) (Arizona 2024 TIGER/Line block groups) to `data/census/`.
-3. Request a free [Census API key](https://api.census.gov/data/key_signup.html), then run `CENSUS_API_KEY='your-key' .venv/bin/python scripts/build_demographic_join.py`. The script downloads the ACS 2024 5-year block-group values itself and caches them locally.
 
 The script creates a block-group demographic dataset by merging ACS to TIGER/Line on the 12-character `GEOID`, then uses GeoPandas to assign each stop to its containing block group. Road segments use their representative point so each segment retains one row rather than being duplicated when it crosses a boundary. See `outputs/demographic_join_report.csv` for row counts and match rates.
 

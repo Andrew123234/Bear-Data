@@ -81,18 +81,12 @@ def specific_stop_changes() -> pd.DataFrame:
     """List individual stops for both final alternatives and any review item."""
     wider = ROOT / "optimization" / "wider_impact"
     reserve = pd.read_csv(wider / "stops.csv", dtype={"site": str, "return_stop": str})
+    site_actions = reserve.set_index("site").action
     reserve = reserve.assign(
         plan_option="Combined reserve plan — 9 stops plus 9 added trips",
         action="ADD — field verification required",
         existing_stop_id=pd.NA,
         alternative_stop_id=pd.NA,
-        explanation=lambda x: x.apply(
-            lambda r: (
-                f"New screened boarding position; group provides {r.new_residents_group:,.0f} "
-                "residents with first-time access and/or a shorter walk."
-            ),
-            axis=1,
-        ),
         removal_status="No existing stop removed",
     )
     shortlist = pd.read_csv(ROOT / "optimization" / "expanded_50" / "shortlist.csv", dtype={"site": str, "return_stop": str})
@@ -102,13 +96,6 @@ def specific_stop_changes() -> pd.DataFrame:
         action="ADD — field verification required",
         existing_stop_id=pd.NA,
         alternative_stop_id=pd.NA,
-        explanation=lambda x: x.apply(
-            lambda r: (
-                f"New screened boarding position; group provides {r.new_residents_group:,.0f} "
-                "residents with first-time access and/or a shorter walk."
-            ),
-            axis=1,
-        ),
         removal_status="No existing stop removed",
     )
     review = pd.read_csv(SOURCE / "consolidation_field_review.csv", dtype={"stop_id": str, "alternative": str})
@@ -129,7 +116,7 @@ def specific_stop_changes() -> pd.DataFrame:
         alternative_stop_id=lambda x: x.alternative,
         explanation=lambda x: x.apply(
             lambda r: (
-                f"Possible consolidation/relocation only: {r.weekday_boardings_recent:.2f} "
+                f"Potential dwell savings unquantified. Retain pending review of {r.weekday_boardings_recent:.2f} "
                 f"recent weekday boardings and a compatible alternative {r.straight_m:.0f} m away."
             ),
             axis=1,
@@ -141,7 +128,26 @@ def specific_stop_changes() -> pd.DataFrame:
         "new_residents_group", "closer_group", "existing_stop_id", "alternative_stop_id",
         "explanation", "removal_status",
     ]
-    return pd.concat([maximum_access, reserve, review], ignore_index=True, sort=False)[columns]
+    # The screening model counts a 25 m improvement for either direction.
+    # Both sides share a catchment and first access can overlap walk gains.
+    additions = pd.concat([maximum_access, reserve], ignore_index=True)
+    additions["explanation"] = [
+        f"Route {row.route}, direction {row.direction_id}. Group {row.group} screening estimates "
+        f"{row.new_residents_group} residents gaining first access and {row.closer_group} "
+        "with a shorter walk. Counts overlap and repeat across paired stops."
+        for row in additions.itertuples()
+    ]
+    # Reserve blocks are credited once to their chosen action. The site ID
+    # represents the group, so a paired return stop shares the benefit.
+    blocks = pd.read_csv(wider / "blocks.csv")
+    for flag in ["first_access", "walk_gain"]:
+        totals = blocks.loc[blocks[flag]].groupby("action").population.sum()
+        name = "reserve_" + flag + "_group"
+        additions[name] = additions.site.map(
+            site_actions.map(totals).fillna(0)
+        ).where(additions.plan_option.str.startswith("Combined")).astype("Int64")
+        columns.append(name)
+    return pd.concat([additions, review], ignore_index=True, sort=False)[columns]
 
 
 def write_stop_prediction_files() -> None:
@@ -156,6 +162,8 @@ def write_stop_prediction_files() -> None:
         ("Combined reserve plan — 9 stops plus 9 added trips", "combined_service_stop_predictions.csv"),
     ]:
         tab = changes[changes.plan_option.eq(label)].copy()
+        if label.startswith("Combined"):
+            common.extend(["reserve_first_access_group", "reserve_walk_gain_group"])
         tab.insert(0, "predicted_action", "proposed_add")
         tab[common + ["predicted_action"]].loc[:, ["predicted_action"] + common].to_csv(
             OUT / filename, index=False
