@@ -4,6 +4,8 @@ This project uses bus schedules, walking distances and neighborhood data to eval
 
 **Start here.** To see the finished work, open [the HTML report](finalized%20files%20and%20output/final_implementation/final_implementation_summary.html) in a browser. To regenerate it from the included model results, follow the next section. To recompute scores, solve the models or start with raw data, go to [Full analysis](#full-analysis).
 
+For original data links and dates, see [Dataset sources and dates](#dataset-sources-and-dates).
+
 ## Run the report
 
 Install [Python 3.12](https://www.python.org/downloads/). Extract the Git download before opening a terminal. On Windows use PowerShell. On macOS or Linux use Terminal. Type `cd ` followed by the path to the folder, then press Enter.
@@ -70,13 +72,29 @@ Replace the example path with the actual license path. Check that the solver sta
 
 ## 2. Supply external inputs
 
-The verification ZIP intentionally excludes these inputs. A full raw-data rebuild requires the files and permissions described in the root `README.md`:
+### Dataset sources and dates
 
-- Valley Metro GTFS schedule tables and permissioned route/arrival inputs;
-- Tempe stop, ridership, boundary, and traffic-count data;
-- MAG travel-time reliability data;
-- 2020 Census blocks, 2024 TIGER/Line Arizona block groups, and an ACS API key;
-- OpenStreetMap pedestrian-network inputs.
+The proposed access date for the initial competition files is **11/01/2026** (November 1). The project has no download log confirming it. The table distinguishes that provisional date from export dates and data vintages. A dash means the original access date is unknown.
+
+Use the original competition files for an exact rerun. Public links identify the publisher or a corresponding dataset and may serve newer versions. The verification ZIP excludes raw inputs.
+
+| Dataset and use | Source | Access date | Version or scope |
+|---|---|---|---|
+| Competition files and data dictionary (`dataset_explanations.csv`) | [Data4Good 2026 on Kaggle](https://www.kaggle.com/competitions/2026-data-4-good-analytics-competition/data) | 11/01/2026 (provisional) | Original supplied files may require competition access. |
+| Valley Metro schedules, routes, stops, trips and arrivals | [Valley Metro developer resources](https://www.valleymetro.org/contact/developers-resources) · [Phoenix GTFS ZIP](https://www.phoenixopendata.com/dataset/3eae9a4a-98b9-40c8-8df7-8c00c1756235/resource/28ccc0a5-49c8-495c-b91f-193de5ce2cb7/download/googletransit.zip) | 11/01/2026 (provisional, supplied CSVs) | Feed GTFS_v4.5_20260914 covers 10/26/2026–01/24/2027. The separate ZIP download date is unknown. |
+| Tempe boarding locations | [Valley Metro bus stop layer](https://services2.arcgis.com/82iS1Pc7dgs3LFZv/arcgis/rest/services/ValleyMetroBusStops/FeatureServer/0) | 11/01/2026 (provisional, supplied CSV) | The project uses a Tempe subset of regional stops. |
+| Maricopa Association of Governments travel-time reliability | [Competition data](https://www.kaggle.com/competitions/2026-data-4-good-analytics-competition/data) · [MAG performance report](https://azmag.gov/Portals/0/Documents/MagContent/2024-System-Performance-Report.pdf) | 11/01/2026 (provisional) | Tempe segments drive the model. The full region provides context. The sample was checked only. No standalone link was verified for the exact CSVs. |
+| Stop-level boardings | [City of Tempe bus ridership](https://services3.arcgis.com/0OPQIK59PJJqLK0A/ArcGIS/rest/services/Bus_Ridership/FeatureServer/0) | — | Records through Q1 2024 |
+| City limits | [City of Tempe boundary](https://catalog.data.gov/dataset/city-of-tempe-boundary) | — | Local boundary used for the exploratory analysis |
+| Road traffic observations | [Tempe traffic counts and maps](https://www.tempe.gov/government/transportation-and-sustainability/transportation/streets-signals-traffic/traffic-counts) · [Count segments](https://gis.tempe.gov/arcgis/rest/services/Open_Data/TrafficCountSegment/FeatureServer/0) | — | Project observations span 2016–2022. |
+| Tempe commute modes and household vehicles | [ACS B08301](https://api.census.gov/data/2024/acs/acs5/groups/B08301.html) · [ACS B08201](https://api.census.gov/data/2024/acs/acs5/groups/B08201.html) | — | 2024 five-year estimates. The B08201 export filename is dated 11/11/2026. |
+| Maricopa County block-group demographics | [Population B01003](https://api.census.gov/data/2024/acs/acs5/groups/B01003.html) · [Income B19013](https://api.census.gov/data/2024/acs/acs5/groups/B19013.html) · [Vehicles B25044](https://api.census.gov/data/2024/acs/acs5/groups/B25044.html) · [Commuting B08301](https://api.census.gov/data/2024/acs/acs5/groups/B08301.html) | — | 2024 ACS five-year estimates joined to stops and roads |
+| Arizona population blocks and geographic boundaries | Census TIGER/Line [2020 blocks](https://www2.census.gov/geo/tiger/TIGER2020/TABBLOCK20/tl_2020_04_tabblock20.zip) · [2024 places](https://www2.census.gov/geo/tiger/TIGER2024/PLACE/tl_2024_04_place.zip) · [2024 block groups](https://www2.census.gov/geo/tiger/TIGER2024/BG/tl_2024_04_bg.zip) | — | Block population points, city polygon and demographic joins |
+| Arizona walking network and street labels | [Geofabrik Arizona extract](https://download.geofabrik.de/north-america/us/arizona.html) · [© OpenStreetMap contributors](https://www.openstreetmap.org/copyright) | — | Project extract dated 12/18/2026. The latest download changes over time. |
+
+Route and arrival data provided by permission of Valley Metro.
+
+### Input filenames
 
 Get the original supplied files from the project organizer. Use these original filenames.
 
