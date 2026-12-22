@@ -18,14 +18,14 @@ code/overall_scores.py,1990
 code/render_access_map.py,10999
 code/score_bus_stops.py,8167
 code/scripts/build_demographic_join.py,7683
-code/scripts/build_final_summary_notebook.py,9462
+code/scripts/build_final_summary_notebook.py,9476
 code/scripts/build_notebook.py,93467
 code/scripts/build_verification_package.py,9644
 code/scripts/create_data_dictionary.py,12128
 code/scripts/enrich_stop_decisions.py,3168
 code/scripts/generate_stop_decisions.py,2021
-code/scripts/run_report.py,2642
-code/scripts/stage_final_artifacts.py,8827
+code/scripts/run_report.py,2670
+code/scripts/stage_final_artifacts.py,8839
 code/sensitivity_analysis.py,36634
 code/simulation.py,2136
 code/wider_impact.py,13070
@@ -60,7 +60,7 @@ data/stop_removal_prediction.csv,376
 docs/report-requirements.txt,143
 docs/requirements.txt,332
 final_implementation/comparison.png,273978
-final_implementation/final_implementation_summary.html,5532811
+final_implementation/final_implementation_summary.html,5532825
 final_implementation/map.html,747498
 final_implementation/reach.png,274348
 final_implementation/reliability_corridors.geojson,305702
@@ -71,7 +71,7 @@ final_implementation/targets.png,113100
 final_implementation/tempe_access.html,1895276
 final_implementation/tempe_access.png,415170
 layout.json,9213
-notebooks/final_implementation_summary.ipynb,5962326
+notebooks/final_implementation_summary.ipynb,5962340
 notebooks/optimization_evaluation.ipynb,1722964
 notebooks/optimization_results.ipynb,1211821
 notebooks/tempe_bus_stops_eda.ipynb,6472419

@@ -15,9 +15,9 @@ PLAN = Path("outputs/optimization/final_plan/final_implementation_summary.ipynb"
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--replace", action="store_true",
-                        help="Replace submission/consolidated instead of creating review-copy")
+                        help="Replace submission/finalized files and output instead of creating review-copy")
     args = parser.parse_args()
-    destination = ROOT / ("submission/consolidated" if args.replace else "review-copy")
+    destination = ROOT / ("submission/finalized files and output" if args.replace else "review-copy")
     if destination.exists() and not args.replace:
         sys.exit("Move or rename review-copy before rerunning to preserve your previous report.")
     packages = ["numpy", "pandas", "scipy", "matplotlib", "nbconvert", "ipykernel"]

@@ -4,7 +4,7 @@
 
 With eight additional bus-hours per weekday, where could Tempe make the biggest difference for residents? We compared adding stops, changing timetables and combining both. **We recommend piloting nine new boarding locations and nine extra weekday trips.** The model estimates that **14,201 residents (7.86% of the study population) across 35 Census block groups** could gain nearby service, walk less or spend less time waiting for a scheduled bus.
 
-[Run the project](submission/README.md) · [Review the submission](submission/consolidated/) · [Final findings](submission/FINAL_RESULTS.md)
+[Run the project](submission/README.md) · [Review the submission](submission/finalized%20files%20and%20output/) · [Final findings](submission/FINAL_RESULTS.md)
 
 [View the proposed service map](outputs/optimization/wider_impact/reach.png) · [Explore the evaluation notebook](outputs/optimization/optimization_evaluation.ipynb) · [Check the results](outputs/optimization/wider_impact/portfolios.csv) · [Reproduce the analysis](#reproduce-the-analysis)
 
@@ -520,7 +520,7 @@ The model measures scheduled waiting and walking opportunities. It cannot establ
 
 Follow the [Bear Data run guide](submission/README.md) for setup, report generation, the full analysis, validation and competition packaging.
 
-To review the results without installing software, open the [executed notebook](submission/consolidated/notebooks/final_implementation_summary.ipynb) or [stop decisions](submission/consolidated/data/bus_stop_decisions_enriched.csv).
+To review the results without installing software, open the [executed notebook](submission/finalized%20files%20and%20output/notebooks/final_implementation_summary.ipynb) or [stop decisions](submission/finalized%20files%20and%20output/data/bus_stop_decisions_enriched.csv).
 
 <details>
 <summary><strong>Source data and table definitions</strong></summary>

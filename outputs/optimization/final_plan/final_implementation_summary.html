@@ -7533,7 +7533,7 @@ a.anchor-link {
 <span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
 <span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
 
-<span class="c1"># Works from either the main repository or submission/consolidated. PWD remains</span>
+<span class="c1"># Works from either the main repository or submission/finalized files and output. PWD remains</span>
 <span class="c1"># usable if an editor kernel was started before a staging-folder refresh.</span>
 <span class="n">start</span> <span class="o">=</span> <span class="n">Path</span><span class="p">(</span><span class="n">os</span><span class="o">.</span><span class="n">environ</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'PWD'</span><span class="p">,</span> <span class="s1">'.'</span><span class="p">))</span><span class="o">.</span><span class="n">expanduser</span><span class="p">()</span><span class="o">.</span><span class="n">resolve</span><span class="p">()</span>
 <span class="k">for</span> <span class="n">root</span> <span class="ow">in</span> <span class="p">(</span><span class="n">start</span><span class="p">,</span> <span class="o">*</span><span class="n">start</span><span class="o">.</span><span class="n">parents</span><span class="p">):</span>
@@ -7548,7 +7548,7 @@ a.anchor-link {
         <span class="n">curve_path</span> <span class="o">=</span> <span class="n">root</span> <span class="o">/</span> <span class="s1">'data'</span> <span class="o">/</span> <span class="s1">'access_diminishing_returns.csv'</span>
         <span class="k">break</span>
 <span class="k">else</span><span class="p">:</span>
-    <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s1">'Open this notebook from the repository or submission/consolidated folder.'</span><span class="p">)</span>
+    <span class="k">raise</span> <span class="ne">FileNotFoundError</span><span class="p">(</span><span class="s1">'Open this notebook from the repository or submission/finalized files and output folder.'</span><span class="p">)</span>
 <span class="n">comparison</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">comparison_path</span><span class="p">)</span>
 <span class="n">plan</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">plan_dir</span> <span class="o">/</span> <span class="s1">'final_intervention_plan.csv'</span><span class="p">)</span>
 <span class="n">before_after</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="n">plan_dir</span> <span class="o">/</span> <span class="s1">'before_after_summary.csv'</span><span class="p">)</span>

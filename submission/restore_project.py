@@ -6,7 +6,7 @@ import shutil
 
 
 def main():
-    package = Path(__file__).resolve().parent / "consolidated"
+    package = Path(__file__).resolve().parent / "finalized files and output"
     workspace = package.parent / "report-workspace"
     if workspace.exists():
         raise SystemExit("Rename the existing report-workspace folder before restoring again.")
